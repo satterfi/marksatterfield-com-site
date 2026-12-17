@@ -1,0 +1,16 @@
+---
+import Base from 'site-theme/Base.astro';
+import site from '../../../site.json';
+import { allPosts, day, slug } from '../../../lib';
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return [...new Set(posts.flatMap((p) => p.data.categories))].map((name) => ({
+    params: { category: slug(name) },
+    props: { name, posts: posts.filter((p) => p.data.categories.includes(name)) },
+  }));
+}
+const { name, posts } = Astro.props;
+---
+<Base {site} title={name}><div class="w"><h1>{name}</h1><div class="grid">
+{posts.map((p) => <a class="card" href={`/post/${p.id}/`}>{p.data.image ? <img class="pic" src={p.data.image} alt="" loading="lazy" /> : <span class="pic" />}<div><small>{day(p.data.date)}</small><h3>{p.data.title}</h3><p>{p.data.description}</p></div></a>)}
+</div></div></Base>

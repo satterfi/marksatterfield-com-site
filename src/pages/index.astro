@@ -1,0 +1,9 @@
+---
+import Landing from 'site-theme/Landing.astro';
+import site from '../site.json';
+import { allPosts, day, slug } from '../lib';
+const all = await allPosts();
+const posts = all.map((p) => ({ ...p.data, date: day(p.data.date), url: `/post/${p.id}/` }));
+const topics = [...new Set(all.flatMap((p) => p.data.categories))].sort().map((name) => ({ name, url: `/post/category/${slug(name)}/` }));
+---
+<Landing {site} {posts} {topics} />
