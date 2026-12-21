@@ -16,6 +16,7 @@ collections:
       - { name: tags, label: Tags, widget: list, required: false }
       - { name: image, label: Image, widget: image, required: false }
       - { name: imageAlt, label: Image description, required: false }
+      - { name: imageCredit, label: Image credit (who made it), required: false }
       - { name: draft, label: Draft, widget: boolean, default: false }
       - { name: featured, label: Featured on home page, widget: boolean, default: false }
       - { name: body, label: Body, widget: markdown }

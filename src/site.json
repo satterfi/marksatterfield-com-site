@@ -18,6 +18,23 @@
       "href": "/contact/"
     }
   ],
-  "footer": "All material is presented free, for educational purposes.",
+  "footer": {
+    "blurb": "Strategist and advisor writing practical guidance on cyber risk, security and technology.",
+    "links": [
+      {
+        "label": "Articles",
+        "href": "/#latest"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ],
+    "legal": "All material is presented free, for educational purposes."
+  },
   "style": {}
 }

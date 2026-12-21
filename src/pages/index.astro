@@ -1,14 +1,26 @@
 ---
+// Home page: builds the list of posts and topics, then hands them to the theme.
 import Landing from 'site-theme/Landing.astro';
 import site from '../site.json';
 import { allPosts, day, slug } from '../lib';
+
 const all = await allPosts();
+
+// A post marked featured: true takes the big spot; otherwise the newest post does.
 const lead = all.find((p) => p.data.featured);
 const ordered = lead ? [lead, ...all.filter((p) => p !== lead)] : all;
+
 const posts = ordered.map((p) => ({
-  title: p.data.title, description: p.data.description, date: day(p.data.date), url: `/post/${p.id}/`,
+  title: p.data.title,
+  description: p.data.description,
+  date: day(p.data.date),
+  url: `/post/${p.id}/`,
   image: p.data.image,
 }));
-const topics = [...new Set(all.flatMap((p) => p.data.categories))].sort().map((name) => ({ name, url: `/post/category/${slug(name)}/` }));
+
+// Topics are simply the categories that at least one post uses.
+const topics = [...new Set(all.flatMap((p) => p.data.categories))]
+  .sort()
+  .map((name) => ({ name, url: `/post/category/${slug(name)}/` }));
 ---
 <Landing {site} {posts} {topics} />

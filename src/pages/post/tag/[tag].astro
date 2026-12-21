@@ -1,8 +1,10 @@
 ---
+// One page per tag, listing its posts at /post/tag/<name>/. Same as the category page.
 import Base from 'site-theme/Base.astro';
 import Card from 'site-theme/Card.astro';
 import site from '../../../site.json';
 import { allPosts, day, slug } from '../../../lib';
+
 export async function getStaticPaths() {
   const posts = await allPosts();
   return [...new Set(posts.flatMap((p) => p.data.tags))].map((name) => ({
@@ -10,7 +12,13 @@ export async function getStaticPaths() {
     props: { name, posts: posts.filter((p) => p.data.tags.includes(name)) },
   }));
 }
+
 const { name, posts } = Astro.props;
-const cards = posts.map((p) => ({ title: p.data.title, description: p.data.description, date: day(p.data.date), url: `/post/${p.id}/`, image: p.data.image }));
+const cards = posts.map((p) => ({
+  title: p.data.title, description: p.data.description,
+  date: day(p.data.date), url: `/post/${p.id}/`, image: p.data.image,
+}));
 ---
-<Base {site} title={name}><div class="w"><h1>#{name}</h1><div class="grid">{cards.map((p) => <Card {p} />)}</div></div></Base>
+<Base {site} title={`#${name}`}>
+  <div class="w"><h1>#{name}</h1><div class="grid">{cards.map((p) => <Card {p} />)}</div></div>
+</Base>

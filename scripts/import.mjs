@@ -1,92 +1,134 @@
+// WordPress importer. Run from the GitHub Actions tab ("Import from WordPress").
+// It reads the old site's public WordPress API and writes:
+//   src/content/posts/<name>/index.md   one folder per article, images beside it
+//   src/content/pages/<name>/index.md   pages such as About
+// WARNING: it deletes and rebuilds all posts and pages, so use it only before
+// you begin editing articles in GitHub.
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import TurndownService from 'turndown';
-import { gfm } from 'turndown-plugin-gfm';
+import TurndownService from 'turndown';          // converts HTML to Markdown
+import { gfm } from 'turndown-plugin-gfm';       // adds table support
 
-const SITE = 'https://www.marksatterfield.com';
+const SITE = 'https://www.marksatterfield.com';  // the WordPress site to read
+
+// --- HTML to Markdown converter settings ---------------------------------------
 const td = new TurndownService({ headingStyle: 'atx', codeBlockStyle: 'fenced' });
-td.use(gfm); td.keep(['iframe', 'video']); td.remove(['script', 'style']);
+td.use(gfm);
+td.keep(['iframe', 'video']);     // leave embedded videos as they are
+td.remove(['script', 'style']);   // never carry scripts across
 
+// --- Small text helpers -----------------------------------------------------------
+// Replaces WordPress HTML codes such as &amp; with the real characters.
 const decode = (s) => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
   .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&hellip;/g, '…').replace(/&nbsp;/g, ' ');
+// Strips HTML tags and tidies the text (used for titles, summaries, names).
 const text = (h) => decode(h.replace(/<[^>]+>/g, '')).replace(/\[…\]/, '…').trim();
-const IMAGE = /\.(jpe?g|png|gif|webp|avif|svg)$/i;
+
+const IMAGE = /\.(jpe?g|png|gif|webp|avif|svg)$/i;  // file names that are pictures
+// Matches any link to the old site's uploads folder (images and other files).
 const UPLOAD = /https?:\/\/(?:www\.)?marksatterfield\.com\/(?:wp2\/)?wp-content\/uploads\/[^\s)"'<>]+/g;
 
+// --- Read a list (posts or pages) from the WordPress API ------------------------------
+// Tries the normal address first, then the /wp2 folder the old site uses.
 async function api(route) {
   for (const base of [`${SITE}/wp-json/wp/v2/`, `${SITE}/wp2/wp-json/wp/v2/`]) {
     const out = [];
-    for (let page = 1; ; page++) {
+    for (let page = 1; ; page++) {                       // WordPress sends 100 items per page
       const r = await fetch(`${base}${route}?per_page=100&page=${page}&_embed=1`);
-      if (!r.ok) break;
+      if (!r.ok) break;                                  // this address did not work; try the next
       out.push(...await r.json());
-      if (page >= +r.headers.get('x-wp-totalpages')) return out;
+      if (page >= +r.headers.get('x-wp-totalpages')) return out; // that was the last page
     }
   }
   throw new Error(`Could not read ${route} from the WordPress API`);
 }
 
-// Saves the full-size original next to the article (images) or under public/files (other files).
+// --- Download one file next to its article ------------------------------------------------
+// Images are saved in the article's own folder at FULL size: WordPress made small
+// copies named like photo-150x150.jpg, so we strip that suffix to fetch the original.
+// Other files (PDFs and so on) go to public/files/<article>/.
+// "got" remembers files already saved for this article so each is downloaded once.
 async function grab(url, slug, dir, got) {
   const clean = url.split('?')[0];
-  const original = clean.replace(/-(?:\d+x\d+|scaled)(?=\.\w+$)/, '');
+  const original = clean.replace(/-(?:\d+x\d+|scaled)(?=\.\w+$)/, ''); // drop -150x150 / -scaled
   if (got.has(original)) return got.get(original);
-  for (const u of new Set([original, clean])) {
+  for (const u of new Set([original, clean])) {          // try the original, then the small copy
     const r = await fetch(u);
     if (!r.ok) continue;
+    // Tidy file name: lowercase, hyphens instead of spaces and symbols.
     const name = decodeURIComponent(path.basename(new URL(u).pathname)).toLowerCase()
       .replace(/[^a-z0-9.]+/g, '-').replace(/-+\./g, '.').replace(/^-/, '');
     const isImage = IMAGE.test(name);
     const target = isImage ? dir : `public/files/${slug}`;
     await fs.mkdir(target, { recursive: true });
     await fs.writeFile(path.join(target, name), Buffer.from(await r.arrayBuffer()));
-    const ref = isImage ? `./${name}` : `/files/${slug}/${name}`;
+    const ref = isImage ? `./${name}` : `/files/${slug}/${name}`; // how the Markdown refers to it
     got.set(original, ref);
     return ref;
   }
-  console.warn('Missing file', url);
+  console.warn('Missing file', url);                      // could not download: keep the old link
   return url;
 }
 
+// --- Convert an article body to Markdown and rewire its images ---------------------------
 async function body(html, slug, dir, got) {
   let md = td.turndown(html);
-  md = md.replace(/\[(!\[[^\]]*\]\([^)]*\))\]\([^)]*wp-content\/uploads[^)]*\)/g, '$1'); // drop links around images
+  // Images wrapped in a link to a bigger copy: keep only the image.
+  md = md.replace(/\[(!\[[^\]]*\]\([^)]*\))\]\([^)]*wp-content\/uploads[^)]*\)/g, '$1');
+  // Download every upload the article mentions and point the Markdown at the local copy.
   const urls = [...new Set(md.match(UPLOAD) ?? [])].sort((a, b) => b.length - a.length);
   for (const u of urls) md = md.replaceAll(u, await grab(u, slug, dir, got));
+  // Links to the old site's own posts and pages become site-relative links.
   return md.replace(/https?:\/\/(www\.)?marksatterfield\.com\/(?=post\/|contact|about)/g, '/');
 }
 
-async function save(kind, slug, dir, data, md) {
+// --- Write one index.md: the "frontmatter" block between --- lines, then the body -------------
+async function save(dir, data, md) {
   await fs.mkdir(dir, { recursive: true });
-  const head = Object.entries(data).filter(([, v]) => v !== undefined)
-    .map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');
+  const head = Object.entries(data).filter(([, v]) => v !== undefined) // skip unset fields
+    .map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');          // JSON quoting is valid YAML
   await fs.writeFile(`${dir}/index.md`, `---\n${head}\n---\n\n${md}\n`);
 }
 
-for (const d of ['src/content/posts', 'src/content/pages', 'public/images', 'public/files']) await fs.rm(d, { recursive: true, force: true });
+// --- Start clean: remove everything a previous import produced ------------------------------------
+for (const d of ['src/content/posts', 'src/content/pages', 'public/images', 'public/files']) {
+  await fs.rm(d, { recursive: true, force: true });
+}
 
+// --- Posts ------------------------------------------------------------------------------------------------
 const posts = await api('posts');
 for (const p of posts) {
   const dir = `src/content/posts/${p.slug}`, got = new Map();
   await fs.mkdir(dir, { recursive: true });
+  // The featured image (if any) becomes the post's top/card image.
   const feat = p._embedded?.['wp:featuredmedia']?.[0]?.source_url;
   const image = feat && await grab(feat, p.slug, dir, got);
-  await save('posts', p.slug, dir, {
-    title: text(p.title.rendered), date: p.date.slice(0, 10),
+  await save(dir, {
+    title: text(p.title.rendered),
+    date: p.date.slice(0, 10),
     updated: p.modified.slice(0, 10) !== p.date.slice(0, 10) ? p.modified.slice(0, 10) : undefined,
     description: text(p.excerpt.rendered).slice(0, 220),
-    categories: (p._embedded?.['wp:term']?.[0] ?? []).map((c) => text(c.name)),
-    tags: (p._embedded?.['wp:term']?.[1] ?? []).map((c) => text(c.name)),
-    image, imageAlt: image ? p._embedded?.['wp:featuredmedia']?.[0]?.alt_text ?? '' : undefined,
-    draft: false, featured: false,
+    categories: (p._embedded?.['wp:term']?.[0] ?? []).map((c) => text(c.name)), // WordPress categories
+    tags: (p._embedded?.['wp:term']?.[1] ?? []).map((c) => text(c.name)),       // WordPress tags
+    image,
+    imageAlt: image ? p._embedded?.['wp:featuredmedia']?.[0]?.alt_text ?? '' : undefined,
+    imageCredit: image ? '' : undefined, // fill in who made the image
+    draft: false,
+    featured: false,
   }, await body(p.content.rendered, p.slug, dir, got));
 }
+
+// --- Pages (About, Contact, ...) ------------------------------------------------------------------------------
 const pages = await api('pages');
 for (const p of pages) {
   const dir = `src/content/pages/${p.slug}`;
-  await save('pages', p.slug, dir, { title: text(p.title.rendered) }, await body(p.content.rendered, p.slug, dir, new Map()));
+  await save(dir, { title: text(p.title.rendered) }, await body(p.content.rendered, p.slug, dir, new Map()));
 }
-for (const [slug, title, md] of [['about', 'About', 'Strategist and advisor working in technology and cyber risk.'], ['contact', 'Contact', 'Add your email or LinkedIn link here.']]) {
-  if (!pages.some((p) => p.slug === slug)) await save('pages', slug, `src/content/pages/${slug}`, { title }, md);
+// If WordPress had no About or Contact page, create a placeholder so the menu links work.
+for (const [slug, title, md] of [
+  ['about', 'About', 'Strategist and advisor working in technology and cyber risk.'],
+  ['contact', 'Contact', 'Add your email or LinkedIn link here.'],
+]) {
+  if (!pages.some((p) => p.slug === slug)) await save(`src/content/pages/${slug}`, { title }, md);
 }
 console.log(`Imported ${posts.length} posts and ${pages.length} pages`);

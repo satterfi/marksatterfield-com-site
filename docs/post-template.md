@@ -10,6 +10,7 @@ categories: ["Computer security"]
 tags: ["python", "cloud"]
 image: "./photo.jpg"         # optional: card and top-of-post image
 imageAlt: "Describe the image"
+imageCredit: "Photo by Mark Satterfield"   # who made it; shown as a caption
 draft: false                 # true hides it from the live site
 featured: false              # true puts it in the big spot on the home page
 ---

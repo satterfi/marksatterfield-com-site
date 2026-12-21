@@ -1,16 +1,25 @@
 ---
+// One page per category, listing its posts at /post/category/<name>/.
 import Base from 'site-theme/Base.astro';
 import Card from 'site-theme/Card.astro';
 import site from '../../../site.json';
 import { allPosts, day, slug } from '../../../lib';
+
 export async function getStaticPaths() {
   const posts = await allPosts();
+  // One page for each distinct category name used by any post.
   return [...new Set(posts.flatMap((p) => p.data.categories))].map((name) => ({
     params: { category: slug(name) },
     props: { name, posts: posts.filter((p) => p.data.categories.includes(name)) },
   }));
 }
+
 const { name, posts } = Astro.props;
-const cards = posts.map((p) => ({ title: p.data.title, description: p.data.description, date: day(p.data.date), url: `/post/${p.id}/`, image: p.data.image }));
+const cards = posts.map((p) => ({
+  title: p.data.title, description: p.data.description,
+  date: day(p.data.date), url: `/post/${p.id}/`, image: p.data.image,
+}));
 ---
-<Base {site} title={name}><div class="w"><h1>{name}</h1><div class="grid">{cards.map((p) => <Card {p} />)}</div></div></Base>
+<Base {site} title={name}>
+  <div class="w"><h1>{name}</h1><div class="grid">{cards.map((p) => <Card {p} />)}</div></div>
+</Base>
