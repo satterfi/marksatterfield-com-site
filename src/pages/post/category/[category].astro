@@ -1,5 +1,6 @@
 ---
 import Base from 'site-theme/Base.astro';
+import Card from 'site-theme/Card.astro';
 import site from '../../../site.json';
 import { allPosts, day, slug } from '../../../lib';
 export async function getStaticPaths() {
@@ -10,7 +11,6 @@ export async function getStaticPaths() {
   }));
 }
 const { name, posts } = Astro.props;
+const cards = posts.map((p) => ({ title: p.data.title, description: p.data.description, date: day(p.data.date), url: `/post/${p.id}/`, image: p.data.image }));
 ---
-<Base {site} title={name}><div class="w"><h1>{name}</h1><div class="grid">
-{posts.map((p) => <a class="card" href={`/post/${p.id}/`}>{p.data.image ? <img class="pic" src={p.data.image} alt="" loading="lazy" /> : <span class="pic" />}<div><small>{day(p.data.date)}</small><h3>{p.data.title}</h3><p>{p.data.description}</p></div></a>)}
-</div></div></Base>
+<Base {site} title={name}><div class="w"><h1>{name}</h1><div class="grid">{cards.map((p) => <Card {p} />)}</div></div></Base>
