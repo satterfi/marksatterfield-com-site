@@ -1,4 +1,4 @@
-backend: { name: github, repo: satterfi/marksatterfield.com-site, branch: main }
+backend: { name: github, repo: satterfi/marksatterfield-com-site, branch: main }
 collections:
   - name: posts
     label: Posts
