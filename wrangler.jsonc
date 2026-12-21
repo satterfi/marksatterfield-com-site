@@ -1,2 +1,6 @@
-{ "name": "marksatterfield-com", "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./dist", "not_found_handling": "404-page" } }
+// Cloudflare settings: publish the built site (the "dist" folder) as static files.
+{
+  "name": "marksatterfield-com",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}
