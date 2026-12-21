@@ -3,7 +3,12 @@ import Landing from 'site-theme/Landing.astro';
 import site from '../site.json';
 import { allPosts, day, slug } from '../lib';
 const all = await allPosts();
-const posts = all.map((p) => ({ ...p.data, date: day(p.data.date), url: `/post/${p.id}/` }));
+const lead = all.find((p) => p.data.featured);
+const ordered = lead ? [lead, ...all.filter((p) => p !== lead)] : all;
+const posts = ordered.map((p) => ({
+  title: p.data.title, description: p.data.description, date: day(p.data.date), url: `/post/${p.id}/`,
+  image: p.data.image,
+}));
 const topics = [...new Set(all.flatMap((p) => p.data.categories))].sort().map((name) => ({ name, url: `/post/category/${slug(name)}/` }));
 ---
 <Landing {site} {posts} {topics} />
