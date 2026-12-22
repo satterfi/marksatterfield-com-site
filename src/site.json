@@ -1,13 +1,33 @@
 {
+  "url": "https://www.marksatterfield.com",
   "look": "mark",
   "name": "Mark Satterfield",
   "headline": "Technology changes fast. Change with it.",
   "intro": "Strategist and advisor. Practical guidance on cyber risk, security and the technology behind your business.",
-  "postPrefix": "/post/",
+  "routes": {
+    "posts": "post",
+    "categories": "post/category",
+    "tags": "post/tag",
+    "tagCloud": "tags",
+    "archive": "articles"
+  },
+  "homeCount": 12,
+  "archive": {
+    "title": "Articles",
+    "intro": "Articles and presentations on computer security, WordPress, product reviews, privacy, the payment card industry and more. Filter the list or pick a topic."
+  },
+  "tagCloud": {
+    "title": "Tags",
+    "intro": "Every tag used across the articles. Bigger words appear on more articles."
+  },
   "nav": [
     {
       "label": "Articles",
-      "href": "/#latest"
+      "href": "/articles/"
+    },
+    {
+      "label": "Tags",
+      "href": "/tags/"
     },
     {
       "label": "About",
@@ -23,7 +43,11 @@
     "links": [
       {
         "label": "Articles",
-        "href": "/#latest"
+        "href": "/articles/"
+      },
+      {
+        "label": "Tags",
+        "href": "/tags/"
       },
       {
         "label": "About",
@@ -36,5 +60,39 @@
     ],
     "legal": "All material is presented free, for educational purposes."
   },
-  "style": {}
+  "style": {},
+  "redirects": {
+    "/articles-tag-cloud": "/tags/",
+    "/articles-random-carousel": "/articles/",
+    "/articles-all-articles-in-grid-format": "/articles/",
+    "/demystifying-technology": "/",
+    "/writings": "/articles/"
+  },
+  "import": {
+    "wordpress": "https://www.marksatterfield.com",
+    "extraApiBases": [
+      "https://www.marksatterfield.com/wp2/wp-json/wp/v2/"
+    ],
+    "pages": [
+      "about",
+      "contact"
+    ]
+  },
+  "home": {
+    "sections": [
+      "featured",
+      "topics",
+      "carousel",
+      "latest"
+    ],
+    "carousel": {
+      "title": "Explore",
+      "count": 10,
+      "order": "random"
+    },
+    "tagCloud": {
+      "title": "Popular tags",
+      "count": 30
+    }
+  }
 }
