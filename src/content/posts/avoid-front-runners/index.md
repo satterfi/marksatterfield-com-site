@@ -5,7 +5,7 @@ updated: "2023-07-11"
 description: "Have you ever had that perfect domain name, searched online, found it was available… only to have it taken away in the couple of days it took you to decide to buy?  That’s the thievery of front runners. This article is "
 categories: ["Computer security","Technology & business"]
 tags: ["domain name front run","front runners","hijacked domain","stolen domain"]
-image: "./wonder-woman-1694801-1920.jpg"
+image: "./avoid-the-front-runner-theft.webp"
 imageAlt: "Lasso that domain name before it gets away!"
 draft: false
 featured: false
