@@ -38,7 +38,7 @@ My professional background includes payment-card security, HIPAA and healthcare 
 
 # Why this site exists
 
-Technology changes fast. Organizations usually don't — at least not at the same speed, and not without help.
+It is true that Technology changes fast. It is equally true that Organizations usually don't — at least not without reasonable guidance.
 
 I write to close that gap: to make risk visible early enough to manage, to translate technical detail into decisions, and to keep the focus where it belongs — on people, operations, and outcomes, not on tools for their own sake.
 
