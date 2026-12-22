@@ -264,7 +264,7 @@ Do you have a shopping account at Wal-Mart, or Amazon, or Target?  Probably.  
 
 All these places are sources of leaks.  Every time you provide your personal information to anyone, anywhere, you are opening yourself up to potential leaks.  
 
-![Pixabay - JJust say no](./pixabay-say-no-3218695-1920.png)
+![Steal your soul](./ghost-out-of-the-machine.jpeg)
 
 Pixabay – JJust say no
 
