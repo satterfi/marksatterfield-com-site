@@ -114,7 +114,7 @@
       
     ],
     "carousel": {
-      "title": "Explore",
+      "title": "Random Explore",
       "count": 4,
       "order": "random"
     },
