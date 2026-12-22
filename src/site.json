@@ -115,7 +115,7 @@
     ],
     "carousel": {
       "title": "Explore",
-      "count": 6,
+      "count": 4,
       "order": "random"
     },
     "tagCloud": {
