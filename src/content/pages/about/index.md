@@ -1,5 +1,7 @@
 ---
 title: "About me"
+# Summary that search engines show for this page
+description: "About Mark Satterfield, technology strategist and cyber risk advisor."
 ---
 
 _Mark Satterfield  
