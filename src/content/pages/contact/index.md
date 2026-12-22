@@ -1,5 +1,7 @@
 ---
 title: "Contact"
+# Summary that search engines show for this page
+description: "About Mark Satterfield, technology strategist and cyber risk advisor."
 ---
 
 Thanks for stopping by!
