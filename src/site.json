@@ -57,24 +57,15 @@
   ],
   "_footer": "Footer text and links. legal follows the copyright year and site name.",
   "footer": {
-    "blurb": "Strategist and advisor writing practical guidance on cyber risk, security, and technology.",
     "links": [
-      {
-        "label": "Articles",
-        "href": "/articles/"
-      },
-      {
-        "label": "Tags",
-        "href": "/tags/"
-      },
-      {
-        "label": "About",
-        "href": "/about/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/marksatterfield"
+    }
     ],
     "legal": "All material is presented free, for educational purposes."
   },
@@ -99,11 +90,12 @@
       "contact"
     ]
   },
-  "_home": [ "Home page layout. sections = blocks shown, top to bottom:", 
+  "_home": [ 
+    "Home page layout. sections = blocks shown, top to bottom:", 
     "featured, topics, carousel, tagCloud, latest (keep featured first). ",
     "carousel: title, count, and order (\"random\" or \"latest\"). ",
-    "tagCloud: title and count, used only if tagCloud is listed in sections.",
-    "NOTE: Got rid of latest on the Home page... too much..."
+    "tagCloud: title and count, used only if tagCloud is listed in sections."
+    
   ],
   "home": {
     "sections": [
@@ -114,13 +106,13 @@
       
     ],
     "carousel": {
-      "title": "Explore",
-      "count": 6,
+      "title": "Random Explore",
+      "count": 4,
       "order": "random"
     },
     "tagCloud": {
       "title": "Popular tags",
-      "count": 10
+      "count": 8
     }
   }
 }
