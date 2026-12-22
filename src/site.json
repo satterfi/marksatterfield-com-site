@@ -25,7 +25,7 @@
     "archive": "articles"
   },
   "_homeCount": "Number of articles under Latest. The featured article is extra.",
-  "homeCount": 6,
+  "homeCount": 4,
   "_archive": "Heading and introduction on the all-articles page.",
   "archive": {
     "title": "Articles",
@@ -103,22 +103,24 @@
     "featured, topics, carousel, tagCloud, latest (keep featured first). ",
     "carousel: title, count, and order (\"random\" or \"latest\"). ",
     "tagCloud: title and count, used only if tagCloud is listed in sections.",
-    "NOTE: Got rid of Carousel on the Home page... too much..."
+    "NOTE: Got rid of latest on the Home page... too much..."
   ],
   "home": {
     "sections": [
       "featured",
       "topics",
-      "latest"
+      "carousel",
+      "tagCloud"
+      
     ],
     "carousel": {
       "title": "Explore",
-      "count": 10,
+      "count": 6,
       "order": "random"
     },
     "tagCloud": {
       "title": "Popular tags",
-      "count": 30
+      "count": 10
     }
   }
 }
