@@ -103,13 +103,14 @@
     "featured, topics, carousel, tagCloud, latest (keep featured first). ",
     "carousel: title, count, and order (\"random\" or \"latest\"). ",
     "tagCloud: title and count, used only if tagCloud is listed in sections.",
-    "NOTE: Got rid of Carousel on the Home page... too much..."
+    "NOTE: Got rid of latest on the Home page... too much..."
   ],
   "home": {
     "sections": [
       "featured",
       "topics",
-      "latest"
+      "carousel"
+      
     ],
     "carousel": {
       "title": "Explore",
