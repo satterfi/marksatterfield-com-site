@@ -34,7 +34,7 @@ This site is where I work through the problems I see in practice:
 
 * I hold a Master of Science in Computer Engineering from the University of South Florida, with an emphasis in artificial intelligence, data mining, and systems modeling, and a Bachelor of Science in Computer Engineering from the same university. My master's thesis applied neural networks to forecasting electrical power-plant cooling-water discharge temperatures — an early version of a theme that has followed my career: using models to understand complex systems before they surprise you.
 
-My professional background includes payment-card security, HIPAA and healthcare privacy, NIST-based controls, incident response, penetration testing and social engineering, reverse engineering, systems engineering, program management, and business-continuity planning. I have held PCI Professional and PCI Internal Security Assessor credentials and have participated in FBI InfraGard.
+* My professional background includes payment-card security, HIPAA and healthcare privacy, NIST-based controls, incident response, penetration testing and social engineering, reverse engineering, systems engineering, program management, and business-continuity planning. I have held PCI Professional and PCI Internal Security Assessor credentials and have participated in FBI InfraGard.
 
 # Why this site exists
 
