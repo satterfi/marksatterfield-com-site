@@ -4,8 +4,7 @@ title: "About me"
 description: "About Mark Satterfield, technology strategist and cyber risk advisor."
 ---
 
-_Mark Satterfield  
-Technology strategist_
+_Mark Satterfield, Technology strategist_
 
 
 Technology is **everywhere**.  Whether relying on the local power company, or accessing the internet, or pumping the gas in our cars, or the ubiquitous “Internet of Things” like our Internet enabled thermostat and WiFi LED light bulbs, we live in a world filled with technology.
