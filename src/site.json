@@ -1,9 +1,22 @@
 {
+  "_about": [
+    "PURPOSE: settings for marksatterfield.com. The chalkline-theme reads this file at build time.",
+    "Change wording, menus and home page layout here; no theme release is needed.",
+    "NOTES: JSON has no comments, so entries starting with _ are notes. The theme ignores them.",
+    "Never put a note inside \"style\" or \"redirects\": every entry there is treated as a real setting.",
+    "Keep double quotes around text and no comma after the last item in a list or block."
+  ],
+  "_url": "The site's public address.",
   "url": "https://www.marksatterfield.com",
+  "_look": "Color and font set: \"mark\" (navy and yellow) or \"miami\" (teal and coral).",
   "look": "mark",
+  "_name": "Site name: shown in the header, footer and browser tab.",
   "name": "Mark Satterfield",
+  "_headline": "Large heading at the top of the home page.",
   "headline": "Technology changes fast. Change with it.",
+  "_intro": "Sentence under the headline. Also the default search engine description.",
   "intro": "Strategist and advisor. Practical guidance on cyber risk, security, and the technology behind your business.",
+  "_routes": "Web address folders for posts, categories, tags, the tag cloud page and the all-articles page. Changing these breaks existing links. \"\" for tagCloud or archive turns that page off.",
   "routes": {
     "posts": "post",
     "categories": "post/category",
@@ -11,15 +24,19 @@
     "tagCloud": "tags",
     "archive": "articles"
   },
+  "_homeCount": "Number of articles under Latest. The featured article is extra.",
   "homeCount": 6,
+  "_archive": "Heading and introduction on the all-articles page.",
   "archive": {
     "title": "Articles",
     "intro": "Articles and presentations on computer security, WordPress, product reviews, privacy, the payment card industry, and more. Filter the list or pick a topic."
   },
+  "_tagCloud": "Heading and introduction on the tags page.",
   "tagCloud": {
     "title": "Tags",
     "intro": "Every tag used across the articles. Bigger words appear on more articles."
   },
+  "_nav": "Header menu, left to right. label = text shown, href = page it opens.",
   "nav": [
     {
       "label": "Articles",
@@ -38,6 +55,7 @@
       "href": "/contact/"
     }
   ],
+  "_footer": "Footer text and links. legal follows the copyright year and site name.",
   "footer": {
     "blurb": "Strategist and advisor writing practical guidance on cyber risk, security, and technology.",
     "links": [
@@ -60,7 +78,9 @@
     ],
     "legal": "All material is presented free, for educational purposes."
   },
+  "_style": "Optional look overrides, for example {\"--cols\": \"3\", \"--page\": \"72rem\"}. {} means none.",
   "style": {},
+  "_redirects": "Forwards old addresses (left) to new ones (right).",
   "redirects": {
     "/articles-tag-cloud": "/tags/",
     "/articles-random-carousel": "/articles/",
@@ -68,6 +88,7 @@
     "/demystifying-technology": "/",
     "/writings": "/articles/"
   },
+  "_import": "Used only by the WordPress import. WARNING: the import deletes and rebuilds all posts and pages.",
   "import": {
     "wordpress": "https://www.marksatterfield.com",
     "extraApiBases": [
@@ -78,11 +99,16 @@
       "contact"
     ]
   },
+  "_home": { "Home page layout. sections = blocks shown, top to bottom:", 
+    "featured, topics, carousel, tagCloud, latest (keep featured first). ",
+    "carousel: title, count, and order (\"random\" or \"latest\"). ",
+    "tagCloud: title and count, used only if tagCloud is listed in sections.",
+    "NOTE: Got rid of Carousel on the Home page... too much..."
+  },
   "home": {
     "sections": [
       "featured",
       "topics",
-      "carousel",
       "latest"
     ],
     "carousel": {
