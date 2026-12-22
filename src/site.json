@@ -99,7 +99,12 @@
       "contact"
     ]
   },
-  "_home": "Home page layout. sections = blocks shown, top to bottom: featured, topics, carousel, tagCloud, latest (keep featured first). carousel: title, count, and order (\"random\" or \"latest\"). tagCloud: title and count, used only if tagCloud is listed in sections.",
+  "_home": { "Home page layout. sections = blocks shown, top to bottom:", 
+    "featured, topics, carousel, tagCloud, latest (keep featured first). ",
+    "carousel: title, count, and order (\"random\" or \"latest\"). ",
+    "tagCloud: title and count, used only if tagCloud is listed in sections.",
+    "NOTE: Got rid of Carousel on the Home page... too much..."
+  },
   "home": {
     "sections": [
       "featured",
