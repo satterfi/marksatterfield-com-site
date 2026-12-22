@@ -11,7 +11,7 @@
     "tagCloud": "tags",
     "archive": "articles"
   },
-  "homeCount": 12,
+  "homeCount": 6,
   "archive": {
     "title": "Articles",
     "intro": "Articles and presentations on computer security, WordPress, product reviews, privacy, the payment card industry, and more. Filter the list or pick a topic."
