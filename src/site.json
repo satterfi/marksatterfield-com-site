@@ -3,7 +3,7 @@
   "look": "mark",
   "name": "Mark Satterfield",
   "headline": "Technology changes fast. Change with it.",
-  "intro": "Strategist and advisor. Practical guidance on cyber risk, security and the technology behind your business.",
+  "intro": "Strategist and advisor. Practical guidance on cyber risk, security, and the technology behind your business.",
   "routes": {
     "posts": "post",
     "categories": "post/category",
@@ -11,10 +11,10 @@
     "tagCloud": "tags",
     "archive": "articles"
   },
-  "homeCount": 12,
+  "homeCount": 6,
   "archive": {
     "title": "Articles",
-    "intro": "Articles and presentations on computer security, WordPress, product reviews, privacy, the payment card industry and more. Filter the list or pick a topic."
+    "intro": "Articles and presentations on computer security, WordPress, product reviews, privacy, the payment card industry, and more. Filter the list or pick a topic."
   },
   "tagCloud": {
     "title": "Tags",

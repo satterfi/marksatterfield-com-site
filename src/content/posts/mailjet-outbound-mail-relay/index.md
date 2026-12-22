@@ -2,7 +2,7 @@
 title: "WordPress Plugins – 2.1 Interact with your users – Mailjet Outbound mail relay"
 date: "2019-01-22"
 updated: "2023-05-10"
-description: "Emails are integratl to business.  Whether for transacitional email to change a user password, or as marketing campain, this Mailjet configurator is for you."
+description: "Emails are a cornerstone for business.  Whether for transactional email to change a user password, or for marketing campaigns, this Mailjet configurator is for you."
 categories: ["WordPress"]
 tags: ["mail","mail relay","mailjet","outbound mail","wordpress","wordpress mail"]
 image: "./pixabay-mailbox-595854-1920.jpg"

@@ -2,13 +2,13 @@
 title: "Medical Device Cyber Security: Challenges, Guidance, and Best Practices for Secure Deployment"
 date: "2024-08-22"
 updated: "2024-08-23"
-description: "Last update: 2023-08-04 1. Background Cyberattacks on medical devices are a growing threat to patient safety. Cybersecurity threats to healthcare have increased in both frequency and severity, and continue to be clinical"
+description: "Cyberattacks on medical devices are a growing threat to patient safety. Cybersecurity threats to healthcare have increased in both frequency and severity, and continue to be clinical"
 categories: ["Computer security"]
 tags: []
 image: "./unnamed.png"
 imageAlt: "Medical devices attacked by cyber criminals"
 draft: false
-featured: false
+featured: true
 ---
 
 _Last update: 2023-08-04_
