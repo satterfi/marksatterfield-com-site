@@ -104,7 +104,6 @@
     "sections": [
       "featured",
       "topics",
-      "carousel",
       "latest"
     ],
     "carousel": {
