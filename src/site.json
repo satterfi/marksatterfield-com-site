@@ -25,7 +25,7 @@
     "archive": "articles"
   },
   "_homeCount": "Number of articles under Latest. The featured article is extra.",
-  "homeCount": 6,
+  "homeCount": 4,
   "_archive": "Heading and introduction on the all-articles page.",
   "archive": {
     "title": "Articles",
