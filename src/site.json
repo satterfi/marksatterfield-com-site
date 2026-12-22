@@ -109,17 +109,18 @@
     "sections": [
       "featured",
       "topics",
-      "carousel"
+      "carousel",
+      "tagCloud"
       
     ],
     "carousel": {
       "title": "Explore",
-      "count": 10,
+      "count": 6,
       "order": "random"
     },
     "tagCloud": {
       "title": "Popular tags",
-      "count": 30
+      "count": 10
     }
   }
 }
