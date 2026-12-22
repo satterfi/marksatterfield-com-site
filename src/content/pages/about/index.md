@@ -17,7 +17,10 @@ My work has moved between defense, intelligence, research, and healthcare, but t
 
 At Baptist Health South Florida, I work on IT security and healthcare analytics in an environment where cybersecurity is not an abstract discipline. A compromised device can delay care. A weak process can expose patient information. A poorly understood vendor system can become a doorway into the wider enterprise. My approach is practical: document the interfaces, model the threat, assume compromise is possible, and build compensating controls around systems that cannot simply be patched, replaced, or wished into compliance.
 
-That same discipline shaped my earlier work. At Carnegie Mellon University's Software Engineering Institute, I managed work in malicious-code analysis and cyber threat and vulnerability assessment. At Raytheon, I led cyber information-operations programs, reverse-engineered protocols, analyzed executable code, and helped build testbeds for assessing proprietary embedded systems. At Northrop Grumman, I led a $250 million, multi-year program with more than 50 geographically distributed contributors, architected computing infrastructure for airborne battle management, and managed a worldwide, secure, 24×7 distributed mission-operations network.
+That same discipline shaped my lifetime of work. 
+* At Carnegie Mellon University's Software Engineering Institute, I managed work in malicious-code, cyber threat activity, and vulnerability assessment.
+* At Raytheon, I led cyber Information-Operations programs in the Federal space, reverse-engineered protocols, analyzed executable code, and helped build testbeds for assessing proprietary embedded systems.
+* At Northrop Grumman, I led a $250 million, multi-year program with more than 50 geographically distributed contributors, architected computing infrastructure for airborne battle management, and managed a worldwide, secure, 24×7 distributed mission-operations network.
 
 Those assignments taught me that security is never only a technical problem. It is also a problem of incentives, contracts, schedules, budgets, human behavior, and organizational honesty. The strongest control on paper fails if nobody owns it, nobody can operate it, or the agreement behind it was never actually made. As I put it in my medical-device security guidance: informal agreements are not obligations.
 
