@@ -2,7 +2,7 @@
 title: "Reviving Your Website: Dead Link Checkers for Seamless Online Experiences"
 date: "2021-06-16"
 updated: "2023-07-11"
-description: "The user experience is paramount to revisits.  Dead links are frustrating for users, and reduces that “first” (or second!)_ impression.  This article provides a few dead link checkers to validate a site’s internal and ou"
+description: "The user experience is paramount to revisits.  Dead links are frustrating for users, and reduces that “first” (or second!) impression.  This article provides a few dead link checkers to validate a site’s internal and ou"
 categories: ["Computer security","Technology & business"]
 tags: []
 image: "./pixabay-link-arrows-glitter-arrows-4477408-1920.png"
