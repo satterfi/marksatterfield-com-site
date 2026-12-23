@@ -73,11 +73,7 @@
   "style": {},
   "_redirects": "Forwards old addresses (left) to new ones (right).",
   "redirects": {
-    "/articles-tag-cloud": "/tags/",
-    "/articles-random-carousel": "/articles/",
-    "/articles-all-articles-in-grid-format": "/articles/",
-    "/demystifying-technology": "/",
-    "/writings": "/articles/"
+    
   },
   "_import": "Used only by the WordPress import. WARNING: the import deletes and rebuilds all posts and pages.",
   "import": {
