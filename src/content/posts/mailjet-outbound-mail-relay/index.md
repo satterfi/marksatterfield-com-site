@@ -167,7 +167,9 @@ Send email as
 
 Add another email address
 
-6\. Add the name that you’d like to be known by, as well as an email address that you’ve configured in Mailjet[](https://www.marksatterfield.com/wp2/wp2/wordpress-plugins-mail-handler/mailjet-gmail-add-another-email/)
+6\. Add the name that you’d like to be known by, as well as an email address that you’ve configured in Mailjet
+
+![](https://www.marksatterfield.com/wp2/wp2/wordpress-plugins-mail-handler/mailjet-gmail-add-another-email/)
 
 ![](./image-15.png)
 
