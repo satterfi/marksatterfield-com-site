@@ -21,6 +21,10 @@ const UPLOAD = /https?:\/\/(?:i\d\.wp\.com\/)?(?:www\.)?marksatterfield\.com\/(?
 // because those WordPress pages will disappear.
 const LINKED = /\[(!\[[^\]]*\]\([^)]*\))\]\(https?:\/\/(?:www\.)?marksatterfield\.com\/wp2\/[^)]*\)/g;
 
+// Folders where WordPress may really keep its uploads. Old links can point to a
+// folder that no longer exists, so each of these is tried in turn.
+const FOLDERS = ['/wp2/wp2/wp', '/wp2/wp2', '/wp2/wp', '/wp2', '/wp', ''];
+
 // Download one address. Returns the bytes, or null if it is not a working image.
 async function download(url) {
   try {
@@ -49,11 +53,20 @@ for (const name of await readdir(ROOT, { recursive: true })) {
     // WordPress names small copies photo-300x200.jpg; try the full-size file first
     const original = clean.replace(/-\d+x\d+(?=\.\w+$)/, '');
 
+    // Try the linked folder first, then every other folder; full size before small copy
+    const linked = clean.slice(SITE.length).split('/wp-content/')[0];
+    const candidates = new Set();
+    for (const folder of [linked, ...FOLDERS]) {
+      for (const address of [original, clean]) {
+        candidates.add(`${SITE}${folder}/wp-content/${address.split('/wp-content/')[1]}`);
+      }
+    }
+
     let data = null;
     let used = original;
-    for (const candidate of new Set([original, clean])) {
+    for (const candidate of candidates) {
       data = await download(candidate);
-      if (data) { used = candidate; break; }
+      if (data) { used = candidate; console.log(`Found ${candidate}`); break; }
     }
     if (!data) { failed.push(`${file}: ${url}`); continue; } // keep the old link
 
