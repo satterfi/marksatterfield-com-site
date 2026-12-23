@@ -22,7 +22,7 @@ Table Of Contents
 3.  [Buying time for the operator](#buying-time-for-the-operator)
 4.  [Final thoughts](#final-thoughts)
 
-_Disclaimer: I am not a lawyer, and I do not play one on television. I am however familiar with social engineering. I can tell you, in my professional opinion, of all the things that never happened, this never happened the most. ![😉](https://static.xx.fbcdn.net/images/emoji.php/v9/tb0/1.5/16/1f609.png)_ 
+_Disclaimer: I am not a lawyer, and I do not play one on television. I am however familiar with social engineering. I can tell you, in my professional opinion, of all the things that never happened, this never happened the most._ 
 
 But… really? Is this for real? Or is it fear mongering, which is quite common on the internet? With a simple one word answer, can someone really steal my identity, or obligate me to a purchase?
 
