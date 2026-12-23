@@ -63,7 +63,7 @@ I need to start this article with a few disclaimers.  No, I am not a lawyer.  
 
 Pixabay – you are compromised
 
-Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](https://www.marksatterfield.com/wp2/wp2/post/phish-for-fun-and-profit/) or by way of [corporate breach](https://www.marksatterfield.com/wp2/wp2/post/identity-theft/), consider your information compromised.
+Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](/post/phish-for-fun-and-profit/) or by way of [corporate breach](/post/identity-theft/), consider your information compromised.
 
 It also doesn’t matter whether today, at this limited moment in time, you have not been compromised.  Chances are that your very personal information has been compromised, or will be compromised soon.
 
@@ -157,4 +157,3 @@ If in doubt about providing your personal information, Just Say No.  You might 
 9.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  [https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated](https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated)
 10.  “FTC, how to place a fraud alert”,  [https://www.consumer.ftc.gov/articles/0275-place-fraud-alert](https://www.consumer.ftc.gov/articles/0275-place-fraud-alert)
 
-_If you have any questions or comments on this article please leave me a note by [clicking here](https://www.marksatterfield.com/wp2/wp2/contact/)._

@@ -89,7 +89,7 @@ I need to start this article with a few disclaimers.  No, I am not a lawyer.  
 
 ## 1\. Have I already been hacked?
 
-Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](https://www.marksatterfield.com/wp2/wp2/post/phish-for-fun-and-profit/) or by way of corporate breach, consider your information compromised. To name a few famous breaches:
+Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](/post/phish-for-fun-and-profit/) or by way of corporate breach, consider your information compromised. To name a few famous breaches:
 
 ![Pixabay - exfilled by aliens](./pixabay-exfilled-by-aliens-sign-2881876-1280.png)
 
