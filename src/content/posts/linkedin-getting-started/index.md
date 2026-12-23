@@ -49,7 +49,7 @@ Before embarking on your LinkedIn journey, it is good to understand how other pe
 
 ### LinkedIn is a Searchable database
 
-![Detective](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2020/07/detective-1424831-297x300.png)
+![Detective](./2020-07-detective-1424831.png)
 
 Detective
 
@@ -71,7 +71,7 @@ Now flip the script. Say you are that forensic accountant with international est
 
 Creating your LinkedIn profile is easy, but there are quite a few options and many ways to do this imperfectly.
 
-![Create yourself!](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2020/07/Pixabay-create-1864718_1920-300x200.jpg)
+![Create yourself!](./2020-07-pixabay-create-1864718-1920.jpg)
 
 Create yourself!
 
@@ -107,7 +107,7 @@ List awards. Make your profile stand out!
 
 ## 3\. Get connected!
 
-![Get connected!](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2020/07/Pixabay-connection-hand-1917895_1920-300x225.png)
+![Get connected!](./2020-07-pixabay-connection-hand-1917895-1920.png)
 
 Get connected!
 
@@ -135,7 +135,7 @@ Individual connections are the LinkedIn cornerstone. Connect with those you know
 
 ## 5\. Get creative!
 
-![Paper](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2020/07/pixabay-paper-3204064_1920-300x175.jpg)
+![Paper](./2020-07-pixabay-paper-3204064-1920.jpg)
 
 Paper
 

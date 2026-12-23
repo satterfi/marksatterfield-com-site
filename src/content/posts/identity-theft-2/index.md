@@ -51,7 +51,7 @@ Table Of Contents
 
 ## 1\. Disclaimer
 
-![Pixabay - justice](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/Pixabay-justice-2060093_1920-300x200.jpg)
+![Pixabay - justice](./2019-01-pixabay-justice-2060093-1920.jpg)
 
 Pixabay – I’m no lawyer!
 
@@ -59,7 +59,7 @@ I need to start this article with a few disclaimers.  No, I am not a lawyer.  
 
 ## 2\. How can I find out if my information has been compromised?
 
-![Pixabay - you are compromised](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/Pixabay-exfilled-by-aliens-sign-2881876_1280-300x251.png)
+![Pixabay - you are compromised](./2019-01-pixabay-exfilled-by-aliens-sign-2881876-1280.png)
 
 Pixabay – you are compromised
 
@@ -73,7 +73,7 @@ Even worse, if you start poking around the dark web, you may wind up getting eve
 
 ## 3\. That wasn’t very helpful! 
 
-![Pixabay - help](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/Pixabay-help-153094_1280-300x252.png)
+![Pixabay - help](./2019-01-pixabay-help-153094-1280.png)
 
 Pixabay – That wasn’t very helpful
 
@@ -81,7 +81,7 @@ Hey sorry about that, but it is important to understand that you cannot effectiv
 
 ## 4\. What you can do
 
-![Pixabay - we can do it!](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/Pixabay-we-can-do-it-poster-316690_1280-232x300.jpg)
+![Pixabay - we can do it!](./2019-01-pixabay-we-can-do-it-poster-316690-1280.jpg)
 
 Pixabay – we can do it!
 
@@ -125,7 +125,7 @@ Many people are asking me about LifeLock, and other identity theft protection c
 
 ## 5\. A few famous last words
 
-![Pixabay - mic drop](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/Pixabay-mic-drop-drop-2945055_1920-300x200.jpg)
+![Pixabay - mic drop](./2019-01-pixabay-mic-drop-drop-2945055-1920.jpg)
 
 Pixabay – famous last words
 
@@ -137,7 +137,7 @@ All these places are sources of leaks.  Every time you provide your personal in
 
 When faced with a request for your personal information, consider alternatives.  Instead of signing up for postpaid cell service, opt for prepaid where your identity is not provided to that company.  When signing up for services, ask about alternatives.  Discuss what the company has in place to accommodate foreign nationals, who do not have a social security number and are still here in the United States legally.   There are usually options, but most companies are going to try to hard nose the request for your personal information.
 
-![Pixabay - say-no](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/Pixabay-say-no-3218695_1920-300x201.png)
+![Pixabay - say-no](./2019-01-pixabay-say-no-3218695-1920.png)
 
   
 Pixabay – say-no

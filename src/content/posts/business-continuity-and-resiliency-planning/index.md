@@ -5,8 +5,8 @@ updated: "2023-05-10"
 description: "Business Continuity Planning (BCP) is the pre-planning effort put in to make sure your business continues to operate even during adverse situations. BCP is the work put in before those imperfect days, in order to smoothl"
 categories: ["Technology & business"]
 tags: ["BCP","business continuity","business continuity planning","business planning","disaster recovery","DR"]
-image: "./goal-plan-success.jpg"
-imageAlt: "Goal-Plan-Success"
+image: "./gemini-circle-of-planning.jpeg"
+imageAlt: "Gemini created - circle of planning to success"
 draft: false
 featured: false
 ---

@@ -60,7 +60,7 @@ In the early and mid 1980s, NSF (the National Science Foundation) established a 
 
 In 1988, a young Cornell student named Robert Morris created an application intended to search the interconnected network for all computer assets, and report back what it could find out about each of the end nodes. The intent was to gauge the size of the “internet” by replicating the application to each of a particular computer’s peers using a sequence of weak passwords and services available universally known at the time. The application then called back to a central server to identify “node alive” status.
 
-![Pixabay nasty computer worm](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/03/Pixabay-Worm-computer-152796_1280-300x295.png)
+![Pixabay nasty computer worm](./2019-03-pixabay-worm-computer-152796-1280.png)
 
 Pixabay nasty computer worm!
 

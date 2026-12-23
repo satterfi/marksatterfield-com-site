@@ -5,7 +5,7 @@ updated: "2024-08-23"
 description: "Cyberattacks on medical devices are a growing threat to patient safety. Cybersecurity threats to healthcare have increased in both frequency and severity, and continue to be clinical"
 categories: ["Computer security"]
 tags: []
-image: "./unnamed.png"
+image: "./medical-device-cybersecurity.jpeg"
 imageAlt: "Medical devices attacked by cyber criminals"
 draft: false
 featured: true

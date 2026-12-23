@@ -37,7 +37,7 @@ Table Of Content
 6.  [The final product!](#the-final-product)
 7.  [Acknowledgement](#acknowledgement)
 
-![Featured Image shading from Key Largo with WordPress 2019 Gutenberg darkening and color enhancement](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Darkened-Featured-Image-1024x515.png)
+![Featured Image shading from Key Largo with WordPress 2019 Gutenberg darkening and color enhancement](./2019-01-wp-darkened-featured-image.png)
 
 Darkened and Color Enhanced by default Featured Image
 
@@ -55,7 +55,7 @@ There are only two configuration items to make all this happen. The first is to 
 
 ## 1\. Log in as Administrator
 
-![The WordPress menu when you Login to WordPress as Administrator](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Appearance-1-300x205.png)
+![The WordPress menu when you Login to WordPress as Administrator](./2019-01-wp-appearance-1.png)
 
 Login to WordPress as Administrator
 
@@ -69,7 +69,7 @@ The first step is to disable the filter.
 
 ### Go to Customizer
 
-![WordPress menu - Appearance > Customize](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Customizer-300x89.png)
+![WordPress menu - Appearance > Customize](./2019-01-wp-customizer.png)
 
 WordPress menu – Appearance > Customize
 
@@ -77,7 +77,7 @@ Click through to the 2019 Theme Customizer.
 
 ### Go to Colors
 
-![Active Theme 2019 > Colors](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Colors-300x185.png)
+![Active Theme 2019 > Colors](./2019-01-wp-colors.png)
 
 Active Theme 2019 > Colors
 
@@ -85,7 +85,7 @@ Click through to the Colors menu.
 
 ### Disable Filter
 
-![Colors Primary Color Default & Disable Filter](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Apply-a-filter-300x279.png)
+![Colors Primary Color Default & Disable Filter](./2019-01-wp-apply-a-filter.png)
 
 Colors Primary Color Default & Disable Filter
 
@@ -95,7 +95,7 @@ While you change the default, keep a note of this option! You might even conside
 
 Before you continue with the next step you should go check your Featured Image. It might be to your liking! Here is what mine looked like.
 
-![Darkened but not color enhanced Featured Image](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Darkened-but-not-colored-Featured-Image-1024x517.png)
+![Darkened but not color enhanced Featured Image](./2019-01-wp-darkened-but-not-colored-featured-image.png)
 
 Darkened but not color enhanced Featured Image
 
@@ -105,7 +105,7 @@ The second step is to update the CSS.
 
 ### Open the Additional CSS editor
 
-![WordPress 2019 Theme Additional CSS editor](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/image-222x300.png)
+![WordPress 2019 Theme Additional CSS editor](./2019-01-image.png)
 
 WordPress 2019 Theme Additional CSS editor
 
@@ -115,7 +115,7 @@ On the Twenty Nineteen theme Customizer page, there is a link to “Additional C
 
 ### Add featured image CSS
 
-![Additional CSS editor](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/image-1.png)
+![Additional CSS editor](./2019-01-image-1.png)
 
 Additional CSS editor
 
@@ -129,7 +129,7 @@ The Additional CSS area will look like this when you are done. And your Featured
 
 ## 4\. Publish
 
-![Theme Publish](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/image-2-300x187.png)
+![Theme Publish](./2019-01-image-2.png)
 
 Theme Publish
 
@@ -139,7 +139,7 @@ Click the Publish button at the top of the page, and you are done!
 
 This is the way the image was supposed to look.
 
-![Featured Image with no color enhancements](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/01/WP-Featured-Image-with-no-color-enhancements-1024x508.png)
+![Featured Image with no color enhancements](./2019-01-wp-featured-image-with-no-color-enhancements.png)
 
 Featured Image with no color enhancements
 

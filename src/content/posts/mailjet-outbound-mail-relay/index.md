@@ -67,7 +67,7 @@ Here are the steps:
 *   Follow the directions to configure “Set up SPF”
 *   Follow the directions to configure “Set up DomainKeys/DKIM”
 
-![](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/image-4-1024x263.png)
+![](./2019-04-image-4.png)
 
 SPM & DKIM setup
 

@@ -22,7 +22,7 @@ Table Of Contents
 
 ## Mark at Mercedes Benz corporate run 2019
 
-[![Mark Satterfield at the 2019 Mercedes Benz Miami Corporate Run](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-at-the-2019-Mercedes-Benz-Miami-Corporate-Run-1024x768.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-at-the-2019-mercedes-benz-miami-corporate-run/)
+![Mark Satterfield at the 2019 Mercedes Benz Miami Corporate Run](./2019-04-mark-satterfield-at-the-2019-mercedes-benz-miami-corporate-run.jpg)
 
 Mark Satterfield at the 2019 Mercedes Benz Miami Corporate Run  
 
@@ -30,7 +30,7 @@ Mark Satterfield at the 2019 Mercedes Benz Miami Corporate Run. Time was what I 
 
 ## Mark and dad 2019
 
-[![Mark Satterfield and dad 2019](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-and-James-Satterfield-2019-1024x727.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-and-james-satterfield-2019/)
+![Mark Satterfield and dad 2019](./2019-04-mark-and-james-satterfield-2019.jpg)
 
 Mark Satterfield and dad 2019
 
@@ -38,7 +38,7 @@ Mark Satterfield and dad 2019, Easter Sunday. He looks great!
 
 ## Mark exercising 2019
 
-[![Mark Satterfield and Dad on an evening run through the neighborhood 2019](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-and-James-Satterfield-on-an-evening-run-through-the-neighborhood-2019-1024x768.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-and-james-satterfield-on-an-evening-run-through-the-neighborhood-2019/)
+![Mark Satterfield and Dad on an evening run through the neighborhood 2019](./2019-04-mark-and-james-satterfield-on-an-evening-run-through-the-neighborhood-2019.jpg)
 
 Mark Satterfield and Dad on an evening run through the neighborhood 2019
 
@@ -46,7 +46,7 @@ Mark and James Satterfield on an evening run through the neighborhood 2019 . A f
 
 ## Mark Key Largo 2019
 
-[![Mark Satterfield Key Largo 2019](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-Key-Largo-2019-559x1024.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-key-largo-2019/)
+![Mark Satterfield Key Largo 2019](./2019-04-mark-satterfield-key-largo-2019.jpg)
 
 Mark Satterfield Key Largo 2019
 
@@ -54,7 +54,7 @@ Mark Satterfield Key Largo 2019. Never a bad sunset! This happened to be the bes
 
 ## Mark at Freestyle concert 2019
 
-[![](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-at-Miramar-Freestyle-concert-2019-741x1024.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-at-miramar-freestyle-concert-2019/)
+![](./2019-04-mark-satterfield-at-miramar-freestyle-concert-2019.jpg)
 
 Mark Satterfield at Miramar Freestyle concert 2019
 
@@ -62,7 +62,7 @@ Mark Satterfield at Miramar Freestyle concert 2019 , a great time with a great f
 
 ## Mark running in the rain! 2019
 
-[![Mark Satterfield 2019 after a long run and getting caught in the rain](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-2019-after-a-long-run-and-getting-caught-in-the-rain-650x1024.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-2019-after-a-long-run-and-getting-caught-in-the-rain/)
+![Mark Satterfield 2019 after a long run and getting caught in the rain](./2019-04-mark-satterfield-2019-after-a-long-run-and-getting-caught-in-the-rain.jpg)
 
 Mark Satterfield 2019 after a long run and getting caught in the rain
 
@@ -84,7 +84,7 @@ For me? Those lyrics now that I’m over fifty would likely be
 
 ## Mark at Irish themed birthday party 2019
 
-[![Mark Satterfield at an Irish themed birthday party 2019](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-at-an-Irish-themed-birthday-party-2019-768x1024.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-at-an-irish-themed-birthday-party-2019/)
+![Mark Satterfield at an Irish themed birthday party 2019](./2019-04-mark-satterfield-at-an-irish-themed-birthday-party-2019.jpg)
 
 Mark Satterfield at an Irish themed birthday party 2019
 
@@ -92,7 +92,7 @@ Mark Satterfield at an Irish themed birthday party 2019 . The luck of the Irish?
 
 ## Mark and dad exercising 2019
 
-[![Mark Satterfield and Dad - 2019 exercising](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-and-James-Satterfield-2019-exercising-1024x768.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-and-james-satterfield-2019-exercising/)
+![Mark Satterfield and Dad - 2019 exercising](./2019-04-mark-and-james-satterfield-2019-exercising.jpg)
 
 Mark Satterfield and Dad – 2019 exercising
 
@@ -100,7 +100,7 @@ Mark Satterfield and James Satterfield – 2019 exercising . We’ve been exerci
 
 ## Mark waiting for a speech 2019
 
-[![Mark Satterfield 2019 - preparing for a speech](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-2019-preparing-for-a-speech-768x1024.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-2019-preparing-for-a-speech/)
+![Mark Satterfield 2019 - preparing for a speech](./2019-04-mark-satterfield-2019-preparing-for-a-speech.jpg)
 
 Mark Satterfield 2019 – preparing for a speech
 
@@ -108,7 +108,7 @@ Mark Satterfield 2019 – preparing for a speech. Had an engagement related to p
 
 ## Waiting on a friend 2019
 
-[![](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-2019-waiting-on-a-few-friends-768x1024.jpg)](https://www.marksatterfield.com/wp2/wp2/977-2/mark-satterfield-2019-waiting-on-a-few-friends/)
+![](./2019-04-mark-satterfield-2019-waiting-on-a-few-friends.jpg)
 
 Mark Satterfield 2019 – waiting on a few friends
 
@@ -125,7 +125,7 @@ Mark Satterfield 2019 – waiting on a few friends. Those “downtime” times a
 
 ## HIIT exercise 2018
 
-![Mark Satterfield 2018 - after a hard HIIT exercise](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-2018-after-a-hard-HIIT-exercise.jpg)
+![Mark Satterfield 2018 - after a hard HIIT exercise](./2019-04-mark-satterfield-2018-after-a-hard-hiit-exercise.jpg)
 
 Mark Satterfield 2018 – after a hard HIIT exercise
 
@@ -133,7 +133,7 @@ A great High Intensity Interval Training exercise!
 
 ## Mark after a Bootcamp 2018
 
-![Mark Satterfield 2018 - super hard bootcamp!](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-2018-super-hard-HIIT--768x1024.jpg)
+![Mark Satterfield 2018 - super hard bootcamp!](./2019-04-mark-satterfield-2018-super-hard-hiit.jpg)
 
 Mark Satterfield 2018 – super hard bootcamp!
 
@@ -141,7 +141,7 @@ I am drenched! You can’t quite see it here, but I look like I just got out of 
 
 ## Mark heading to bootcamp 2018
 
-![Mark Satterfield 2018 - Heading to bootcamp](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Mark-Satterfield-2018-Heading-to-bootcamp-1015x1024.jpeg)
+![Mark Satterfield 2018 - Heading to bootcamp](./2019-04-mark-satterfield-2018-heading-to-bootcamp.jpeg)
 
 Mark Satterfield 2018 – Heading to bootcamp
 

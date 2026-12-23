@@ -264,7 +264,7 @@ Do you have a shopping account at Wal-Mart, or Amazon, or Target?  Probably.  
 
 All these places are sources of leaks.  Every time you provide your personal information to anyone, anywhere, you are opening yourself up to potential leaks.  
 
-![Pixabay - JJust say no](./pixabay-say-no-3218695-1920.png)
+![Steal your soul](./ghost-out-of-the-machine.jpeg)
 
 Pixabay – JJust say no
 
@@ -278,7 +278,6 @@ If in doubt about providing your personal information, Just Say No.  You might 
 > 
 > Mark Satterfield, channeling Smokey the Bear
 
-![Pixabay - only YOU can prevent forest fires](./pixabay-smokey-the-bear-smokey-857181-1920.jpg)
 
 Pixabay – only YOU can prevent forest fires
 

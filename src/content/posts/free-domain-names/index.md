@@ -34,7 +34,7 @@ Other options? One other option is that you buy a single second level domain (fo
 
 Freenom is the registrar for a number of free sites, including those associated with the TLD .tk, registering through dot(.)tk.
 
-![](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/03/image-1024x212.png)
+![](./2019-03-image.png)
 
 Snip of a portion of dot tk’s welcome page used for educational purposes
 
