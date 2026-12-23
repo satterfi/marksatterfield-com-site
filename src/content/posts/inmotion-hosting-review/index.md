@@ -55,7 +55,7 @@ While the help desk is available 24×7, it was difficult to get anyone to do any
 
 Since that first week, InMotion services have been working smoothly but erratically. Uptimes have not been great. Seven day average for one WordPress domain was 90%, with 30 day uptime around 97%.
 
-![](https://i1.wp.com/www.marksatterfield.com/wp/wp-content/uploads/2019/07/image.png?fit=640%2C334&ssl=1)
+![](./2019-07-image.png)
 
 Example Uptimerobot monitor
 
@@ -67,7 +67,7 @@ To put “uptime” in perspective:
 
 Here’s a stat clip:
 
-![](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2019/07/image-1.png)
+![](./2019-07-image-1.png)
 
 A demonstrated instance of more than 14 hour downtime
 
@@ -95,7 +95,7 @@ Websites seem to have periodic issues with speed tests. Going to the inmotionhos
 
 Resource constraints seem to be a common occurrence. For example, I use (and recommend) Duplicator for backups. However, the sites under test on inmotionhosting aren’t easily backed up with Duplicator.
 
-![Inmotionhosting backup with Duplicator](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2019/11/image.png)
+![Inmotionhosting backup with Duplicator](./2019-11-image.png)
 
 ### Pagespeed insights
 
@@ -103,15 +103,15 @@ Google’s Pagespeed Insights (PSI) is an invaluable tool for identifying poorly
 
 Here are a couple of clips of this page with PSI
 
-![](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2019/11/image-3.png)
+![](./2019-11-image-3.png)
 
-![](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2019/11/image-4.png)
+![](./2019-11-image-4.png)
 
 Adding gzip compression in .htaccess did not materially change PSI.
 
 A common error message obtained was a server response timeout in Lighthouse. Trying the test several times eventually bypassed the problem.
 
-![](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2019/11/image-5.png)
+![](./2019-11-image-5.png)
 
 ### Email
 
@@ -125,7 +125,7 @@ I’ve experienced no security issues with inmotion hosting.
 
 Two factor is limited to specific carrieres for SMS and to Google Authenticator. No other 2FA is available. This is a limitation, especially in the current security world, since there are many authenticator apps available. If you are using one particular authenticator app that happens to not be Google Authenticator, you are forced to use Google just for this one company.
 
-![](https://www.marksatterfield.com/wp2/wp2/wp-content/uploads/2020/03/image.png)
+![](./2020-03-image.png)
 
 ## 5\. Concluding thoughts
 

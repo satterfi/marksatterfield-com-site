@@ -278,7 +278,6 @@ If in doubt about providing your personal information, Just Say No.  You might 
 > 
 > Mark Satterfield, channeling Smokey the Bear
 
-![Pixabay - only YOU can prevent forest fires](./pixabay-smokey-the-bear-smokey-857181-1920.jpg)
 
 Pixabay – only YOU can prevent forest fires
 

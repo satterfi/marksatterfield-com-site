@@ -48,7 +48,7 @@ In order to understand how to protect yourself from payment card theft, first co
 
 ### Data breaches
 
-![Pixabay - Data breaches are never as beautiful as this humpback whale breaching](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Piabay-whale-breaching-humpback-whale-1984341_1920-300x200.jpg)
+![Pixabay - Data breaches are never as beautiful as this humpback whale breaching](./2019-04-piabay-whale-breaching-humpback-whale-1984341-1920.jpg)
 
 Pixabay – Data breaches are never as beautiful as this humpback whale breaching
 
@@ -56,7 +56,7 @@ The most newsworthy payment card theft is data breaches, with retailers such as 
 
 ### Skimming/shimming
 
-![Skimming - payment card theft](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Pixabay-skimming-cards-3252979_1280-300x200.png)
+![Skimming - payment card theft](./2019-04-pixabay-skimming-cards-3252979-1280.png)
 
 Skimming
 
@@ -76,7 +76,7 @@ Now that you know some of the basic methods of payment card theft, let’s consi
 
 ### Real time alerts
 
-![Pixabay - real time alerts](https://www.marksatterfield.com/wp2/wp2/wp/wp-content/uploads/2019/04/Pixabay-alerts-attention-303861_1280-300x268.png)
+![Pixabay - real time alerts](./2019-04-pixabay-alerts-attention-303861-1280.png)
 
 Pixabay – real time alerts
 
