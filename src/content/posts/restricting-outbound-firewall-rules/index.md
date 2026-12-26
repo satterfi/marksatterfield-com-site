@@ -4,7 +4,7 @@ date: "2020-10-05"
 updated: "2023-07-11"
 description: "Reconfiguring firewalls in operational environments potentially breaks things.  This article helps to develop a plan for implementing change."
 categories: ["Computer security","Technology & business"]
-tags: ["#firewall","#o&m","firewall","firewall definition","firewall rules","firewall zero hour","network firewall","network firewall security","o&m","operations and maintenance","what is a firewall","what is firewall"]
+tags: ["firewall","o&m","firewall rules","zero day","firewall security","operations and maintenance"]
 image: "./pixabay-dam-1030289-1920.jpg"
 imageAlt: "Dams are used to protect downstream towns from uncontrolled water flow. Firewalls do the same for protected systems."
 draft: false
