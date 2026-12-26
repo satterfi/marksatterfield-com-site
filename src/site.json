@@ -53,6 +53,10 @@
     {
       "label": "Contact",
       "href": "/contact/"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/marksatterfield"
     }
   ],
   "_footer": "Footer text and links. legal follows the copyright year and site name.",
