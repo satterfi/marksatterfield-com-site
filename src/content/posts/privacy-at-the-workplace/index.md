@@ -4,7 +4,7 @@ date: "2019-07-15"
 updated: "2023-07-11"
 description: "In today’s world of privacy, you might be surprised that your company is recording every one of your keystrokes. Keep your private information private."
 categories: ["Computer security","Technology & business"]
-tags: ["#personal","#privacy"]
+tags: ["personal","privacy"]
 image: "./private-1647769-1920-1.jpg"
 imageAlt: "Private gate - keep your private information private"
 draft: false
