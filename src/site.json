@@ -58,14 +58,6 @@
   "_footer": "Footer text and links. legal follows the copyright year and site name.",
   "footer": {
     "links": [
-    {
-      "label": "Contact",
-      "href": "/contact/"
-    },
-    {
-      "label": "LinkedIn",
-      "href": "https://www.linkedin.com/in/marksatterfield"
-    }
     ],
     "legal": "All material is presented free, for educational purposes."
   },
