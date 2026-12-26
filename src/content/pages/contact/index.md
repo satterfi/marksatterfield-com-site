@@ -8,7 +8,6 @@ Thanks for stopping by!
 
 Have a question? A comment? Tell me more, and I’ll do my best to get back to you soon.
 
-* Email: webinfo@marksatterfield.com
+* Email: [webinfo@marksatterfield.com](webinfo@marksatterfield.com)
 
-* LinkedIn: https://www.linkedin.com/in/marksatterfield
-
+* LinkedIn: [linkedin.com/in/marksatterfield](https://www.linkedin.com/in/marksatterfield)
