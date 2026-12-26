@@ -4,7 +4,7 @@ date: "2018-12-28"
 updated: "2023-05-10"
 description: "Our online identity IS our identity.  Someone masquerading as you is potentially a dangerous situation, but it is at least creepy.  The problem is, as sure as everyone will pay taxes this year, we will all have our onlin"
 categories: ["Computer security","Payment cards","Technology & business"]
-tags: ["#accountability","#compromise","#ethics","#identities","#onlineidentity","#privacy","#protection","vulnerability"]
+tags: ["accountability","compromise","ethics","identities","onlineidentity","privacy","protection","vulnerability"]
 image: "./hacker-3641937-1920.jpg"
 imageAlt: "Theft through the screen"
 draft: false
