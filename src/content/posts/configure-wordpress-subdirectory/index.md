@@ -194,6 +194,6 @@ RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
 4.  “Non WWW To WWW Redirect With HTACCESS”, [https://techstream.org/Web-Development/HTACCESS/WWW-to-Non-WWW-and-Non-WWW-to-WWW-redirect-with-HTACCESS](https://techstream.org/Web-Development/HTACCESS/WWW-to-Non-WWW-and-Non-WWW-to-WWW-redirect-with-HTACCESS)
 5.  “RewriteRule Flags”,   [http://httpd.apache.org/docs/current/rewrite/flags.html#flag\_e](http://httpd.apache.org/docs/current/rewrite/flags.html#flag_e)
 6.  “Mod\_Rewrite Variables Cheatsheet”,  [https://www.askapache.com/htaccess/mod\_rewrite-variables-cheatsheet/](https://www.askapache.com/htaccess/mod_rewrite-variables-cheatsheet/)
-7.  [Protecting wp-login.php](/post/wordpress-security-host-hardening-password-protect-wp-login-php/)
+7.  [Protecting wp-login.php](post/wordpress-login-security/)
 8.  [WordPress security Plugins](/post/wordpress-plugins-security-confidentiality-integrity-availability/)
 9.  [Managing multiple WordPress sites](/post/managing-multiple-wordpress-sites/)
