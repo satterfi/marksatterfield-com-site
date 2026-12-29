@@ -62,7 +62,7 @@ As it turns out, there are many Plugins that are necessary to reasonably run a w
 
 1.  This introduction article (the one you are reading)
 2.  Interacting with your visitors
-3.  [Security – Confidentiality, Integrity, and Availability](/post/wordpress-plugins-security-confidentiality-integrity-availabilityy/)  
+3.  [Security – Confidentiality, Integrity, and Availability](/post/wordpress-plugins-security-confidentiality-integrity-availability/)  
     Backups, high availability, site speed
 4.  Other Plugins to make your WordPress world a better place
 
