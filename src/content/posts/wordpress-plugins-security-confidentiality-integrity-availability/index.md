@@ -9,7 +9,7 @@ draft: false
 featured: false
 ---
 
-_This post is a part of the [WordPress Plugins](/post/wordpress-plugins/) discussion threads and focuses on Plugins that increase the Security of your WordPress site. Just as with all WordPress Plugin recommendations, only “free” Plugins will be considered._
+_This post is a part of the [WordPress Plugins](/post/wordpress-plugins-introduction/) discussion threads and focuses on Plugins that increase the Security of your WordPress site. Just as with all WordPress Plugin recommendations, only “free” Plugins will be considered._
 
 Table Of Content
 
