@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "import": "chalkline-import",
-    "images": "chalkline-images"
+    "images": "chalkline-images",
+    "external-links": "chalkline-external-links"
   },
   "dependencies": {
     "astro": "^7.5.1",    
