@@ -12,7 +12,7 @@
   "look": "mark",
   "internalLinkCheck": "fail",
   "externalLinkCheck": "warn",
-  "externalLinkArrow": "arrow-on",
+  "externalLinkArrow": "true",
   "_name": "Site name: shown in the header, footer and browser tab.",
   "name": "Mark Satterfield",
   "_headline": "Large heading at the top of the home page.",
