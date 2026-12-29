@@ -80,7 +80,7 @@ Direct emails (also known as Bulk, Marketing, Commercial emails) are “sent in 
 
 Think cloud
 
-An additional criteria for the mail relay is to be completely cloud based, with no installed portion of the application other than the Plugins and configuration items necessary to attach to the server.  Why?  Because [the cloud is the future.](/post/as-a-service-technology/) Trust me in this, you want to focus on your business. You do not want to be distracted by managing the servers and infrastructure required to do this on premise. For what it is worth, I recommend cloud based services for everyone. 
+An additional criteria for the mail relay is to be completely cloud based, with no installed portion of the application other than the Plugins and configuration items necessary to attach to the server.  Why?  Because [the cloud is the future.](/post/cloud-technology) Trust me in this, you want to focus on your business. You do not want to be distracted by managing the servers and infrastructure required to do this on premise. For what it is worth, I recommend cloud based services for everyone. 
 
 ### E. WordPress integration
 

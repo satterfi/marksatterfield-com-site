@@ -10,6 +10,9 @@
   "url": "https://www.marksatterfield.com",
   "_look": "Color and font set: \"mark\" (navy and yellow) or \"miami\" (teal and coral).",
   "look": "mark",
+  "internalLinkCheck": "fail",
+  "externalLinkCheck": "warn",
+  "externalLinkArrow": "arrow-on",
   "_name": "Site name: shown in the header, footer and browser tab.",
   "name": "Mark Satterfield",
   "_headline": "Large heading at the top of the home page.",
@@ -53,6 +56,10 @@
     {
       "label": "Contact",
       "href": "/contact/"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/marksatterfield"
     }
   ],
   "_footer": "Footer text and links. legal follows the copyright year and site name.",

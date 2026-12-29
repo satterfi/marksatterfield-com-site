@@ -85,4 +85,4 @@ Edit _wp-config.php_ located in the main WordPress directory with the following 
  define( 'WP\_POST\_REVISIONS', -1 ); // counts unlimited  
  define( 'AUTOSAVE\_INTERVAL', 120 ); // Seconds  
 
-Now that you are actively saving your editing content, make sure to check out how to [select WordPress Plugins](/post/wordpress-plugins-introduction/) and how to [protect WordPress wp-login](/post/wordpress-security-host-hardening-password-protect-wp-login-php/).
+Now that you are actively saving your editing content, make sure to check out how to [select WordPress Plugins](/post/wordpress-plugins-introduction/) and how to [protect WordPress wp-login](/post/wordpress-login-security/).
