@@ -60,7 +60,7 @@ Pixabay – must be FREE!
 
 As it turns out, there are many Plugins that are necessary to reasonably run a web site.  This article is composed of multiple sections, with functionality grouped into five primary sections.  Remember that the Plugins themselves are in response to a desired functionality. Each group is separated on a different page because the blog became way too long.  This will likely result in my looking for additional Plugins to help organize the work!
 
-1.  [This introduction article](/post/wordpress-plugins/)
+1.  [This introduction article](/post/wordpress-plugins-introduction/)
 2.  Interacting with your visitors
 3.  [Security – Confidentiality, Integrity, and Availability](/post/wordpress-plugins-security-confidentiality-integrity-availabilityy/)  
     Backups, high availability, site speed
