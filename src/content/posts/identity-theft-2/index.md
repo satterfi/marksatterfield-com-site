@@ -101,7 +101,7 @@ A little technology here.  There is a password storage technique called “salt
 
 ### DO consider placing a fraud alert
 
-A fraud alert makes it more difficult for a bad guy to open credit in your name.  Initial fraud alerts are enforced for 90 days.  You can call any of the three credit reporting companies to implement an initial fraud alert, and that first company you call will alert the other two.  [Click here for FTC guidance on fraud alerts.](https://www.consumer.ftc.gov/articles/0275-place-fraud-alert)
+A fraud alert makes it more difficult for a bad guy to open credit in your name.  Initial fraud alerts are enforced for 90 days.  You can call any of the three credit reporting companies to implement an initial fraud alert, and that first company you call will alert the other two.  Click here for FTC guidance on fraud alerts.
 
 ### DO consider placing a credit freeze
 
@@ -121,7 +121,7 @@ Especially web sites that say they are going to research whether you are breache
 
 ### Should I hire an identity theft protection company?
 
-Many people are asking me about LifeLock, and other identity theft protection companies.  My personal recommendation is the same as for providing personal information to any web site or company:  In general, just say no.  For frame of reference, [the FTC reports](https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated), “LifeLock will pay $100 million to settle Federal Trade Commission contempt charges that it violated the terms of a 2010 federal court order that requires the company to secure consumers’ personal information and prohibits the company from deceptive advertising.  This is the largest monetary award obtained by the Commission in an order enforcement action.” 
+Many people are asking me about LifeLock, and other identity theft protection companies.  My personal recommendation is the same as for providing personal information to any web site or company:  In general, just say no.  For frame of reference, the FTC reports, “LifeLock will pay $100 million to settle Federal Trade Commission contempt charges that it violated the terms of a 2010 federal court order that requires the company to secure consumers’ personal information and prohibits the company from deceptive advertising.  This is the largest monetary award obtained by the Commission in an order enforcement action.” 
 
 ## 5\. A few famous last words
 
@@ -146,14 +146,14 @@ If in doubt about providing your personal information, Just Say No.  You might 
 
 ## 6\. References
 
-1.  “The Equifax Data Breach: What to Do”,[https://www.consumer.ftc.gov/blog/2017/09/equifax-data-breach-what-do](https://www.consumer.ftc.gov/blog/2017/09/equifax-data-breach-what-do)
+1.  “The Equifax Data Breach: What to Do”,https://www.consumer.ftc.gov/blog/2017/09/equifax-data-breach-what-do
 2.  “When Information Is Lost or Exposed”,[https://www.identitytheft.gov/Info-Lost-or-Stolen](https://www.identitytheft.gov/Info-Lost-or-Stolen)
-3.  “Target Pays Millions to Settle State Data Breach Lawsuits”, [http://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/](http://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/)
-4.  OPM data breach, [https://www.opm.gov/cybersecurity/cybersecurity-incidents/](https://www.opm.gov/cybersecurity/cybersecurity-incidents/)
-5.  “World’s Biggest Data Breaches & Hacks”, [http://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/](http://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
-6.  “Credit freeze”, [https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs](https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs)
-7.  “Fraud alert”, [https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs#difference](https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs#difference)
+3.  “Target Pays Millions to Settle State Data Breach Lawsuits”, [https://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/](https://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/)
+4.  OPM data breach, https://www.opm.gov/cybersecurity/cybersecurity-incidents/
+5.  “World’s Biggest Data Breaches & Hacks”, [https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/](https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
+6.  “Credit freeze”, https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs
+7.  “Fraud alert”, https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs#difference
 8.  “Security Freeze”, [https://www.experian.com/blogs/ask-experian/credit-education/preventing-fraud/security-freeze/](https://www.experian.com/blogs/ask-experian/credit-education/preventing-fraud/security-freeze/) 
-9.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  [https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated](https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated)
-10.  “FTC, how to place a fraud alert”,  [https://www.consumer.ftc.gov/articles/0275-place-fraud-alert](https://www.consumer.ftc.gov/articles/0275-place-fraud-alert)
+9.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated
+10.  “FTC, how to place a fraud alert”,  https://www.consumer.ftc.gov/articles/0275-place-fraud-alert
 

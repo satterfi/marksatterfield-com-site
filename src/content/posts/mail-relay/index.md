@@ -158,5 +158,5 @@ I’ll be searching for other mail relays in the coming weeks, and I’ll keep y
 
 ## References
 
-1.  “This test will list MX records for a domain in priority order”, [http://www.mxtoolbox.com](http://www.mxtoolbox.com)
+1.  “This test will list MX records for a domain in priority order”, [https://mxtoolbox.com/](https://mxtoolbox.com/)
 2.  “DMARC Deployment Tools”, [https://dmarc.org/resources/deployment-tools/](https://dmarc.org/resources/deployment-tools/)

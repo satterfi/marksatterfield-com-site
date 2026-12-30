@@ -70,7 +70,7 @@ As it turns out, there are many Plugins that are necessary to reasonably run a w
 
 *   PlugIns, [https://wordpress.org/plugins/](https://wordpress.org/plugins/)
 *   Contact Form, [https://wordpress.org/plugins/contact-form-7/](https://wordpress.org/plugins/contact-form-7/)
-*   Google Adwords Planner, [https://adwords.google.com/KeywordPlanner](https://adwords.google.com/KeywordPlanner)
+*   Google Adwords Planner, [https://business.google.com/us/google-ads/](https://business.google.com/us/google-ads/)
 *   KeywordTool, [https://keywordtool.io/](https://keywordtool.io/)
 *   “Blue Captcha By Jotis Kokkalis (BlueCoder)”,  [https://wordpress.org/plugins/blue-captcha/](https://wordpress.org/plugins/blue-captcha/)
 *   “Simple Google reCAPTCHA By Michal Novák”,  [https://wordpress.org/plugins/simple-google-recaptcha/](https://wordpress.org/plugins/simple-google-recaptcha/)

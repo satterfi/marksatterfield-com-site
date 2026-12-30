@@ -44,6 +44,6 @@ Table Of Content
 1.  “You’ve Been Phished!”,  
     [https://www.nist.gov/news-events/news/2018/06/youve-been-phished](https://www.nist.gov/news-events/news/2018/06/youve-been-phished)
 2.  “Avoiding Social Engineering and Phishing Attacks”,  
-    [https://www.us-cert.gov/ncas/tips/ST04-014](https://www.us-cert.gov/ncas/tips/ST04-014)
+    [https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks](https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks)
 3.  “Phishing: Don’t be phooled”,  
-    [https://www.dhs.gov/sites/default/files/publications/2018\_AEP\_Vulnerabilities\_of\_Healthcare\_IT\_Systems.pdf](https://www.dhs.gov/sites/default/files/publications/2018_AEP_Vulnerabilities_of_Healthcare_IT_Systems.pdf)
+    [https://www.dhs.gov/sites/default/files/publications/2018\_AEP\_Vulnerabilities\_of\_Healthcare\_IT\_Systems.pdf](https://www.dhs.gov/publication/aep-topic-team-overviews)

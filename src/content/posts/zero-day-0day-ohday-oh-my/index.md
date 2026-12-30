@@ -148,7 +148,7 @@ For an example, Microsoft’s _Patch Tuesday_ invariably results in Exploit Wedn
 
 Hackers will take advantage of end of life product in that zero days last forever once the development team has left the update cycle.  These vulnerabilities are sometimes referred to as _zero days forever_.
 
-Case in point, when Microsoft announced the end of updates for Windows XP, they also described [how attackers will lay waste to users who remain on XP](http://blogs.microsoft.com/cybertrust/2013/08/15/the-risk-of-running-windows-xp-after-support-ends-april-2014/).
+Case in point, when Microsoft announced the end of updates for Windows XP, they also described [how attackers will lay waste to users who remain on XP](https://www.microsoft.com/en-us/security/blog/2013/08/15/the-risk-of-running-windows-xp-after-support-ends-april-2014/).
 
 ## Zero day… What it means to you
 
@@ -191,9 +191,9 @@ And as always, regardless of what side of the fence you are on, let’s be caref
 
 1.  NIST SP 800-30r1,” Guide for Conducting Risk Assessments”, [https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-30r1.pdf](https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-30r1.pdf)
 2.  Heartbleed SSL vulnerability,  [https://en.wikipedia.org/wiki/Heartbleed](https://en.wikipedia.org/wiki/Heartbleed)
-3.  US-CERT Alert on Point of Sale exploitation,  [https://www.us-cert.gov/ncas/alerts/TA14-002A](https://www.us-cert.gov/ncas/alerts/TA14-002A)
-4.  Shellshock vulnerability,  [https://en.wikipedia.org/wiki/Shellshock\_(software\_bug)](https://en.wikipedia.org/wiki/Shellshock_\(software_bug\))
+3.  US-CERT Alert on Point of Sale exploitation,  [https://www.cisa.gov/news-events/alerts/2014/01/02/malware-targeting-point-sale-systems](https://www.cisa.gov/news-events/alerts/2014/01/02/malware-targeting-point-sale-systems)
+4.  Shellshock vulnerability,  https://en.wikipedia.org/wiki/Shellshock\_(software\_bug))
 5.  Google’s Project Zero, [https://en.wikipedia.org/wiki/Project\_Zero\_(Google)](<https://en.wikipedia.org/wiki/Project_Zero_\(Google\)  >)
 6.  Microsoft Patch Tuesday, [https://en.wikipedia.org/wiki/Patch\_Tuesday](https://en.wikipedia.org/wiki/Patch_Tuesday)
 7.  Defines Zero Day Vulnerability, “A zero day vulnerability refers to a hole in software that is unknown to the vendor”,  [http://www.pctools.com/security-news/zero-day-vulnerability/](http://www.pctools.com/security-news/zero-day-vulnerability/)
-8.  Zero Day Vulnerability, “A zero-day vulnerability is previously unknown vulnerability in a software”,  [http://www.thewindowsclub.com/what-is-vulnerability-in-computer-security](http://www.thewindowsclub.com/what-is-vulnerability-in-computer-security)
+8.  Zero Day Vulnerability, “A zero-day vulnerability is previously unknown vulnerability in a software”,  [https://www.thewindowsclub.com/what-is-vulnerability-in-computer-security](https://www.thewindowsclub.com/what-is-vulnerability-in-computer-security)

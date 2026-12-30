@@ -13,7 +13,7 @@ featured: false
 
 _Are you an experienced Python programmer? Then this article is **absolutely** for you. On the other hand, if you are a new Python programmer, or new to programming? Then this article is **DEFINITELY** for you!_
 
-[Click here to Google Colab](https://colab.google/)
+[Click here to Google Colab](https://developers.google.com/colab)
 
 **Table of contents**
 

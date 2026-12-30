@@ -72,7 +72,7 @@ Mark Satterfield 2019 after a long run and getting caught in the rain ! Rupert H
 > Yes, I like Pina Coladas, and getting caught in the rain  
 > I´m not much into health food, I am into champagne
 > 
-> Rupert Holmes, [Escape](https://youtu.be/w5_EIikdFr8)
+> Rupert Holmes, [Escape](https://www.youtube.com/watch?v=w5_EIikdFr8&feature=youtu.be)
 
 For me? Those lyrics now that I’m over fifty would likely be
 
@@ -121,7 +121,7 @@ Mark Satterfield 2019 – waiting on a few friends. Those “downtime” times a
 > I’m not waiting on a lady  
 > I’m just waiting on a friend
 > 
-> Keith Richards / Mick Jagger, [Waiting on a Friend](https://youtu.be/MKLVmBOOqVU)
+> Keith Richards / Mick Jagger, [Waiting on a Friend](https://www.youtube.com/watch?v=MKLVmBOOqVU&feature=youtu.be)
 
 ## HIIT exercise 2018
 

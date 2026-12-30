@@ -152,7 +152,7 @@ Here’s the key takeaways. 1. Create an account. 2. Get connected. 3. Post cont
 ## References
 
 1.  “Your Network and Degrees of Connection”,  
-    [https://www.linkedin.com/help/linkedin/answer/110/your-network-and-degrees-of-connection?lang=en](https://www.linkedin.com/help/linkedin/answer/110/your-network-and-degrees-of-connection?lang=en)
+    [https://www.linkedin.com/help/linkedin/answer/a545636/your-network-and-degrees-of-connection?lang=en](https://www.linkedin.com/help/linkedin/answer/a545636/your-network-and-degrees-of-connection?lang=en)
 2.  “What is LinkedIn Open Networking? Should You Be a LION Open Networker?”,  
     [https://www.linkedin.com/pulse/20140608232653-87028-what-is-linkedin-open-networking-should-you-be-a-lion-open-networker/](https://www.linkedin.com/pulse/20140608232653-87028-what-is-linkedin-open-networking-should-you-be-a-lion-open-networker/)
 3.  “The Ultimate Guide To Maximizing LinkedIn For Career Success”,  
@@ -172,10 +172,10 @@ Here’s the key takeaways. 1. Create an account. 2. Get connected. 3. Post cont
 10.  “How to Maximize Your Exposure With LinkedIn Hashtags”,  
      [https://www.socialmediaexaminer.com/maximize-exposure-linkedin-hashtags/](https://www.socialmediaexaminer.com/maximize-exposure-linkedin-hashtags/)
 11.  “LinkedIn 101: How to Maximize LinkedIn Exposure in 15 Minutes a Week”,  
-     [https://www.kinesisinc.com/linkedin-101-how-to-maximize-linkedin-exposure-in-15-minutes-a-week/](https://www.kinesisinc.com/linkedin-101-how-to-maximize-linkedin-exposure-in-15-minutes-a-week/)
+     [https://www.kinesisinc.com/](https://www.kinesisinc.com/)
 12.  “Guide to LinkedIn SEO”,  
-     [https://www.job-hunt.org/linkedin-job-search/linkedin-SEO.shtml](https://www.job-hunt.org/linkedin-job-search/linkedin-SEO.shtml)
+     https://www.job-hunt.org/linkedin-job-search/linkedin-SEO.shtml
 13.  “The Only Way Recruiters Will Find You on LinkedIn”,  
      [https://www.jobscan.co/blog/recruiters-find-linkedin/](https://www.jobscan.co/blog/recruiters-find-linkedin/)
 14.  “LinkedIn Clamps Down On Super-Connected Users”,  
-     [https://www.cio.com/article/2430996/linkedin-clamps-down-on-super-connected-users.html](https://www.cio.com/article/2430996/linkedin-clamps-down-on-super-connected-users.html)
+     [https://www.cio.com/article/278840/internet-linkedin-clamps-down-on-super-connected-users.html](https://www.cio.com/article/278840/internet-linkedin-clamps-down-on-super-connected-users.html)

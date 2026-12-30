@@ -87,7 +87,7 @@ The first thing you should do is to make sure you are using a modern operating 
 
 You may be thinking is, why in the world should I pay to update my operating system?  I paid for a version, it is working fine, so why should I update?  Because hackers know that there is a delay between the time a patch comes out and the time it is fully adopted in the community.  What happens when a patch comes out, especially a security patch, is that hackers are going to reverse engineer those updates to determine how an existing installation can be compromised.  And compromise they will.
 
-Again, if at all possible, upgrade your operating system to a modern x64 bit solution and keep that operating system patched.  Are you using an outdated version of Windows and don’t wish to pay for an operating system?  Then use a free operating system such as [Ubuntu](http://www.ubuntu.com/) or one of the other Linux platforms.  If that is not possible, then realize you are providing a fluid and rich attack surface and do what you can to protect perimeter systems.
+Again, if at all possible, upgrade your operating system to a modern x64 bit solution and keep that operating system patched.  Are you using an outdated version of Windows and don’t wish to pay for an operating system?  Then use a free operating system such as [Ubuntu](https://ubuntu.com/) or one of the other Linux platforms.  If that is not possible, then realize you are providing a fluid and rich attack surface and do what you can to protect perimeter systems.
 
 ### 2\. Update your application software
 
@@ -196,11 +196,11 @@ As always, let’s be careful out there!
 ## Reference documents
 
 1.  HHS reference document for HIPAA/HITECH protected information, [http://www.hhs.gov/news/press/2014pres/05/20140507b.html](http://www.hhs.gov/news/press/2014pres/05/20140507b.html)
-2.  The Free Software Foundation, [http://www.fsf.org/](http://www.fsf.org/)
+2.  The Free Software Foundation, [https://www.fsf.org/](https://www.fsf.org/)
 3.  Password Cracking Software, [http://resources.infosecinstitute.com/10-popular-password-cracking-tools/](http://resources.infosecinstitute.com/10-popular-password-cracking-tools/)
-4.  Trend Micro’s Housecall online virus scanner, [http://housecall.trendmicro.com/](http://housecall.trendmicro.com/)
+4.  Trend Micro’s Housecall online virus scanner, [https://trendlife.com/en-us/freesolution](https://trendlife.com/en-us/freesolution)
 5.  Cuckoo Sandbox, [http://www.cuckoosandbox.org/](http://www.cuckoosandbox.org/)
-6.  Microsoft Security Essentials, [http://windows.microsoft.com/en-us/windows/security-essentials-download](http://windows.microsoft.com/en-us/windows/security-essentials-download)
+6.  Microsoft Security Essentials, [https://support.microsoft.com/en-us/windows/security/security-safety-and-privacy](https://support.microsoft.com/en-us/windows/security/security-safety-and-privacy)
 7.  ZoneAlarm Free Firewall, [http://download.cnet.com/ZoneAlarm-Free-Firewall/3000-10435\_4-10039884.html](http://download.cnet.com/ZoneAlarm-Free-Firewall/3000-10435_4-10039884.html)
 
 <Article last updated 25/September/2014>
