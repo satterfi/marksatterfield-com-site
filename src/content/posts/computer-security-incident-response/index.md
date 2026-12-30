@@ -76,7 +76,7 @@ At the time, DARPA and the Defense Department were positioning the Internet to p
 
 ## 2\. NIST incident handling guide
 
-NIST’s _Computer Security Incident Handling Guide_ ([NIST Special Publication 800-61r2](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf)) is an excellent source of how to organize and design a Computer Security Incident Response Capability.  Realize, it will take some time to digest the entire document.  You’ll have to forget some ideas you’ve likely held on to, and learn new techniques that have been proven in the art of incident response.
+NIST’s _Computer Security Incident Handling Guide_ (NIST Special Publication 800-61r2) is an excellent source of how to organize and design a Computer Security Incident Response Capability.  Realize, it will take some time to digest the entire document.  You’ll have to forget some ideas you’ve likely held on to, and learn new techniques that have been proven in the art of incident response.
 
 But why would you want to rewicker your incident handling policies, plans, and procedures?  This is a costly endeavor, no?  Well, yes, it is.  But it is going to help your organization prepare for incident response, will help in the process of incident response and recovery, and may even help in preventing an incident in the first place.
 
@@ -220,14 +220,14 @@ _11\. Create a final report. This report should detail the incident handling pro
 ## 4\. Reference material
 
 1.  NIST Special Publication 800-61 Revision 2 Computer Security Incident Handling Guide,  
-    [https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf](https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf)
+    https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r2.pdf
 2.  ARPANET,  
     [https://www.britannica.com/topic/ARPANET](https://www.britannica.com/topic/ARPANET)
-3.  History of the Internet, [http://en.wikipedia.org/wiki/History\_of\_the\_Internet#Three\_terminals\_and\_an\_ARPA](http://en.wikipedia.org/wiki/History_of_the_Internet#Three_terminals_and_an_ARPA)
+3.  History of the Internet, [http://en.wikipedia.org/wiki/History\_of\_the\_Internet#Three\_terminals\_and\_an\_ARPA](https://en.wikipedia.org/wiki/History_of_the_Internet)
 4.  Morris Worm,  
     [https://www.zdnet.com/article/the-day-computer-security-turned-real-the-morris-worm-turns-30/](https://www.zdnet.com/article/the-day-computer-security-turned-real-the-morris-worm-turns-30/)
 5.  CERT/CC at CMU,  
-    [https://www.sei.cmu.edu/about/divisions/cert/](https://www.sei.cmu.edu/about/divisions/cert/)
-6.  ARPA/DARPA, [http://en.wikipedia.org/wiki/DARPA](http://en.wikipedia.org/wiki/DARPA)
-7.  Computer Worm, [http://en.wikipedia.org/wiki/Computer\_worm](http://en.wikipedia.org/wiki/Computer_worm)
-8.  SEI, [http://en.wikipedia.org/wiki/Software\_Engineering\_Institute](http://en.wikipedia.org/wiki/Software_Engineering_Institute)
+    [https://www.sei.cmu.edu/divisions/cert/](https://www.sei.cmu.edu/divisions/cert/)
+6.  ARPA/DARPA, [https://en.wikipedia.org/wiki/DARPA](https://en.wikipedia.org/wiki/DARPA)
+7.  Computer Worm, [http://en.wikipedia.org/wiki/Computer\_worm](https://en.wikipedia.org/wiki/Computer_worm)
+8.  SEI, [http://en.wikipedia.org/wiki/Software\_Engineering\_Institute](https://en.wikipedia.org/wiki/Software_Engineering_Institute)

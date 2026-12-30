@@ -52,7 +52,7 @@ In order to understand how to protect yourself from payment card theft, first co
 
 Pixabay – Data breaches are never as beautiful as this humpback whale breaching
 
-The most newsworthy payment card theft is data breaches, with retailers such as Target, Home Depot, Whole Foods, Delta, and Best Buy being recent targets where their [customers were the victims](https://www.businessinsider.com/data-breaches-2018-4#sears-4).
+The most newsworthy payment card theft is data breaches, with retailers such as Target, Home Depot, Whole Foods, Delta, and Best Buy being recent targets where their [customers were the victims](https://www.businessinsider.com/data-breaches-2018-4).
 
 ### Skimming/shimming
 
@@ -117,10 +117,10 @@ Most of all be alert!  Look for skimmers at point of sale transactions, and l
 1.  Payment Card Industry Security Standards Institute,  
     [https://www.pcisecuritystandards.org/](https://www.pcisecuritystandards.org/)
 2.  PCI DSS Quick Reference Guide,  
-    [https://www.pcisecuritystandards.org/documents/PCI%20SSC%20Quick%20Reference%20Guide.pdf](https://www.pcisecuritystandards.org/documents/PCI%20SSC%20Quick%20Reference%20Guide.pdf)
+    [https://listings.pcisecuritystandards.org/documents/library.php?category=pcidss&subcategory=pcidss_supporting%23results](https://listings.pcisecuritystandards.org/documents/library.php?category=pcidss&subcategory=pcidss_supporting%23results)
 3.  “Florida Tackles Gas-Pump Skimmers”,  
     [https://www.cspdailynews.com/fuels/florida-tackles-gas-pump-skimmers](https://www.cspdailynews.com/fuels/florida-tackles-gas-pump-skimmers)
 4.  “Florida gas pump thefts rise as credit-card skimmers get more savvy”,  
-    [https://www.orlandosentinel.com/business/os-bz-credit-card-skimmers-20181108-story.html](https://www.orlandosentinel.com/business/os-bz-credit-card-skimmers-20181108-story.html)
+    [https://www.orlandosentinel.com/2018/11/12/florida-gas-pump-thefts-rise-as-credit-card-skimmers-get-more-savvy/](https://www.orlandosentinel.com/2018/11/12/florida-gas-pump-thefts-rise-as-credit-card-skimmers-get-more-savvy/)
 5.  “Men from Florida charged with using stolen credit card numbers in Huntsville area”,  
     [https://whnt.com/2019/03/11/men-from-miami-charged-with-using-stolen-credit-card-numbers-in-huntsville-area/](https://whnt.com/2019/03/11/men-from-miami-charged-with-using-stolen-credit-card-numbers-in-huntsville-area/)

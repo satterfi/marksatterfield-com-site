@@ -142,7 +142,7 @@ Call your bank or credit card company if you experience financial crimes.  Cons
 
 ### Know when to call law enforcement!  
 
-Generally speaking, the FBI or local police aren’t going to be the answer, but it is important to know when to make that call.  Alert law enforcement if you feel in personal danger, or if you have been personally defrauded. For more information on when and how to contact law enforcement, check out this site:  [https://www.usa.gov/stop-scams-frauds](https://www.usa.gov/stop-scams-frauds)
+Generally speaking, the FBI or local police aren’t going to be the answer, but it is important to know when to make that call.  Alert law enforcement if you feel in personal danger, or if you have been personally defrauded. For more information on when and how to contact law enforcement, check out this site:  [https://www.usa.gov/where-report-scam](https://www.usa.gov/where-report-scam)
 
 ### Cover your exposure!  
 
@@ -216,7 +216,7 @@ Add SMS Text and Email alerts on all your accounts.  If anyone tries to use you
 
 #### _DO consider emplacing fraud alerts and credit freezes_
 
-A fraud alert makes it more difficult for a bad guy to open credit in your name.  Initial fraud alerts are enforced for 90 days.  You can call any of the three credit reporting companies to implement an initial fraud alert, and that first company you call will alert the other two.  [Click here for FTC guidance on fraud alerts.](https://www.consumer.ftc.gov/articles/0275-place-fraud-alert)
+A fraud alert makes it more difficult for a bad guy to open credit in your name.  Initial fraud alerts are enforced for 90 days.  You can call any of the three credit reporting companies to implement an initial fraud alert, and that first company you call will alert the other two.  Click here for FTC guidance on fraud alerts.
 
 A credit freeze makes it even more difficult for a bad guy to open credit in your name.  Note though, that it also makes it more difficult for you, yourself, to open credit in your own name.   Credit freezes are in place for 7 years.  If during that seven years you wish to open a line of credit, buy a home on credit, buy a car on credit, lease a car, or perform any number of other credit related activities, you’ll have to temporarily lift the freeze.  It is often the case (and it varies state to state) that in-placing a credit freeze and performing the temporary lift costs money.
 
@@ -250,7 +250,7 @@ Especially web sites that say they are going to research whether you are breache
 
 #### _Identity theft protection companies_
 
-Many people are asking me about LifeLock, and other identity theft protection companies.  This is neither legal advice nor financial advice; however, my recommendation is the same as for providing personal information to any web site or company:  In general, just say no.  For frame of reference, [the FTC reports](https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated), “LifeLock will pay $100 million to settle Federal Trade Commission contempt charges that it violated the terms of a 2010 federal court order that requires the company to secure consumers’ personal information and prohibits the company from deceptive advertising.  This is the largest monetary award obtained by the Commission in an order enforcement action.” 
+Many people are asking me about LifeLock, and other identity theft protection companies.  This is neither legal advice nor financial advice; however, my recommendation is the same as for providing personal information to any web site or company:  In general, just say no.  For frame of reference, the FTC reports, “LifeLock will pay $100 million to settle Federal Trade Commission contempt charges that it violated the terms of a 2010 federal court order that requires the company to secure consumers’ personal information and prohibits the company from deceptive advertising.  This is the largest monetary award obtained by the Commission in an order enforcement action.” 
 
 ### A few famous last words on sharing personal information
 
@@ -291,15 +291,15 @@ When it comes to Cyber Security and Identity Protection, we can all take a littl
 
 1.  Your identity is for sale, [https://www.nbcnews.com/tech/security/your-identity-sale-dark-web-less-1-200-n855366](https://www.nbcnews.com/tech/security/your-identity-sale-dark-web-less-1-200-n855366)
 2.  “What to do when you’ve been hacked”,  
-    [https://www.pcmag.com/article/321338/what-to-do-when-youve-been-hacked](https://www.pcmag.com/article/321338/what-to-do-when-youve-been-hacked)
+    [https://www.pcmag.com/explainers/your-data-was-leaked-heres-what-hackers-hope-you-dont-do-next](https://www.pcmag.com/explainers/your-data-was-leaked-heres-what-hackers-hope-you-dont-do-next)
 3.  “8 Things to Do Right Now if You’ve Been Hacked”, https://www.intego.com/mac-security-blog/8-things-to-do-right-now-if-youve-been-hacked/
-4.  “The Equifax Data Breach: What to Do”, [https://www.consumer.ftc.gov/blog/2017/09/equifax-data-breach-what-do](https://www.consumer.ftc.gov/blog/2017/09/equifax-data-breach-what-do)
+4.  “The Equifax Data Breach: What to Do”, https://www.consumer.ftc.gov/blog/2017/09/equifax-data-breach-what-do
 5.  “When Information Is Lost or Exposed”, [https://www.identitytheft.gov/Info-Lost-or-Stolen](https://www.identitytheft.gov/Info-Lost-or-Stolen)
-6.  “Target Pays Millions to Settle State Data Breach Lawsuits”, [http://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/](http://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/)
-7.  OPM data breach, [https://www.opm.gov/cybersecurity/cybersecurity-incidents/](https://www.opm.gov/cybersecurity/cybersecurity-incidents/)
-8.  “World’s Biggest Data Breaches & Hacks”, [http://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/](http://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
-9.  “Credit freeze”, [https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs](https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs)
-10.  “Fraud alert”, [https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs#difference](https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs#difference)
+6.  “Target Pays Millions to Settle State Data Breach Lawsuits”, [https://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/](https://fortune.com/2017/05/23/target-settlement-data-breach-lawsuits/)
+7.  OPM data breach, https://www.opm.gov/cybersecurity/cybersecurity-incidents/
+8.  “World’s Biggest Data Breaches & Hacks”, [https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/](https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
+9.  “Credit freeze”, https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs
+10.  “Fraud alert”, https://www.consumer.ftc.gov/articles/0497-credit-freeze-faqs#difference
 11.  “Security Freeze”, [https://www.experian.com/blogs/ask-experian/credit-education/preventing-fraud/security-freeze/](https://www.experian.com/blogs/ask-experian/credit-education/preventing-fraud/security-freeze/) 
-12.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  [https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated](https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated)
-13.  “FTC, how to place a fraud alert”,  [https://www.consumer.ftc.gov/articles/0275-place-fraud-alert](https://www.consumer.ftc.gov/articles/0275-place-fraud-alert)
+12.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated
+13.  “FTC, how to place a fraud alert”,  https://www.consumer.ftc.gov/articles/0275-place-fraud-alert

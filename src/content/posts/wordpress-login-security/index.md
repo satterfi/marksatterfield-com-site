@@ -39,7 +39,7 @@ The .htpasswd file is the password repository. For those familiar with Unix base
 
 ### a. Identify base location for .htpasswd file
 
-This is a rather simple but vital step. You can use [a tool](http://www.htaccesstools.com/articles/full-path-to-file-using-php/) to identify the .htaccess base location. Place the following code in a php file (such as “**path.php**“) in the directory structure wherever .htaccess should be placed.
+This is a rather simple but vital step. You can use a tool to identify the .htaccess base location. Place the following code in a php file (such as “**path.php**“) in the directory structure wherever .htaccess should be placed.
 
 ```
 <?php
@@ -62,7 +62,7 @@ Path to this directory: /home/<sitename>/public\_html
 
 ### b. Create .htpasswd file
 
-There are many options available on the internet or even downloadable applications. You might need to google “htpasswd generator”. Here is one option: [http://www.htaccesstools.com/htpasswd-generator/](http://www.htaccesstools.com/htpasswd-generator/)
+There are many options available on the internet or even downloadable applications. You might need to google “htpasswd generator”. Here is one option: [https://hostingcanada.org/htpasswd-generator/](https://hostingcanada.org/htpasswd-generator/)
 
 Create at least one username and password pair. I’ve used “special-username” as my login name. The file is going to look something like this:
 
@@ -109,5 +109,5 @@ Common problems include:
 
 ## References
 
-*   Password Protect wp-login.php, [https://codex.wordpress.org/Brute\_Force\_Attacks#Password\_Protect\_wp-login.php](https://codex.wordpress.org/Brute_Force_Attacks#Password_Protect_wp-login.php)
+*   Password Protect wp-login.php, [https://codex.wordpress.org/Brute\_Force\_Attacks#Password\_Protect\_wp-login.php](https://developer.wordpress.org/advanced-administration/security/brute-force/)
 *   How to Password Protect Your WordPress Admin (wp-admin) Directory, [https://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/](https://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/)

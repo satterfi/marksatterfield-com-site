@@ -52,7 +52,7 @@ FaxZero: FaxZero allows you to send up to five free faxes per day, with a maximu
 
 ### HelloFax (five pages per month)
 
-2\. [https://www.hellofax.com/](https://www.hellofax.com/)
+2\. [https://fax.dropbox.com/](https://fax.dropbox.com/)
 
 HelloFax: HelloFax offers a free plan that allows you to send up to five faxes per month. The service also includes a digital signature feature.
 

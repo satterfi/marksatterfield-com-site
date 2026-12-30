@@ -27,7 +27,7 @@ But it is worse. It has been my experience that searching for a domain name on t
 So where is it safe to search? In my experience, I use two different engines, and avoid everything else.
 
 *   Google Domains, [https://domains.google/](https://domains.google/)
-*   Internic, the original domain company, [https://www.internic.net/whois.html](https://www.internic.net/whois.html)
+*   Internic, the original domain company, [https://www.iana.org/help/internic](https://www.iana.org/help/internic)
 
 ![No reason to work with red hot dealers](./pixabay-watch-dealers-3094036-1920-1.jpg)
 
@@ -39,6 +39,6 @@ My experience, and this is just one of my experiences. At one point in my histor
 
 I of course cannot confirm that Go Daddy systemically takes potentially popular domains from the sea of domains for which their customers search, and it is completely possible that the domains were just cool names that someone else also thought about at the same time I thought about them. It is also possible that a disgruntled Go Daddy employee decided to search for the search terms their customers were using and decided to steal the domain — not really stealing, maybe more being opportunistic, but it sure felt like a stealing at the time.
 
-Note that Go Daddy claims they are not involved with front running [here](https://www.quora.com/Why-does-GoDaddy-keep-on-hijacking-searched-domain-names-from-prospective-customers), and [here](https://news.ycombinator.com/item?id=4362478), and [here](https://www.godaddy.com/community/Managing-Domains/Go-Daddy-Owns-Similar-Domain-Names-as-Registrar/td-p/47598), and I am not accusing anyone of front running, not even Go Daddy. I just know I had a bad experience with front running, and it is reasonably easy to avoid being front run.
+Note that Go Daddy claims they are not involved with front running [here](https://www.quora.com/Why-does-GoDaddy-keep-on-hijacking-searched-domain-names-from-prospective-customers), and [here](https://news.ycombinator.com/item?id=4362478), and [here](https://www.godaddy.com/help/managed-hosting-for-wordpress-1000021), and I am not accusing anyone of front running, not even Go Daddy. I just know I had a bad experience with front running, and it is reasonably easy to avoid being front run.
 
 Be careful out there!

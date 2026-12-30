@@ -231,12 +231,12 @@ My recommendation? Cloud is an excellent risk reducer and cost saver if employed
 
 ## 7\. References
 
-1.  “The NIST Definition of Cloud Computing”, Special Publication 800-145, [http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
+1.  “The NIST Definition of Cloud Computing”, Special Publication 800-145, http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf
 2.  “Final Version of NIST Cloud Computing Definition Published”,  
     [https://www.nist.gov/news-events/news/2011/10/final-version-nist-cloud-computing-definition-published](https://www.nist.gov/news-events/news/2011/10/final-version-nist-cloud-computing-definition-published)
 3.  “Advantages and Disadvantages of Cloud Computing”,  [http://www.levelcloud.net/why-levelcloud/cloud-education-center/advantages-and-disadvantages-of-cloud-computing/](http://www.levelcloud.net/why-levelcloud/cloud-education-center/advantages-and-disadvantages-of-cloud-computing/)
-4.  “Google Cloud Platform”, [https://cloud.google.com/products/](https://cloud.google.com/products/)
-5.  “Benefits of cloud computing”, [https://www.ibm.com/cloud-computing/learn-more/benefits-of-cloud-computing/](https://www.ibm.com/cloud-computing/learn-more/benefits-of-cloud-computing/)
+4.  “Google Cloud Platform”, [https://cloud.google.com/products](https://cloud.google.com/products)
+5.  “Benefits of cloud computing”, [https://www.ibm.com/think/topics](https://www.ibm.com/think/topics)
 6.  “11 Advantages of Cloud Computing and How Your Business Can Benefit From Them”, [https://www.skyhighnetworks.com/cloud-security-blog/11-advantages-of-cloud-computing-and-how-your-business-can-benefit-from-them/](https://www.skyhighnetworks.com/cloud-security-blog/11-advantages-of-cloud-computing-and-how-your-business-can-benefit-from-them/)
 7.  “Cloud Computing and Is it Really All That Beneficial?”,  [https://www.lifewire.com/cloud-computing-explained-2373125](https://www.lifewire.com/cloud-computing-explained-2373125)
 8.  “Why Move To The Cloud? 10 Benefits Of Cloud Computing”,  [https://www.salesforce.com/uk/blog/2015/11/why-move-to-the-cloud-10-benefits-of-cloud-computing.html](https://www.salesforce.com/uk/blog/2015/11/why-move-to-the-cloud-10-benefits-of-cloud-computing.html)

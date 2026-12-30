@@ -78,15 +78,15 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 
 ### Virus Total
 
-*   [https://www.virustotal.com/#/url/ec7c3d5b054a569a372231082379a08cde2bfbe798c0047ce783254bb7ceb2cc](https://www.virustotal.com/#/url/ec7c3d5b054a569a372231082379a08cde2bfbe798c0047ce783254bb7ceb2cc)
+*   [https://www.virustotal.com/gui/](https://www.virustotal.com/gui/)
 
 ### Symantec Bluecoat WebPulse
 
-*   [https://sitereview.bluecoat.com/#/lookup-result/marksatterfield.com](https://sitereview.bluecoat.com/#/lookup-result/marksatterfield.com)
+*   [https://sitereview.bluecoat.com/](https://sitereview.bluecoat.com/)
 
 ### FortiGuard
 
-*   [https://fortiguard.com/webfilter?q=marksatterfield.com](https://fortiguard.com/webfilter?q=marksatterfield.com)
+*   [https://www.fortiguard.com/webfilter](https://www.fortiguard.com/webfilter)
 
 ### Norton SafeWeb
 
@@ -94,7 +94,7 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 
 ### Cymon Open Threat Intelligence
 
-*   [http://desenmascara.me/consulta/65846d15e08c943b9076455d50f52380](http://desenmascara.me/consulta/65846d15e08c943b9076455d50f52380)
+*   http://desenmascara.me/consulta/65846d15e08c943b9076455d50f52380
 
 ### Talos real time check
 
@@ -102,7 +102,7 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 
 ### Site checker
 
-*   [https://app.webinspector.com/public/tasks/92076309](https://app.webinspector.com/public/tasks/92076309)
+*   [https://www.webinspector.com/website-malware-scanner/](https://www.webinspector.com/website-malware-scanner/)
 
 ### McAfee TrustedSource
 
@@ -114,11 +114,11 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 
 ### TrendMicro Site Safety Checker
 
-*   [https://global.sitesafety.trendmicro.com](https://global.sitesafety.trendmicro.com)
+*   [https://global.sitesafety.trendmicro.com/](https://global.sitesafety.trendmicro.com/)
 
 ### Cyren URL Category Check
 
-*   [https://www.cyren.com/security-center/url-category-check](https://www.cyren.com/security-center/url-category-check)
+*   [https://data443.com/cyren-url-category-check-gate/](https://data443.com/cyren-url-category-check-gate/)
 
 ### Palo Alto Test a Site
 
@@ -126,12 +126,12 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 
 ### zVelo Web Categorization
 
-*   [https://zvelo.com/zvelolive/](https://zvelo.com/zvelolive/)
+*   [https://tools.zvelo.com/](https://tools.zvelo.com/)
 
 ### Barracuda
 
-*   [http://www.barracudacentral.org/lookups](http://www.barracudacentral.org/lookups)
+*   [https://www.barracudacentral.org/lookups](https://www.barracudacentral.org/lookups)
 
 ## 3\. References
 
-*   [https://zeltser.com/lookup-malicious-websites/](https://zeltser.com/lookup-malicious-websites/)
+*   [https://zeltser.com/lookup-malicious-websites](https://zeltser.com/lookup-malicious-websites)

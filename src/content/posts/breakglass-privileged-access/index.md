@@ -118,9 +118,9 @@ I hope this article has been helpful!  If you have any recommendations please d
 ## F. References
 
 1.  [https://danielchronlund.com/2019/04/08/break-glass-account-best-practices-in-azure-ad/](https://danielchronlund.com/2019/04/08/break-glass-account-best-practices-in-azure-ad/)
-2.  [https://www.beyondtrust.com/resources/webcasts/break-glass-theory-designing-break-glass-process-provide-security-privileged-accounts](https://www.beyondtrust.com/resources/webcasts/break-glass-theory-designing-break-glass-process-provide-security-privileged-accounts)
+2.  [https://www.beyondtrust.com/resources/webinars/break-glass-theory-designing-a-break-glass-process-to-provide-security-for-privileged-accounts](https://www.beyondtrust.com/resources/webinars/break-glass-theory-designing-a-break-glass-process-to-provide-security-for-privileged-accounts)
 3.  [https://hipaa.yale.edu/security/break-glass-procedure-granting-emergency-access-critical-ephi-systems](https://hipaa.yale.edu/security/break-glass-procedure-granting-emergency-access-critical-ephi-systems)
 4.  [https://www.clinfowiki.org/wiki/index.php/Break\_Glass](https://www.clinfowiki.org/wiki/index.php/Break_Glass)
 5.  [https://pages.nist.gov/800-63-3/](https://pages.nist.gov/800-63-3/)
-6.  [https://www.nccoe.nist.gov/sites/default/files/library/sp1800/fs-pam-nist-sp1800-18-draft.pdf](https://www.nccoe.nist.gov/sites/default/files/library/sp1800/fs-pam-nist-sp1800-18-draft.pdf)
-7.  [https://www.agileit.com/news/break-glass-procedure/](https://www.agileit.com/news/break-glass-procedure/)
+6.  [https://www.nccoe.nist.gov/sites/default/files/legacy-files/fs-pam-nist-sp1800-18-draft.pdf](https://www.nccoe.nist.gov/sites/default/files/legacy-files/fs-pam-nist-sp1800-18-draft.pdf)
+7.  [https://agileit.com/news/break-glass-procedure/](https://agileit.com/news/break-glass-procedure/)

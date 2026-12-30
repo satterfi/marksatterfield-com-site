@@ -188,11 +188,11 @@ RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
 
 1.  “Apache redirect www to non-www and HTTP to HTTPS”, [https://simonecarletti.com/blog/2016/08/redirect-domain-http-https-www-apache/](https://simonecarletti.com/blog/2016/08/redirect-domain-http-https-www-apache/)
 2.  “Giving WordPress Its Own Directory”,  
-    [https://codex.wordpress.org/Giving\_WordPress\_Its\_Own\_Directory#Pointing\_your\_home\_site.27s\_URL\_to\_a\_subdirectory](https://codex.wordpress.org/Giving_WordPress_Its_Own_Directory#Pointing_your_home_site.27s_URL_to_a_subdirectory)
+    [https://codex.wordpress.org/Giving\_WordPress\_Its\_Own\_Directory#Pointing\_your\_home\_site.27s\_URL\_to\_a\_subdirectory](https://developer.wordpress.org/advanced-administration/server/wordpress-in-directory/)
 3.  “Changing The Site URL”,  
-    [https://codex.wordpress.org/Changing\_The\_Site\_URL](https://codex.wordpress.org/Changing_The_Site_URL)
-4.  “Non WWW To WWW Redirect With HTACCESS”, [https://techstream.org/Web-Development/HTACCESS/WWW-to-Non-WWW-and-Non-WWW-to-WWW-redirect-with-HTACCESS](https://techstream.org/Web-Development/HTACCESS/WWW-to-Non-WWW-and-Non-WWW-to-WWW-redirect-with-HTACCESS)
-5.  “RewriteRule Flags”,   [http://httpd.apache.org/docs/current/rewrite/flags.html#flag\_e](http://httpd.apache.org/docs/current/rewrite/flags.html#flag_e)
+    [https://codex.wordpress.org/Changing\_The\_Site\_URL](https://developer.wordpress.org/advanced-administration/upgrade/migrating/)
+4.  “Non WWW To WWW Redirect With HTACCESS”, https://techstream.org/Web-Development/HTACCESS/WWW-to-Non-WWW-and-Non-WWW-to-WWW-redirect-with-HTACCESS
+5.  “RewriteRule Flags”,   [http://httpd.apache.org/docs/current/rewrite/flags.html#flag\_e](https://httpd.apache.org/docs/current/rewrite/flags.html)
 6.  “Mod\_Rewrite Variables Cheatsheet”,  [https://www.askapache.com/htaccess/mod\_rewrite-variables-cheatsheet/](https://www.askapache.com/htaccess/mod_rewrite-variables-cheatsheet/)
 7.  [Protecting wp-login.php](post/wordpress-login-security/)
 8.  [WordPress security Plugins](/post/wordpress-plugins-security-confidentiality-integrity-availability/)

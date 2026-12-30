@@ -196,4 +196,4 @@ With all that said, in my experience you are unlikely to go wrong with using Mai
 
 1.  “Manage all your WordPress sites with the MainWP Dashboard”, [https://mainwp.com/](https://mainwp.com/)
 2.  “A better way to manage WordPress websites”, [https://managewp.com/](https://managewp.com/)
-3.  JetPack Site Management, [https://jetpack.com/support/site-management/](https://jetpack.com/support/site-management/)
+3.  JetPack Site Management, [https://jetpack.com/support/plugin-management/](https://jetpack.com/support/plugin-management/)

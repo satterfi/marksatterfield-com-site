@@ -47,7 +47,7 @@ googletagmanager in the <head>
 
 ## broken link check
 
-[broken link check](https://www.brokenlinkcheck.com/broken-links.php#status)
+[broken link check](https://www.brokenlinkcheck.com/broken-links.php)
 
 ## dr link check
 
