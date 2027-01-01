@@ -4,6 +4,9 @@ date: "2026-12-31"
 description: "Twelve principles for building secure systems: deliver the 80% solution, build in components, segment where practical, and keep it simple."
 categories: ["Computer security","Technology & business"]
 tags: ["computer security","business planning"]
+image: "./generated-80-percent-world-top.webp"
+imageAlt: "A spiral staircase drawn in chalk on a workshop chalkboard, part smudged and redrawn"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: true
 featured: false
 ---
@@ -24,9 +27,13 @@ Should your phone system and PBX be segmented? Should your enterprise domain ser
 
 Consider the landscape from the eye of an attacker, during an attack. The attacker is going to immediately look for additional beachheads, from wherever the landing point is. These additional beachheads will be wherever the attack can propagate.
 
+![Walled districts with gated bridges between them](./generated-segmentation.webp)
+
 ## 4. Complexity is the enemy of security
 
 Complexity encourages bad guys to hack, and leaves a lot to their opportunity. Keep it simple, Sandra. Your users, your customers, and your maintenance crew will love you more.
+
+![A tangled nest of cables beside one clean straight cable](./generated-complexity.webp)
 
 ## 5. Build for today, plan for tomorrow
 
@@ -37,6 +44,8 @@ When faced with an opportunity, cover what is necessary for today. Build in comp
 Most processes will be done more than once. Do your best to automate processes quickly, and then use the automated process instead of any manual process.
 
 Do things once. Human in the loop? No bueno.
+
+![An automated conveyor line with a robotic arm](./generated-automation.webp)
 
 ## 7. Stay out of the middle
 
@@ -50,6 +59,8 @@ Servers "serve" data to the user. Data and servers are managed separately and di
 
 Understand what your data is, where it is, and how to "serve" the data to your users in a controlled manner. Once the user has access to it, the "Bad Guys" do too -- in fact, sometimes the user is the "insider threat bad guy". Concern your security program with protecting data.
 
+![A vault door ajar, light falling on archive boxes](./generated-protect-data.webp)
+
 ## 10. Simplify endpoints
 
 Use as light of weight endpoints as possible. The more complex the endpoint, the more landscape an attacker has to attack. Keep it simple. If the end user is accessing mail and online resources, then limit the ability for the end user to download applications. Use as thin of a client as possible
@@ -61,3 +72,5 @@ Automating a bad process gets bad results faster.
 ## Two out of three "ain't" bad
 
 Quality, Cost, Service? Cost, Schedule, Technical Performance? Pick the two that are most important to you, and then reduce the impact on the third.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters).*
