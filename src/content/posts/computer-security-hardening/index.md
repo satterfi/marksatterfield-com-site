@@ -66,7 +66,7 @@ Unfortunately, not all malware infects systems the same way.  Certainly, networ
 There are email attack vectors, mp3 attack vectors, html attacks, mpeg attacks, apk attacks, over privilege attacks, Excel attacks, Word attacks, PDF attacks, and in fact the list never ends.  An attack is possible anytime there is an interface to a computer.  Sure an mp3 attack may come through a network or USB, but it isn’t a network attack.  It is an attack on the software that is rendering the mp3.  Exploring attack surfaces is well beyond the purpose of this paper, and will not be fully discovered in this paper.
 
 
-Pixabay – Laugh is on them! But wait, not exactly. Don’t think that your data is safe, and neither think that your data is not worth stealing
+Laugh is on them! But wait, not exactly. Don’t think that your data is safe, and neither think that your data is not worth stealing
 
 One thing to note though.  You might think hey, I don’t really care if someone exploits my mpeg player.  That is a risk I’m willing to take!  What are they going to get?  A movie?  The laugh’s on them!
 
@@ -200,4 +200,4 @@ As always, let’s be careful out there!
 
 <Article last updated 25/September/2014>
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

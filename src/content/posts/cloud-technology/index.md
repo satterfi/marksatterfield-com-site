@@ -237,4 +237,4 @@ My recommendation? Cloud is an excellent risk reducer and cost saver if employed
 7.  “Cloud Computing and Is it Really All That Beneficial?”,  [https://www.lifewire.com/cloud-computing-explained-2373125](https://www.lifewire.com/cloud-computing-explained-2373125)
 8.  “Why Move To The Cloud? 10 Benefits Of Cloud Computing”,  [https://www.salesforce.com/uk/blog/2015/11/why-move-to-the-cloud-10-benefits-of-cloud-computing.html](https://www.salesforce.com/uk/blog/2015/11/why-move-to-the-cloud-10-benefits-of-cloud-computing.html)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

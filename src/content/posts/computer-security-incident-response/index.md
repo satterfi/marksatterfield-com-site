@@ -63,7 +63,7 @@ In 1988, a young Cornell student named Robert Morris created an application inte
 
 ![Generated illustration](./generated-computer-security-incident-response-intext-1.webp)
 
-Pixabay nasty computer worm!
+Nasty computer worm!
 
 Unfortunately, Morris poorly crafted his application. Instead of replicating on peers forward, the application replicated on every peer of every site repeatedly. That is, if two peers were available to a particular node, each of those nodes would be infected by the originating source. What happened instead was that the targets infected their peers, and also reinfected the source node. Eventually every interconnected node reinfected to full saturation and was no longer able to respond resulting in a Denial of Service.
 
@@ -233,4 +233,4 @@ _11\. Create a final report. This report should detail the incident handling pro
 7.  Computer Worm, [http://en.wikipedia.org/wiki/Computer\_worm](https://en.wikipedia.org/wiki/Computer_worm)
 8.  SEI, [http://en.wikipedia.org/wiki/Software\_Engineering\_Institute](https://en.wikipedia.org/wiki/Software_Engineering_Institute)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

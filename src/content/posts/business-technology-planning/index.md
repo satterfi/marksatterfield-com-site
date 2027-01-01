@@ -78,4 +78,4 @@ Will deploying WiFi cost money and impact your revenue?  You bet.  Your compan
 
 There are quite a few ideas to consider with your business.  The ideas presented in this paper go beyond the tasks of pursuing licensing and legal constraints, and gets deeper into the ideas of how your business deals with adverse conditions.  If you have other ideas to consider, please drop me a line.
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

@@ -199,4 +199,4 @@ RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
 8.  [WordPress security Plugins](/post/wordpress-plugins-security-confidentiality-integrity-availability/)
 9.  [Managing multiple WordPress sites](/post/managing-multiple-wordpress-sites/)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
