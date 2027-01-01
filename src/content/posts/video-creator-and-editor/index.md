@@ -1,5 +1,5 @@
 ---
-title: "The best free video editors for vlogging, YouTube, and more!"
+title: "Free video editors for vlogging and YouTube"
 date: "2023-07-17"
 updated: "2023-09-14"
 description: "Are you searching for a video editor?  If so, this page is for you!  OpenShot Video Editor, Kdenlive, YouTube Video Maker…"
