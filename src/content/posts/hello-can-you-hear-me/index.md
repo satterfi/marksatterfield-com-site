@@ -65,4 +65,4 @@ Now that said, these are my professional opinions. And remember, just because yo
 
 _From: Your local computer security friend._
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced a Pixabay top photograph and a 3D stock-style graphic of headset figures whose source could not be documented, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

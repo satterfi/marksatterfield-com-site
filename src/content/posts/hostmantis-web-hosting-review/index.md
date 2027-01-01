@@ -131,4 +131,4 @@ The importance of customer support cannot be overstated, and HostMantis delivere
 
 So far, HostMantis has proven to be an effective and efficient web hosting company. Continued monitoring and testing over the next months and years will be reported. If you have any particular concerns or questions about HostMantis, feel free to send me a note. Otherwise, stay tuned to this channel for more information as it evolves!
 
-*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review, replacing a banner built from the vendor's mascot artwork. The in-article illustration was generated the same day with Muse's image model. Both replaced artwork removed in a copyright audit that day so the article carries no artwork we cannot document and this site's public repository does not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

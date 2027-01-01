@@ -54,14 +54,14 @@ Table Of Contents
 
 ![Generated illustration](./generated-identity-theft-2-intext-1.webp)
 
-Pixabay – I’m no lawyer!
+I’m no lawyer!
 
 I need to start this article with a few disclaimers.  No, I am not a lawyer.  No, I do not play a lawyer on Television.  And no, my opinions in this article in no way represent a binding solution for your particular situation.  If you wish to have a personal and professional recommendation, by all means, consult me.  But this article is just that — an article — and only represents the general opinions of the writer.
 
 ## 2\. How can I find out if my information has been compromised?
 
 
-Pixabay – you are compromised
+you are compromised
 
 Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](/post/phish-for-fun-and-profit/) or by way of [corporate breach](/post/identity-theft/), consider your information compromised.
 
@@ -74,14 +74,14 @@ Even worse, if you start poking around the dark web, you may wind up getting eve
 ## 3\. That wasn’t very helpful! 
 
 
-Pixabay – That wasn’t very helpful
+That wasn’t very helpful
 
 Hey sorry about that, but it is important to understand that you cannot effectively research whether your information is out in the wild.  It is an impossible pursuit.  That said, I’m glad you asked what to do.  This is both simple and complicated at the same time.  And, there are two very different parts of a solution. First, what can you do, expecting that your data has been compromised.  And second, what can you do to maybe help keep your data a little more secure.
 
 ## 4\. What you can do
 
 
-Pixabay – we can do it!
+we can do it!
 
 There are a number of things you “can” do, there are some things you “should” do, and there are many things you shouldn’t or can’t do.
 
@@ -124,7 +124,7 @@ Many people are asking me about LifeLock, and other identity theft protection c
 ## 5\. A few famous last words
 
 
-Pixabay – famous last words
+famous last words
 
 Remember.  When you enter your personal information on a web site – any web site – you are opening yourself up to being compromised.
 
@@ -136,7 +136,7 @@ When faced with a request for your personal information, consider alternatives.�
 
 
   
-Pixabay – say-no
+say-no
 
 If in doubt about providing your personal information, Just Say No.  You might just be saving yourself from a load of problems.
 
@@ -153,4 +153,4 @@ If in doubt about providing your personal information, Just Say No.  You might 
 9.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated
 10.  “FTC, how to place a fraud alert”,  https://www.consumer.ftc.gov/articles/0275-place-fraud-alert
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

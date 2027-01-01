@@ -83,7 +83,7 @@ Table Of Contents
 ## Disclaimer
 
 
-Pixabay – I’m no lawyer!
+I’m no lawyer!
 
 I need to start this article with a few disclaimers.  No, I am not a lawyer.  No, I do not play a lawyer on Television.  And no, my opinions in this article in no way represent a binding solution for your particular situation.  If you wish to have a personal and professional recommendation, by all means, consult me.  But this article is just that — an article — and only represents the general opinions of the writer.
 
@@ -92,7 +92,7 @@ I need to start this article with a few disclaimers.  No, I am not a lawyer.  
 Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](/post/phish-for-fun-and-profit/) or by way of corporate breach, consider your information compromised. To name a few famous breaches:
 
 
-Pixabay – exfilled by aliens
+exfilled by aliens
 
 *   Equifax 143 Million, 2017
 *   Target 40 Million, 2013
@@ -114,7 +114,7 @@ That said, if you really want to know if your information is out on the deep dar
 Remember, you cannot get the information back, it is real information, you can’t sue the guy who stole your data, you can’t sue the guy who is selling your data, and you can’t call Google nor the NSA and demand that they take all your information off the web.  It is there, and it is there for good.  Or at least it is likely there, or will be there very soon.
 
 
-Pixabay – help
+help
 
 I realize you might think this wasn’t very helpful, but it is important to understand that you cannot effectively research whether your information is out in the wild.  It is an impossible pursuit.  That said, I’m glad you asked what to do.  This is both simple and complicated at the same time.  And, there are two very different parts of a solution. First, what can you do, expecting that your data has been compromised.  And second, what can you do to maybe help keep your data a little more secure.
 
@@ -252,7 +252,7 @@ Many people are asking me about LifeLock, and other identity theft protection co
 Remember.  When you enter your personal information on a web site – any web site – you are opening yourself up to being compromised.
 
 
-Pixabay – Famous last words
+Famous last words
 
 Do you have a shopping account at Wal-Mart, or Amazon, or Target?  Probably.  Did you provide your social security number to Comcast, or AT&T, or T-Mobile, or Dish Networks?  Probably.   Is your personal information retained at your favorite hospital, or clinic?  Probably.  Have you signed up for an “Rewards” accounts with an airline, or train, or local bus service?  Probably.
 
@@ -260,7 +260,7 @@ All these places are sources of leaks.  Every time you provide your personal in
 
 ![Steal your soul](./ghost-out-of-the-machine.jpeg)
 
-Pixabay – JJust say no
+JJust say no
 
 When faced with a request for your personal information, consider alternatives.  Instead of signing up for postpaid cell service, opt for prepaid where your identity is not provided to that company.  When signing up for services, ask about alternatives.  Discuss what the company has in place to accommodate foreign nationals, who do not have a social security number and are still here in the United States legally.   There are usually options, but most companies are going to try to hard nose the request for your personal information.
 
@@ -270,10 +270,10 @@ If in doubt about providing your personal information, Just Say No.  You might 
 
 > Remember… Only YOU can prevent identity theft… or at least try to!
 > 
-> Mark Satterfield, channeling Smokey the Bear
+> Mark Satterfield
 
 
-Pixabay – only YOU can prevent forest fires
+only YOU can prevent forest fires
 
 There are no guarantees when it comes to protecting yourself from identity theft. However, while you can’t protect yourself _from_ identity theft, you can sure go a long way in reducing your exposure, and you can plan your defense _in the event of_ identity theft.  
 
@@ -298,4 +298,4 @@ When it comes to Cyber Security and Identity Protection, we can all take a littl
 12.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated
 13.  “FTC, how to place a fraud alert”,  https://www.consumer.ftc.gov/articles/0275-place-fraud-alert
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

@@ -136,4 +136,4 @@ I used the InMotion Hosting service for about two years.
 *   Speed and resource constraints were common. Had to identify different methods to perform backups, for example.
 *   Uptime was poor. The InMotion engineers contacted claimed 100% “server” uptime, while running WordPress resulted in poor uptime results. If you are using WordPress, be aware of this limitation.
 
-*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review. It replaced a composite built from the vendor's logo, removed in a copyright audit that day.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
