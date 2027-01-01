@@ -74,4 +74,4 @@ Colab is a valuable tool for anyone who wants to code with Python. It’s free, 
 *   A comparison of Colab to other Jupyter notebook environments
 *   Links to additional resources about Colab
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

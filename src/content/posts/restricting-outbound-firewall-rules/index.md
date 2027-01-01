@@ -158,4 +158,4 @@ Managing operational environments is a task in balancing many parts of a complex
 
 As always, [Prior planning prevents poor performance](https://military.wikia.org/wiki/7_Ps_\(military_adage\)), and this adage holds true for deploying Firewall changes in operational environments. Make a plan, and stick to it. But what happens if the plan has too many edge cases? If the need arises to deviate from the Firewall Protection Plan, _change the plan itself_ and restart instead of deviating from the plan.
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

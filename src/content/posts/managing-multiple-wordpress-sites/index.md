@@ -199,4 +199,4 @@ With all that said, in my experience you are unlikely to go wrong with using Mai
 2.  “A better way to manage WordPress websites”, [https://managewp.com/](https://managewp.com/)
 3.  JetPack Site Management, [https://jetpack.com/support/plugin-management/](https://jetpack.com/support/plugin-management/)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

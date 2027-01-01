@@ -51,7 +51,7 @@ In order to understand how to protect yourself from payment card theft, first co
 
 ![Generated illustration](./generated-payment-card-theft-intext-1.webp)
 
-Pixabay – Data breaches are never as beautiful as this humpback whale breaching
+Data breaches are never as beautiful as this humpback whale breaching
 
 The most newsworthy payment card theft is data breaches, with retailers such as Target, Home Depot, Whole Foods, Delta, and Best Buy being recent targets where their [customers were the victims](https://www.businessinsider.com/data-breaches-2018-4).
 
@@ -77,7 +77,7 @@ Now that you know some of the basic methods of payment card theft, let’s consi
 ### Real time alerts
 
 
-Pixabay – real time alerts
+real time alerts
 
 **Add real time alerts on cards and bank accounts**!  While this will not prevent the “very first” transaction, you will quickly know someone is using your payment cards.  If unexpected transactions come through, quickly call your credit card company.
 
@@ -124,4 +124,4 @@ Most of all be alert!  Look for skimmers at point of sale transactions, and l
 5.  “Men from Florida charged with using stolen credit card numbers in Huntsville area”,  
     [https://whnt.com/2019/03/11/men-from-miami-charged-with-using-stolen-credit-card-numbers-in-huntsville-area/](https://whnt.com/2019/03/11/men-from-miami-charged-with-using-stolen-credit-card-numbers-in-huntsville-area/)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including one of American Express, Visa, and Mastercard cards, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

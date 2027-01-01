@@ -49,4 +49,4 @@ Table Of Content
 3.  “Phishing: Don’t be phooled”,  
     [https://www.dhs.gov/sites/default/files/publications/2018\_AEP\_Vulnerabilities\_of\_Healthcare\_IT\_Systems.pdf](https://www.dhs.gov/publication/aep-topic-team-overviews)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
