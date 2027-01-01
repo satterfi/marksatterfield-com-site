@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "Identity theft is terrifying. This short article will explore what you can do if your information is compromised, and give you advice even if it hasn’t (yet)."
 categories: ["Computer security","Technology & business"]
 tags: ["identity","identity theft","precautions"]
-image: "./pixabay-identity-theft-hacker-1929670-1920.png"
-imageAlt: "Pixabay - identity theft"
+image: "./generated-identity-theft-2-top.webp"
+imageAlt: "A silhouetted figure whose face is made of dissolving identity documents and credit cards being pulled away by strings"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -51,7 +52,7 @@ Table Of Contents
 
 ## 1\. Disclaimer
 
-![Pixabay - justice](./2019-01-pixabay-justice-2060093-1920.jpg)
+![Generated illustration](./generated-identity-theft-2-intext-1.webp)
 
 Pixabay – I’m no lawyer!
 
@@ -59,7 +60,6 @@ I need to start this article with a few disclaimers.  No, I am not a lawyer.  
 
 ## 2\. How can I find out if my information has been compromised?
 
-![Pixabay - you are compromised](./2019-01-pixabay-exfilled-by-aliens-sign-2881876-1280.png)
 
 Pixabay – you are compromised
 
@@ -73,7 +73,6 @@ Even worse, if you start poking around the dark web, you may wind up getting eve
 
 ## 3\. That wasn’t very helpful! 
 
-![Pixabay - help](./2019-01-pixabay-help-153094-1280.png)
 
 Pixabay – That wasn’t very helpful
 
@@ -81,7 +80,6 @@ Hey sorry about that, but it is important to understand that you cannot effectiv
 
 ## 4\. What you can do
 
-![Pixabay - we can do it!](./2019-01-pixabay-we-can-do-it-poster-316690-1280.jpg)
 
 Pixabay – we can do it!
 
@@ -125,7 +123,6 @@ Many people are asking me about LifeLock, and other identity theft protection c
 
 ## 5\. A few famous last words
 
-![Pixabay - mic drop](./2019-01-pixabay-mic-drop-drop-2945055-1920.jpg)
 
 Pixabay – famous last words
 
@@ -137,7 +134,6 @@ All these places are sources of leaks.  Every time you provide your personal in
 
 When faced with a request for your personal information, consider alternatives.  Instead of signing up for postpaid cell service, opt for prepaid where your identity is not provided to that company.  When signing up for services, ask about alternatives.  Discuss what the company has in place to accommodate foreign nationals, who do not have a social security number and are still here in the United States legally.   There are usually options, but most companies are going to try to hard nose the request for your personal information.
 
-![Pixabay - say-no](./2019-01-pixabay-say-no-3218695-1920.png)
 
   
 Pixabay – say-no
@@ -157,3 +153,4 @@ If in doubt about providing your personal information, Just Say No.  You might 
 9.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated
 10.  “FTC, how to place a fraud alert”,  https://www.consumer.ftc.gov/articles/0275-place-fraud-alert
 
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

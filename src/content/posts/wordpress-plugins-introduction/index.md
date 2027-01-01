@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "WordPress is an incredible Content Management System — and it is free!  WordPress off the shelf is just that — a content management system.  The best part of WordPress is that it is extensible."
 categories: ["WordPress"]
 tags: ["content management system","plugins","wordpress"]
-image: "./pixabay-jigsaw-interconnections-jigsaw-puzzle-1297102-1280.png"
-imageAlt: "Pixabay - Jigsaw interconnections"
+image: "./generated-wordpress-plugins-introduction-top.webp"
+imageAlt: "Interlocking puzzle pieces each holding a simple tool icon, assembling into a website shape"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -38,7 +39,7 @@ Have been **around for awhile**.  Why?  Because the first version of any softw
 
 ### Recent updates
 
-![Pixabay - must be FRESH!](./pixabay-fresh-water-drop-3698073-1920.jpg)
+![Generated illustration](./generated-wordpress-plugins-introduction-intext-1.webp)
 
 Pixabay – must be FRESH!
 
@@ -50,7 +51,6 @@ Have at least **reasonable ratings from a reasonably large number of respondents
 
 ### Completely free
 
-![Pixabay - must be FREE!](./pixabay-free-cinama-pass-coupon-1828620-1280.png)
 
 Pixabay – must be FREE!
 
@@ -75,3 +75,5 @@ As it turns out, there are many Plugins that are necessary to reasonably run a w
 *   “Blue Captcha By Jotis Kokkalis (BlueCoder)”,  [https://wordpress.org/plugins/blue-captcha/](https://wordpress.org/plugins/blue-captcha/)
 *   “Simple Google reCAPTCHA By Michal Novák”,  [https://wordpress.org/plugins/simple-google-recaptcha/](https://wordpress.org/plugins/simple-google-recaptcha/)
 *   “Shield Security for WordPress By iControlWP”,  [https://wordpress.org/plugins/wp-simple-firewall/](https://wordpress.org/plugins/wp-simple-firewall/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

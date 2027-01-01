@@ -5,7 +5,8 @@ updated: "2023-07-11"
 description: "This article presents a candid review of inmotion hosting, focused on both “reseller” and “end user” accounts: Ease of use, setup, speed, and configuration."
 categories: ["Technology & business"]
 tags: ["hosting","hosting review","review","website hosting"]
-image: "./inmotion-hosting-banner.png"
+image: "./generated-inmotion-hosting-review-banner.jpg"
+imageCredit: "Banner created December 31, 2026; plain typography, no vendor artwork"
 imageAlt: "inmotion hosting review"
 draft: false
 featured: false
@@ -134,3 +135,5 @@ I used the InMotion Hosting service for about two years.
 *   There were some technical issues in configuring the account, but everyone was professional — including the help desk fellow who kept trying to get me to call back to someone else. Okay, maybe that one was not quite as professional as the rest! 🙂 . Eventually the services were created (about a week), and I’ve been running on those servers since then.
 *   Speed and resource constraints were common. Had to identify different methods to perform backups, for example.
 *   Uptime was poor. The InMotion engineers contacted claimed 100% “server” uptime, while running WordPress resulted in poor uptime results. If you are using WordPress, be aware of this limitation.
+
+*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review. It replaced a composite built from the vendor's logo, removed in a copyright audit that day.*

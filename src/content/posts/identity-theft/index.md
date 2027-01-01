@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Our online identity IS our identity.  Someone masquerading as you is potentially a dangerous situation, but it is at least creepy.  The problem is, as sure as everyone will pay taxes this year, we will all have our onlin"
 categories: ["Computer security","Payment cards","Technology & business"]
 tags: ["accountability","compromise","ethics","identities","onlineidentity","privacy","protection","vulnerability"]
-image: "./hacker-3641937-1920.jpg"
-imageAlt: "Theft through the screen"
+image: "./generated-identity-theft-top.webp"
+imageAlt: "A hooded shadow reaching through a computer screen toward a glowing wallet and identity card"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -81,7 +82,6 @@ Table Of Contents
 
 ## Disclaimer
 
-![Pixabay - justice](./pixabay-justice-2060093-1920.jpg)
 
 Pixabay – I’m no lawyer!
 
@@ -91,7 +91,6 @@ I need to start this article with a few disclaimers.  No, I am not a lawyer.  
 
 Let me make this simple.  My recommendation here is to consider your information compromised.  Whether it be by way of [phish](/post/phish-for-fun-and-profit/) or by way of corporate breach, consider your information compromised. To name a few famous breaches:
 
-![Pixabay - exfilled by aliens](./pixabay-exfilled-by-aliens-sign-2881876-1280.png)
 
 Pixabay – exfilled by aliens
 
@@ -114,7 +113,6 @@ That said, if you really want to know if your information is out on the deep dar
 
 Remember, you cannot get the information back, it is real information, you can’t sue the guy who stole your data, you can’t sue the guy who is selling your data, and you can’t call Google nor the NSA and demand that they take all your information off the web.  It is there, and it is there for good.  Or at least it is likely there, or will be there very soon.
 
-![Pixabay - help](./pixabay-help-153094-1280.png)
 
 Pixabay – help
 
@@ -128,7 +126,6 @@ If you think you have been hacked, the first thing to do is panic a little.  Th
 
 Notify your IT department as soon as practical if you believe your work email account has been compromised.  If a criminal has obtained your work credentials, they might be able to use those credentials to infect other machines and create a persistent presence in your company’s network. Also, your company is likely exposed to significant financial penalties if sensitive data is compromised. In addition, time critical, government mandated reporting may be required.
 
-![Your password is just the beginning of protecting your identity](./pixabay-password-2781614-1920.jpg)
 
 Change your password!
 
@@ -160,7 +157,6 @@ In the world of high profile data breaches such as Target, Marriott, Anthem, and
 
 ### Account names
 
-![Keep your passwords separated, don't reuse passwords.  This will help to protect your identity](./puzzle-1892081-1920.png)
 
 Keep them separated!
 
@@ -222,7 +218,6 @@ A credit freeze makes it even more difficult for a bad guy to open credit in you
 
 ### Account protection
 
-![Where is your online identity?](./pixabay-labyrinth-2730731-1280.png)
 
 Where is your identity?
 
@@ -256,7 +251,6 @@ Many people are asking me about LifeLock, and other identity theft protection co
 
 Remember.  When you enter your personal information on a web site – any web site – you are opening yourself up to being compromised.
 
-![Pixabay - Famous last words](./pixabay-mic-drop-drop-2945055-1920.jpg)
 
 Pixabay – Famous last words
 
@@ -303,3 +297,5 @@ When it comes to Cyber Security and Identity Protection, we can all take a littl
 11.  “Security Freeze”, [https://www.experian.com/blogs/ask-experian/credit-education/preventing-fraud/security-freeze/](https://www.experian.com/blogs/ask-experian/credit-education/preventing-fraud/security-freeze/) 
 12.  “LifeLock to Pay $100 Million to Consumers to Settle FTC Charges it Violated 2010 Order”,  https://www.ftc.gov/news-events/press-releases/2015/12/lifelock-pay-100-million-consumers-settle-ftc-charges-it-violated
 13.  “FTC, how to place a fraud alert”,  https://www.consumer.ftc.gov/articles/0275-place-fraud-alert
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

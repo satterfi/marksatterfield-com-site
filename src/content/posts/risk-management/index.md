@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Risk management is an essential skill for any business professional. Whether it be having a second screwdriver available on the job in case one is lost or broken, or it be having Errors and Omissions or liability insuran"
 categories: ["Technology & business"]
 tags: ["probability","risk","risk management"]
-image: "./pixabay-risks-piranhas-123287-1920.jpg"
-imageAlt: "Risks can feel a lot like piranha ! (photo courtesy Pixabay)"
+image: "./generated-risk-management-top.webp"
+imageAlt: "A small boat crossing water with piranha silhouettes below, a lighthouse and chart guiding a safe path"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -48,7 +49,7 @@ The second is to control the impact of the risk, that is, reduce the negative im
 
 ## 2\. Risk treatment
 
-![When it comes to risks, remember to mind the gap!  (Photo courtesy Pixabay)](./pixabay-mind-the-gap-railway-1758208-1920.jpg)
+![Generated illustration](./generated-risk-management-intext-1.webp)
 
 When it comes to risks, remember to mind the gap! (Photo courtesy Pixabay)
 
@@ -60,7 +61,6 @@ The United States Department of Defense Defense Acquisition University enumerate
 
 ### A: Avoid, eliminate, or withdraw from the source of the risk
 
-![Avoiding risks is sometimes an option (photo courtesy Pixabay)](./pixabay-avoid-aversion-1819898-1920.jpg)
 
 Avoiding risks is sometimes an option (photo courtesy Pixabay)
 
@@ -72,7 +72,6 @@ Take another example, say you own a hair salon. You realize there is a risk that
 
 ### C: Control, reduce, optimize, or mitigate
 
-![Control risks if you can! (Photo courtesy Pixabay)](./pixabay-control-chains-19176-1920.jpg)
 
 Control risks if you can! (Photo courtesy Pixabay)
 
@@ -82,7 +81,6 @@ A part of mitigation is monitoring. Say for example you are a roofing contractor
 
 ### A: Accept, or retain
 
-![Accept the risk (courtesy Pixabay)](./pixabay-accept-stamp-1966698-1280.png)
 
 Accept the risk (courtesy Pixabay)
 
@@ -92,7 +90,6 @@ Say you are part of a Business Warehouse Cooperative. You realize there is a ris
 
 ### T: Transfer to another party
 
-![Transferring risks requires an agreement (photo courtesy Pixabay)](./pixabay-transfer-handshake-3382503-1920.jpg)
 
 Transferring risks requires an agreement (photo courtesy Pixabay)
 
@@ -103,7 +100,6 @@ insurance to transfer some of the risks associated with hiring this shop, just i
 
 ### E: Another option: Exploit!
 
-![Risks can be opportunities! (Photo courtesy Pixabay)](./pixabay-risks-are-opportunities-doors-1767563-1920.jpg)
 
 Risks can be opportunities! (Photo courtesy Pixabay)
 
@@ -122,3 +118,5 @@ In this short paper we’ve looked at concrete methods to manage risks. Risk man
 2.  “Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy”,  
     [https://csrc.nist.gov/pubs/sp/800/37/r2/final](https://csrc.nist.gov/pubs/sp/800/37/r2/final)
     *   “This publication describes the Risk Management Framework (RMF) and provides guidelines for applying the RMF to information systems and organizations. The RMF provides a disciplined, structured, and flexible process for managing security and privacy risk that includes information security categorization; control selection, implementation, and assessment; system and common control authorizations; and continuous monitoring. The RMF includes activities to prepare organizations to execute the framework at appropriate risk management levels. The RMF also promotes near real-time risk management and ongoing information system and common control authorization through the implementation of continuous monitoring processes; provides senior leaders and executives with the necessary information to make efficient, cost-effective, risk management decisions about the systems supporting their missions and business functions; and incorporates security and privacy into the system development life cycle. Executing the RMF tasks links essential risk management processes at the system level to risk management processes at the organization level. In addition, it establishes responsibility and accountability for the controls implemented within an organization’s information systems and inherited by those systems.”
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

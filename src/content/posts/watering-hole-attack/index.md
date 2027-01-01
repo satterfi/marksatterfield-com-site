@@ -4,8 +4,9 @@ date: "2023-09-15"
 description: "A watering hole attack is a type of cyberattack in which the attacker targets a website or online service that is known to be frequented by the victim’s target audience. The attacker then compromises the website or servi"
 categories: ["Computer security"]
 tags: ["attack","computer network attack","computer security","social engineering","vulnerability"]
-image: "./pixabay-zebras-55248-1280.jpg"
-imageAlt: "Watering hole ripe for attack"
+image: "./generated-watering-hole-attack-top.webp"
+imageAlt: "Zebras drinking at a watering hole at dusk while a crocodile silhouette waits hidden below the surface"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -29,7 +30,7 @@ There are two broad categories for watering hole attacks.
 
 ### Opportunistic watering hole
 
-![Opportunistic watering hole](./pixabay-opportunistic-watering-hole-targeting-anyone-who-happens-by-ostrich-63352-1280.jpg)
+![Generated illustration](./generated-watering-hole-attack-intext-1.webp)
 
 Opportunistic watering hole
 
@@ -44,7 +45,6 @@ An opportunistic watering hole attack typically follows these steps:
 
 ### Targeted watering hole
 
-![](./pixabay-very-specific-watering-hole-targeting-only-birds-great-tit-4427577-1280.jpg)
 
 Targeted watering hole
 
@@ -74,3 +74,5 @@ There are a number of ways to defend against watering hole attacks, including:
 ## Conclusion
 
 Watering hole attacks are a serious threat to organizations and individuals. By taking steps to educate users, use security software, monitor websites, and use intrusion detection systems, organizations can help to protect themselves from these attacks.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

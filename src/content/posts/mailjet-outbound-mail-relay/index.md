@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Emails are a cornerstone for business.  Whether for transactional email to change a user password, or for marketing campaigns, this Mailjet configurator is for you."
 categories: ["WordPress"]
 tags: ["mail","mail relay","mailjet","outbound mail","wordpress","wordpress mail"]
-image: "./pixabay-mailbox-595854-1920.jpg"
-imageAlt: "Pixabay - mailbox - outbound mail"
+image: "./generated-mailjet-outbound-mail-relay-top.webp"
+imageAlt: "A stream of glowing envelopes launching from a website tower toward distant inboxes like paper planes"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -221,3 +222,5 @@ Email is important.  Whether it be to email blast your customers, or contact th
 This article provided a concrete outbound email integration solution.  By the end of the tutorial, you should be able to send both group and single transactional emails to your friends, family, and customers.
 
 If you need any particular help with your domain, contact me via email.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

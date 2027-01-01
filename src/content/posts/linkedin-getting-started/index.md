@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "Getting started in LinkedIn is  intimidating.  That’s okay!  This article is going to help you persuasively approach LinkedIn."
 categories: ["Technology & business"]
 tags: ["getting started in linkedin","linkedin","social media"]
-image: "./pixabay-linkedin-3319543-1920.jpg"
-imageAlt: "LinkedIn (courtesy Pixabay)"
+image: "./generated-professional-network.webp"
+imageAlt: "Professionals connected by a glowing network over a city at dawn"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -49,7 +50,7 @@ Before embarking on your LinkedIn journey, it is good to understand how other pe
 
 ### LinkedIn is a Searchable database
 
-![Detective](./2020-07-detective-1424831.png)
+![Generated illustration](./generated-linkedin-getting-started-intext-1.webp)
 
 Detective
 
@@ -71,7 +72,6 @@ Now flip the script. Say you are that forensic accountant with international est
 
 Creating your LinkedIn profile is easy, but there are quite a few options and many ways to do this imperfectly.
 
-![Create yourself!](./2020-07-pixabay-create-1864718-1920.jpg)
 
 Create yourself!
 
@@ -107,7 +107,6 @@ List awards. Make your profile stand out!
 
 ## 3\. Get connected!
 
-![Get connected!](./2020-07-pixabay-connection-hand-1917895-1920.png)
 
 Get connected!
 
@@ -135,7 +134,6 @@ Individual connections are the LinkedIn cornerstone. Connect with those you know
 
 ## 5\. Get creative!
 
-![Paper](./2020-07-pixabay-paper-3204064-1920.jpg)
 
 Paper
 
@@ -179,3 +177,5 @@ Here’s the key takeaways. 1. Create an account. 2. Get connected. 3. Post cont
      [https://www.jobscan.co/blog/recruiters-find-linkedin/](https://www.jobscan.co/blog/recruiters-find-linkedin/)
 14.  “LinkedIn Clamps Down On Super-Connected Users”,  
      [https://www.cio.com/article/278840/internet-linkedin-clamps-down-on-super-connected-users.html](https://www.cio.com/article/278840/internet-linkedin-clamps-down-on-super-connected-users.html)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including one built around LinkedIn branding, removed in a copyright audit that day because a stock license does not clear the trademark in the frame and this site's public repository should not redistribute stock files standalone.*

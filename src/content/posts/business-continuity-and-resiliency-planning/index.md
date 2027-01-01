@@ -16,13 +16,8 @@ Business Continuity Planning (BCP) is the pre-planning effort put in to make sur
 A backhoe digs through the internet cables, the electricity goes out, a computer stops working, the delivery truck is involved in an accident. In all of these situations, what is the backup plan?
 
 ![CC0 Creative Commons
-Free for commercial use 
-No attribution required
-\\
-https://pixabay.com/en/car-accident-totalled-car-crash-1660670/
-](./car-accident-pixabay.jpg)
+![Generated illustration](./generated-business-continuity-and-resiliency-planning-intext-1.webp)
 
-A car accident can wreck your business (photo courtesy Pixabay)
 
 These “adverse conditions” are situations that are explored in the Business Continuity Plan. The phrase BCP really took off after 9/11. Along with Disaster Recovery Planning, BCP has always been a part of a proper business plan even if it is not written down.
 
@@ -84,3 +79,5 @@ What are we planning to achieve with planning for adversity? The objectives and 
 *   To make the plan extensible and easy to change as new business needs are discovered and technology evolves. Like we’ve said, plan, plan, plan, but don’t be a slave to it.
 
 > Please send a note if you wish to continue reading **_Business Continuity and Resiliency Planning_**
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

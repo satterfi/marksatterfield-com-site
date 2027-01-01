@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Managing multiple WordPress sites is no easy task. While managing a single WordPress site in itself can seem difficult at times, managing many WordPress sites concurrently requires keeping track of multiple security upda"
 categories: ["WordPress"]
 tags: ["site management","wordpress management"]
-image: "./traffic-light-876050-1920.jpg"
-imageAlt: ""
+image: "./generated-managing-multiple-wordpress-sites-top.webp"
+imageAlt: "A control tower overlooking many small website houses with connecting light beams, traffic-light signals green"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -197,3 +198,5 @@ With all that said, in my experience you are unlikely to go wrong with using Mai
 1.  “Manage all your WordPress sites with the MainWP Dashboard”, [https://mainwp.com/](https://mainwp.com/)
 2.  “A better way to manage WordPress websites”, [https://managewp.com/](https://managewp.com/)
 3.  JetPack Site Management, [https://jetpack.com/support/plugin-management/](https://jetpack.com/support/plugin-management/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "We are our identity. Whether working from home or working in an office, separating your “Work Identity” and “Personal Identity” remains very important, both for your protection and for the security of your company. Read "
 categories: ["Computer security","Technology & business"]
 tags: ["identity","identity protection"]
-image: "./pixabay-separate-identity-face-1370955-1920.jpg"
-imageAlt: "Separate your Work identity from your Personal identity"
+image: "./generated-separating-identities-top.webp"
+imageAlt: "Two profile silhouettes back to back, one in office blue tones and one in warm home tones, divided by light"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -25,7 +26,9 @@ The Internet Villains want to [“own” your identity](/post/identity-theft/). 
 
 ## What you need to do
 
-![LinkedIn is a personal social media site. Use your  personal email address for personal sites](./pixabay-linked-in-2668692-1280.png)
+LinkedIn is a personal social media site. Use your personal email address for personal sites.
+
+![A desk split between work and personal sides](./generated-work-personal-split.webp)
 
 _  
 LinkedIn is a personal social media site. Use your  personal email address for personal sites_  
@@ -40,3 +43,5 @@ When you create online accounts, consider whether the account is something that 
 Personal identity and Work identity need to remain separated, for both your personal security and the security of your company.  Only use your Work email address when representing the company and when necessary for company business. Use your Personal email address for your personal online identity.
 
 **#cybersecurity #security #infosec #itsecurity #cybersec #cybersec #cybercrime #infosecurity #cyber#privacy #digitalsecurity #informationsecurity #datasecurity #information #identity #cybersecurityawareness #cybersecuritytraining #cybersecuritynews #securityawareness #databreach #dataprotection #securitymanagement #identity #identityprotection**
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including a graphic of the LinkedIn logo, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

@@ -5,8 +5,9 @@ updated: "2023-10-13"
 description: "Have you ever received a phone call where the caller’s first question is, “Can you hear me?” It is not likely what you’ve been told,"
 categories: ["Computer security","Technology & business"]
 tags: ["can you hear me","computer security","identity","social engineering","telephone social engineering","vishing"]
-image: "./pixabay-can-you-hear-me-listening-3079065-1280-1.jpg"
-imageAlt: "Can you hear me?"
+image: "./generated-hello-can-you-hear-me-top.webp"
+imageAlt: "A vintage telephone receiver with sound waves forming a question mark, a suspicious shadow behind a curtain"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -28,7 +29,6 @@ But… really? Is this for real? Or is it fear mongering, which is quite common 
 
 ## Can I be obligated with a single word?
 
-![Yes...No...Maybe](./pixabay-yes-no-maybe-dice-7843453-1280.jpg)
 
 The answer is: Probably not. Realize, you likely have dozens of video clips with you and your friends on YouTube, or Instagram, or TikTok, or Facebook. And can a single word be used to identify you? So the perpetrators of this likely hoax are saying that a bad actor can order stuff on the internet, be on a call with whoever sales person for however long they need to be on, and then at the crux of the call they will change their voice completely and insert your voice with a single word response “Yes”?
 
@@ -38,7 +38,7 @@ Why the “Hello can you hear me” then? What are more reasonable thoughts on w
 
 ## Confirming you are a real person
 
-![Robocall](./image.png)
+![A phone ringing with an unknown caller](./generated-robocall-unknown-caller.webp)
 
 The reason for the can you hear me is most likely a robocall where the calling company doesn’t want to waste the time of a real agent. Robo companies are operating on volume – the more the calls the better, because some percentage of people will actually buy what they are selling.
 
@@ -64,3 +64,5 @@ There are many reasons that a caller would ask whether the called party can hear
 Now that said, these are my professional opinions. And remember, just because you are paranoid doesn’t mean they aren’t out to get you, so hanging up the phone is the right thing to do.
 
 _From: Your local computer security friend._
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced a Pixabay top photograph and a 3D stock-style graphic of headset figures whose source could not be documented, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

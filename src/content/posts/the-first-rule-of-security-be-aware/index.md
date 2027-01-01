@@ -5,15 +5,16 @@ updated: "2023-07-11"
 description: "How can you protect yourself on the internet? The same methods you use to keep you safe “in real life” will also keep you safe in the digital world.  First thing?  Be aware of your surroundings."
 categories: ["Computer security"]
 tags: ["computer security","phish","security","social engineering","vish","vishing"]
-image: "./pixabay-haunting-fantasy-2847724-1920.jpg"
-imageAlt: "Haunting"
+image: "./generated-the-first-rule-of-security-be-aware-top.webp"
+imageAlt: "A lone traveler with a lantern looking around a misty street, eyes in the shadows, awareness theme"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
 
 The COVID19 Coronavirus situation has affected our families, our homes, and our work environments. Our children are home, some people are new at working remotely, others have to be extra vigilant in keeping their areas clean and sterile, and even more are stressed and overworked with more caseloads and more patient care than is common.
 
-![Bad guys! First rule of security, be aware of your surroundings](./pixabay-bad-guys-man-1459662-1280.png)
+![Generated illustration](./generated-the-first-rule-of-security-be-aware-intext-1.webp)
 
 Internet Bad Guys!
 
@@ -45,7 +46,6 @@ How can you protect yourself? The same methods you use to keep you safe “in re
 
 ## Famous last words
 
-![Take care of yourself](./pixabay-umbrella-self-care-2904778-1920.png)
 
 Take care of yourself
 
@@ -54,3 +54,5 @@ Remember, security starts with you. Be aware, be conscious of your surroundings,
 _Fear, uncertainty, and doubt_:  Three powerful influencers especially at times like today when our physical health is threatened.  Let’s be careful out there.
 
 Tell me more! What are your safety tips? How can we all be safe out there?
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

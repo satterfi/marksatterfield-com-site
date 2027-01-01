@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Cloud early, cloud often:  Four words to say that now is the time to embrace cloud services. Read more to understand and explore the advantages and disadvantages of “cloud” solutions."
 categories: ["Technology & business"]
 tags: ["as a service","iaas","infrastructure","infrastructure as a service","paas","platform","platform as a service","saas","software","software as a service"]
-image: "./pixabay-cloud-computer-cloud-2537777-640.jpg"
-imageAlt: "Pixabay Cloud Computer"
+image: "./generated-cloud-technology-top.webp"
+imageAlt: "Layered clouds above a small city, each cloud layer holding simple glowing server, platform and app shapes"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -78,7 +79,6 @@ With the data center in mind, let’s understand the “as a service” opportun
 
 ## 1\. The cloud “as a service” continuum
 
-![xAAS models are best understood as concentric circles](./pixabay-concentric-stone-circles-stone-circles-1853340-1280.jpg)
 
 xAAS models are best understood as concentric circles in a continuum of options
 
@@ -125,7 +125,6 @@ Capacity planning in SaaS is normally based on transaction counts, or number of 
 
 ## 2\. Advantages of Cloud
 
-![Cloud connects everyone](./pixabay-cloud-computing-digitization-2118531-640.jpg)
 
 Cloud computing is already working
 
@@ -163,7 +162,6 @@ All forms of cloud computing offer improved mobility for the workforce by centra
 
 ## 3\. Disadvantages of Cloud
 
-![Broken Internet connection always requires a plan!  Cloud Computing requires Business Continuity Planning](./pixabay-broken-chain-chain-297842-1280.png)
 
 Broken Internet connection always requires a plan! Cloud Computing requires Business Continuity Planning
 
@@ -187,7 +185,6 @@ Vendor concerns exist with shrink wrapped software, and even more concerns exist
 
 ## 4\. Aligning business use cases with cloud technology
 
-![Bring your bright ideas! Light bulb on a chalk board with six idea bubbles around](./pixabay-ideas-mindmap-2123973-1280.jpg)
 
 All bright ideas start with at least one
 
@@ -211,7 +208,6 @@ Another example of cloud computing benefits relates to surge capacity. For examp
 
 ## 5\. Where to go from here
 
-![Pixabay whats next white board ](./pixabay-whats-next-board-1647323-1280.jpg)
 
 What’s next white board
 
@@ -240,3 +236,5 @@ My recommendation? Cloud is an excellent risk reducer and cost saver if employed
 6.  “11 Advantages of Cloud Computing and How Your Business Can Benefit From Them”, [https://www.skyhighnetworks.com/cloud-security-blog/11-advantages-of-cloud-computing-and-how-your-business-can-benefit-from-them/](https://www.skyhighnetworks.com/cloud-security-blog/11-advantages-of-cloud-computing-and-how-your-business-can-benefit-from-them/)
 7.  “Cloud Computing and Is it Really All That Beneficial?”,  [https://www.lifewire.com/cloud-computing-explained-2373125](https://www.lifewire.com/cloud-computing-explained-2373125)
 8.  “Why Move To The Cloud? 10 Benefits Of Cloud Computing”,  [https://www.salesforce.com/uk/blog/2015/11/why-move-to-the-cloud-10-benefits-of-cloud-computing.html](https://www.salesforce.com/uk/blog/2015/11/why-move-to-the-cloud-10-benefits-of-cloud-computing.html)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

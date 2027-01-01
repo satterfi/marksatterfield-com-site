@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "Ready to show off a new domain?  Want to use a “personalized” domain for a new customer, but don’t wish to buy the domain until the customer actually engages you with a contract?  Sometimes having a free domain is of ben"
 categories: ["Technology & business"]
 tags: ["free domain","tld"]
-image: "./pixabay-public-1656199-1280.png"
-imageAlt: "Free public domain"
+image: "./generated-free-domain-names-top.webp"
+imageAlt: "A small house with a free signpost and a cracked foundation next to a solid owned house with a deed scroll, no readable words"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -57,3 +58,5 @@ In my experience, I recommend building your site with WordPress or other transfe
 ## Conclusion
 
 My recommendation is to buy a “testing” domain like “mytestcompany.com”, and placing all of our test companies as subdomains to that, like “joespizza.mytestcompany.com”. You’ll pay less than $20/year for the domain _mytestcompany_, and you’ll be left owning that domain.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

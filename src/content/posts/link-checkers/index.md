@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "The user experience is paramount to revisits.  Dead links are frustrating for users, and reduces that “first” (or second!) impression.  This article provides a few dead link checkers to validate a site’s internal and ou"
 categories: ["Computer security","Technology & business"]
 tags: []
-image: "./pixabay-link-arrows-glitter-arrows-4477408-1920.png"
-imageAlt: "arrows pointing"
+image: "./generated-link-checkers-top.webp"
+imageAlt: "A chain of glowing links across a website landscape, one broken link being repaired with a wrench"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -56,3 +57,5 @@ googletagmanager in the <head>
 ## atom seo
 
 [atom seo](https://error404.atomseo.com/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

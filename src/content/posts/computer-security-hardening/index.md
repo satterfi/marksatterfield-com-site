@@ -5,13 +5,14 @@ updated: "2023-05-10"
 description: "Computer Security.  Kind of scary, actually.  With the likes of Target going down to hackers in late 2013, and a large attack on Home Depot in 2014, what can the rest of us do?  If Home Depot can be compromised, how can "
 categories: ["Computer security"]
 tags: ["computer security","windows"]
-image: "./pixabay-safe-keyboard-key-283232-1920.jpg"
-imageAlt: "SAFE - keyboard key"
+image: "./generated-computer-security-hardening-top.webp"
+imageAlt: "A laptop inside concentric shield rings being tightened like a vault door, padlocks closing around it"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
 
-![Computer and book wrapped in chains](./pixabay-computer-with-chains-censorship-610101-1920.jpg)
+![Generated illustration](./generated-computer-security-hardening-intext-1.webp)
 
 Putting your computer in chains is one way of hardening the system
 
@@ -57,7 +58,6 @@ Table Of Contents
 
 You may think, hey, the only way malware can get on my system is through the network.  A firewall is sufficient to protect against those blasted attacks!
 
-![Hey look!  I have a new email!  But... is that email a virus?](./pixabay-email-yay-3285395-1920.jpg)
 
 Hey look! I have a new email! But… is that email a virus?
 
@@ -65,7 +65,6 @@ Unfortunately, not all malware infects systems the same way.  Certainly, networ
 
 There are email attack vectors, mp3 attack vectors, html attacks, mpeg attacks, apk attacks, over privilege attacks, Excel attacks, Word attacks, PDF attacks, and in fact the list never ends.  An attack is possible anytime there is an interface to a computer.  Sure an mp3 attack may come through a network or USB, but it isn’t a network attack.  It is an attack on the software that is rendering the mp3.  Exploring attack surfaces is well beyond the purpose of this paper, and will not be fully discovered in this paper.
 
-![Gorilla with a big grin on his face, thinking he has outsmarted the bad buy](./pixabay-laughs-on-them-selfie-413162-1280.jpg)
 
 Pixabay – Laugh is on them! But wait, not exactly. Don’t think that your data is safe, and neither think that your data is not worth stealing
 
@@ -79,7 +78,6 @@ Alright already, we’ve covered enough.  You may be thinking, this is way too 
 
 ### 1\. Update your operating system software
 
-![Picture of an old computer in a graveyard looking cave](./pixabay-old-computer-lost-places-1719531-1920.jpg)
 
 Nothing lasts forever! It might be time to retire your system if you can no longer receive patches and updates
 
@@ -91,7 +89,7 @@ Again, if at all possible, upgrade your operating system to a modern x64 bit sol
 
 ### 2\. Update your application software
 
-![An old manual typewriter ... yes, it might be time to buy a new word processor! ](./pixabay-might-be-time-to-upgrade-typewriter-3118180-1920.jpg)
+![Generated illustration](./generated-computer-security-hardening-intext-2.webp)
 
 Is your application software end of life? Might be time to find a new software solution!
 
@@ -135,7 +133,6 @@ Are you looking for a free Hollywood movie or free APK sideload of the latest 
 
 ### 5\. Behavior modification
 
-![Happy dog at the beach -- but maybe you should think deeper than this!](./pixabay-happy-dog-on-water-animal-1280571-1920.jpg)
 
 Don’t be Pavlov’s dog! If your behavior is “security unsavory”, then it is time to change your behavior
 
@@ -148,7 +145,6 @@ Wait a second, behavior modification?  I’m not looking for a psychologist!  
 
 It might be better said as:  Don’t use unreasonable passwords.
 
-![Yellow sticky with a note saying "see my password on the back side" -- yes, this is not sufficient.](./pixabay-see-my-password-password-1433096-1920.png)
 
 Protect your passwords! Writing them down in a conspicuous place is not suffiicent
 
@@ -170,7 +166,6 @@ A great free solution is ZoneAlarm Free Firewall.
 
 ## The five word solution!
 
-![No?  Yes?  Maybe?  With regard to computer security, there is no easy answer](./pixabay-no-easy-answer-yes-941500-1920.jpg)
 
 With regard to computer security and systems hardening, there is no easy answer
 
@@ -204,3 +199,5 @@ As always, let’s be careful out there!
 7.  ZoneAlarm Free Firewall, [http://download.cnet.com/ZoneAlarm-Free-Firewall/3000-10435\_4-10039884.html](http://download.cnet.com/ZoneAlarm-Free-Firewall/3000-10435_4-10039884.html)
 
 <Article last updated 25/September/2014>
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

@@ -29,7 +29,7 @@ So where is it safe to search? In my experience, I use two different engines, an
 *   Google Domains, [https://domains.google/](https://domains.google/)
 *   Internic, the original domain company, [https://www.iana.org/help/internic](https://www.iana.org/help/internic)
 
-![No reason to work with red hot dealers](./pixabay-watch-dealers-3094036-1920-1.jpg)
+![Generated illustration](./generated-avoid-front-runners-intext-1.webp)
 
 Don’t work with red hot dealers! They may be front running you!
 
@@ -42,3 +42,5 @@ I of course cannot confirm that Go Daddy systemically takes potentially popular 
 Note that Go Daddy claims they are not involved with front running [here](https://www.quora.com/Why-does-GoDaddy-keep-on-hijacking-searched-domain-names-from-prospective-customers), and [here](https://news.ycombinator.com/item?id=4362478), and [here](https://www.godaddy.com/help/managed-hosting-for-wordpress-1000021), and I am not accusing anyone of front running, not even Go Daddy. I just know I had a bad experience with front running, and it is reasonably easy to avoid being front run.
 
 Be careful out there!
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

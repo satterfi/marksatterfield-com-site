@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Let me ask an honest question.  Would you rather be doing business with “bobrx153@hotmail.com” or “bob@randolf.com” ?  Which one looks more professional?  Which one looks more trustworthy?"
 categories: ["Technology & business","WordPress"]
 tags: ["email","mail","mail relay"]
-image: "./pixabay-postman-3066598-1920.jpg"
-imageAlt: "Pixabay - postman"
+image: "./generated-mail-relay-top.webp"
+imageAlt: "Envelopes traveling along a relay path of glowing mail servers from a website to a mailbox"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -160,3 +161,5 @@ I’ll be searching for other mail relays in the coming weeks, and I’ll keep y
 
 1.  “This test will list MX records for a domain in priority order”, [https://mxtoolbox.com/](https://mxtoolbox.com/)
 2.  “DMARC Deployment Tools”, [https://dmarc.org/resources/deployment-tools/](https://dmarc.org/resources/deployment-tools/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

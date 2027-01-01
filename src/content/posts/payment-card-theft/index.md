@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "Seems every day there are new reports of payment and credit card theft.  Explore how payment card theft happens, and how to protect yourself."
 categories: ["Payment cards","Technology & business"]
 tags: ["credit card","paymnet card"]
-image: "./pixabay-payment-cards-american-express-89024-640.jpg"
-imageAlt: "payment cards"
+image: "./generated-payment-card-skimmer.webp"
+imageAlt: "A blank payment card being inspected at a suspicious card reader"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -48,7 +49,7 @@ In order to understand how to protect yourself from payment card theft, first co
 
 ### Data breaches
 
-![Pixabay - Data breaches are never as beautiful as this humpback whale breaching](./2019-04-piabay-whale-breaching-humpback-whale-1984341-1920.jpg)
+![Generated illustration](./generated-payment-card-theft-intext-1.webp)
 
 Pixabay – Data breaches are never as beautiful as this humpback whale breaching
 
@@ -56,7 +57,6 @@ The most newsworthy payment card theft is data breaches, with retailers such as 
 
 ### Skimming/shimming
 
-![Skimming - payment card theft](./2019-04-pixabay-skimming-cards-3252979-1280.png)
 
 Skimming
 
@@ -76,7 +76,6 @@ Now that you know some of the basic methods of payment card theft, let’s consi
 
 ### Real time alerts
 
-![Pixabay - real time alerts](./2019-04-pixabay-alerts-attention-303861-1280.png)
 
 Pixabay – real time alerts
 
@@ -124,3 +123,5 @@ Most of all be alert!  Look for skimmers at point of sale transactions, and l
     [https://www.orlandosentinel.com/2018/11/12/florida-gas-pump-thefts-rise-as-credit-card-skimmers-get-more-savvy/](https://www.orlandosentinel.com/2018/11/12/florida-gas-pump-thefts-rise-as-credit-card-skimmers-get-more-savvy/)
 5.  “Men from Florida charged with using stolen credit card numbers in Huntsville area”,  
     [https://whnt.com/2019/03/11/men-from-miami-charged-with-using-stolen-credit-card-numbers-in-huntsville-area/](https://whnt.com/2019/03/11/men-from-miami-charged-with-using-stolen-credit-card-numbers-in-huntsville-area/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including one of American Express, Visa, and Mastercard cards, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
