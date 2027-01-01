@@ -162,4 +162,4 @@ I’ll be searching for other mail relays in the coming weeks, and I’ll keep y
 1.  “This test will list MX records for a domain in priority order”, [https://mxtoolbox.com/](https://mxtoolbox.com/)
 2.  “DMARC Deployment Tools”, [https://dmarc.org/resources/deployment-tools/](https://dmarc.org/resources/deployment-tools/)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

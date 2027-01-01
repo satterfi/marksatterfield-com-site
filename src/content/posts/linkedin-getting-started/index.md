@@ -178,4 +178,4 @@ Here’s the key takeaways. 1. Create an account. 2. Get connected. 3. Post cont
 14.  “LinkedIn Clamps Down On Super-Connected Users”,  
      [https://www.cio.com/article/278840/internet-linkedin-clamps-down-on-super-connected-users.html](https://www.cio.com/article/278840/internet-linkedin-clamps-down-on-super-connected-users.html)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including one built around LinkedIn branding, removed in a copyright audit that day because a stock license does not clear the trademark in the frame and this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
