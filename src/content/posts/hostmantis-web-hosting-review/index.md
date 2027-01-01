@@ -1,5 +1,5 @@
 ---
-title: "HostMantis WordPress web hosting review – Excellent A1!"
+title: "HostMantis WordPress hosting review (2023)"
 date: "2023-05-10"
 updated: "2023-09-15"
 description: "This is a review of HostMantis, a web hosting company that has been providing reliable and affordable hosting services since 2014. They offer a range of hosting solutions, including shared hosting, reseller hosting, VPS "
