@@ -1,0 +1,1367 @@
+{
+ "uploads": [
+  {
+   "src": "replacement-images/generated-robocall-unknown-caller.webp",
+   "dest": "src/content/posts/hello-can-you-hear-me/generated-robocall-unknown-caller.webp"
+  },
+  {
+   "src": "replacement-images/generated-hostmantis-review-banner.jpg",
+   "dest": "src/content/posts/hostmantis-review/generated-hostmantis-review-banner.jpg"
+  },
+  {
+   "src": "replacement-images/generated-hostmantis-review-banner.jpg",
+   "dest": "src/content/posts/hostmantis-web-hosting-review/generated-hostmantis-review-banner.jpg"
+  },
+  {
+   "src": "replacement-images/generated-inmotion-hosting-review-banner.jpg",
+   "dest": "src/content/posts/inmotion-hosting-review/generated-inmotion-hosting-review-banner.jpg"
+  },
+  {
+   "src": "replacement-images/generated-professional-network.webp",
+   "dest": "src/content/posts/linkedin-getting-started/generated-professional-network.webp"
+  },
+  {
+   "src": "replacement-images/generated-work-personal-split.webp",
+   "dest": "src/content/posts/separating-identities/generated-work-personal-split.webp"
+  },
+  {
+   "src": "replacement-images/generated-payment-card-skimmer.webp",
+   "dest": "src/content/posts/payment-card-theft/generated-payment-card-skimmer.webp"
+  },
+  {
+   "src": "replacement-images/favicon.svg",
+   "dest": "public/favicon.svg"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-avoid-front-runners-intext-1.webp",
+   "dest": "src/content/posts/avoid-front-runners/generated-avoid-front-runners-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-breakglass-privileged-access-top.webp",
+   "dest": "src/content/posts/breakglass-privileged-access/generated-breakglass-privileged-access-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-business-continuity-and-resiliency-planning-intext-1.webp",
+   "dest": "src/content/posts/business-continuity-and-resiliency-planning/generated-business-continuity-and-resiliency-planning-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-business-technology-planning-top.webp",
+   "dest": "src/content/posts/business-technology-planning/generated-business-technology-planning-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-cloud-technology-top.webp",
+   "dest": "src/content/posts/cloud-technology/generated-cloud-technology-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-computer-security-hardening-top.webp",
+   "dest": "src/content/posts/computer-security-hardening/generated-computer-security-hardening-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-computer-security-hardening-intext-1.webp",
+   "dest": "src/content/posts/computer-security-hardening/generated-computer-security-hardening-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-computer-security-hardening-intext-2.webp",
+   "dest": "src/content/posts/computer-security-hardening/generated-computer-security-hardening-intext-2.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-computer-security-incident-response-top.webp",
+   "dest": "src/content/posts/computer-security-incident-response/generated-computer-security-incident-response-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-computer-security-incident-response-intext-1.webp",
+   "dest": "src/content/posts/computer-security-incident-response/generated-computer-security-incident-response-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-computer-security-incident-response-intext-2.webp",
+   "dest": "src/content/posts/computer-security-incident-response/generated-computer-security-incident-response-intext-2.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-configure-wordpress-subdirectory-top.webp",
+   "dest": "src/content/posts/configure-wordpress-subdirectory/generated-configure-wordpress-subdirectory-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-content-filtering-top.webp",
+   "dest": "src/content/posts/content-filtering/generated-content-filtering-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-content-filtering-intext-1.webp",
+   "dest": "src/content/posts/content-filtering/generated-content-filtering-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-end-of-landline-top.webp",
+   "dest": "src/content/posts/end-of-landline/generated-end-of-landline-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-exploiting-the-sdlc-top.webp",
+   "dest": "src/content/posts/exploiting-the-sdlc/generated-exploiting-the-sdlc-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-exploiting-the-sdlc-intext-1.webp",
+   "dest": "src/content/posts/exploiting-the-sdlc/generated-exploiting-the-sdlc-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-fda-medical-device-deployment-top.webp",
+   "dest": "src/content/posts/fda-medical-device-deployment/generated-fda-medical-device-deployment-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-fda-medical-device-deployment-intext-1.webp",
+   "dest": "src/content/posts/fda-medical-device-deployment/generated-fda-medical-device-deployment-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-fda-medical-device-deployment-intext-2.webp",
+   "dest": "src/content/posts/fda-medical-device-deployment/generated-fda-medical-device-deployment-intext-2.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-free-domain-names-top.webp",
+   "dest": "src/content/posts/free-domain-names/generated-free-domain-names-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-future-of-malware-december-2022-top.webp",
+   "dest": "src/content/posts/future-of-malware-december-2022/generated-future-of-malware-december-2022-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-future-of-malware-december-2022-intext-1.webp",
+   "dest": "src/content/posts/future-of-malware-december-2022/generated-future-of-malware-december-2022-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-hello-can-you-hear-me-top.webp",
+   "dest": "src/content/posts/hello-can-you-hear-me/generated-hello-can-you-hear-me-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-hostmantis-web-hosting-review-intext-1.webp",
+   "dest": "src/content/posts/hostmantis-web-hosting-review/generated-hostmantis-web-hosting-review-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-identity-theft-top.webp",
+   "dest": "src/content/posts/identity-theft/generated-identity-theft-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-identity-theft-2-top.webp",
+   "dest": "src/content/posts/identity-theft-2/generated-identity-theft-2-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-identity-theft-2-intext-1.webp",
+   "dest": "src/content/posts/identity-theft-2/generated-identity-theft-2-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-internet-faxing-top.webp",
+   "dest": "src/content/posts/internet-faxing/generated-internet-faxing-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-link-checkers-top.webp",
+   "dest": "src/content/posts/link-checkers/generated-link-checkers-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-link-tracking-who-clicked-my-link-top.webp",
+   "dest": "src/content/posts/link-tracking-who-clicked-my-link/generated-link-tracking-who-clicked-my-link-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-linkedin-getting-started-intext-1.webp",
+   "dest": "src/content/posts/linkedin-getting-started/generated-linkedin-getting-started-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-mail-relay-top.webp",
+   "dest": "src/content/posts/mail-relay/generated-mail-relay-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-mailjet-outbound-mail-relay-top.webp",
+   "dest": "src/content/posts/mailjet-outbound-mail-relay/generated-mailjet-outbound-mail-relay-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-managing-multiple-wordpress-sites-top.webp",
+   "dest": "src/content/posts/managing-multiple-wordpress-sites/generated-managing-multiple-wordpress-sites-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-payment-card-theft-intext-1.webp",
+   "dest": "src/content/posts/payment-card-theft/generated-payment-card-theft-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-phish-for-fun-and-profit-top.webp",
+   "dest": "src/content/posts/phish-for-fun-and-profit/generated-phish-for-fun-and-profit-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-privacy-at-the-workplace-intext-1.webp",
+   "dest": "src/content/posts/privacy-at-the-workplace/generated-privacy-at-the-workplace-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-python-colab-top.webp",
+   "dest": "src/content/posts/python-colab/generated-python-colab-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-restricting-outbound-firewall-rules-top.webp",
+   "dest": "src/content/posts/restricting-outbound-firewall-rules/generated-restricting-outbound-firewall-rules-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-restricting-outbound-firewall-rules-intext-1.webp",
+   "dest": "src/content/posts/restricting-outbound-firewall-rules/generated-restricting-outbound-firewall-rules-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-restricting-outbound-firewall-rules-intext-2.webp",
+   "dest": "src/content/posts/restricting-outbound-firewall-rules/generated-restricting-outbound-firewall-rules-intext-2.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-risk-management-top.webp",
+   "dest": "src/content/posts/risk-management/generated-risk-management-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-risk-management-intext-1.webp",
+   "dest": "src/content/posts/risk-management/generated-risk-management-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-separating-identities-top.webp",
+   "dest": "src/content/posts/separating-identities/generated-separating-identities-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-the-first-rule-of-security-be-aware-top.webp",
+   "dest": "src/content/posts/the-first-rule-of-security-be-aware/generated-the-first-rule-of-security-be-aware-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-the-first-rule-of-security-be-aware-intext-1.webp",
+   "dest": "src/content/posts/the-first-rule-of-security-be-aware/generated-the-first-rule-of-security-be-aware-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-using-artificial-intelligence-to-create-predictive-systems-top.webp",
+   "dest": "src/content/posts/using-artificial-intelligence-to-create-predictive-systems/generated-using-artificial-intelligence-to-create-predictive-systems-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-video-creator-and-editor-top.webp",
+   "dest": "src/content/posts/video-creator-and-editor/generated-video-creator-and-editor-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-vishing-scams-top.webp",
+   "dest": "src/content/posts/vishing-scams/generated-vishing-scams-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-vishing-scams-intext-1.webp",
+   "dest": "src/content/posts/vishing-scams/generated-vishing-scams-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-watering-hole-attack-top.webp",
+   "dest": "src/content/posts/watering-hole-attack/generated-watering-hole-attack-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-watering-hole-attack-intext-1.webp",
+   "dest": "src/content/posts/watering-hole-attack/generated-watering-hole-attack-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-wordpress-login-security-top.webp",
+   "dest": "src/content/posts/wordpress-login-security/generated-wordpress-login-security-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-wordpress-plugins-introduction-top.webp",
+   "dest": "src/content/posts/wordpress-plugins-introduction/generated-wordpress-plugins-introduction-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-wordpress-plugins-introduction-intext-1.webp",
+   "dest": "src/content/posts/wordpress-plugins-introduction/generated-wordpress-plugins-introduction-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-wordpress-post-revisions-top.webp",
+   "dest": "src/content/posts/wordpress-post-revisions/generated-wordpress-post-revisions-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-zero-day-0day-ohday-oh-my-top.webp",
+   "dest": "src/content/posts/zero-day-0day-ohday-oh-my/generated-zero-day-0day-ohday-oh-my-top.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-zero-day-0day-ohday-oh-my-intext-1.webp",
+   "dest": "src/content/posts/zero-day-0day-ohday-oh-my/generated-zero-day-0day-ohday-oh-my-intext-1.webp"
+  },
+  {
+   "src": "replacement-images/pixabay-replacements/generated-zero-day-0day-ohday-oh-my-intext-2.webp",
+   "dest": "src/content/posts/zero-day-0day-ohday-oh-my/generated-zero-day-0day-ohday-oh-my-intext-2.webp"
+  }
+ ],
+ "replacements": [
+  {
+   "path": "src/content/posts/hello-can-you-hear-me/index.md",
+   "old": "![Robocall](./image.png)",
+   "new": "![A phone ringing with an unknown caller](./generated-robocall-unknown-caller.webp)"
+  },
+  {
+   "path": "src/content/posts/hostmantis-review/index.md",
+   "old": "image: \"./hostmantis-review.png\"",
+   "new": "image: \"./generated-hostmantis-review-banner.jpg\"\nimageCredit: \"Banner created December 31, 2026; plain typography, no vendor artwork\""
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "image: \"./hostmantis-review.png\"",
+   "new": "image: \"./generated-hostmantis-review-banner.jpg\"\nimageCredit: \"Banner created December 31, 2026; plain typography, no vendor artwork\""
+  },
+  {
+   "path": "src/content/posts/inmotion-hosting-review/index.md",
+   "old": "image: \"./inmotion-hosting-banner.png\"",
+   "new": "image: \"./generated-inmotion-hosting-review-banner.jpg\"\nimageCredit: \"Banner created December 31, 2026; plain typography, no vendor artwork\""
+  },
+  {
+   "path": "src/content/posts/linkedin-getting-started/index.md",
+   "old": "image: \"./pixabay-linkedin-3319543-1920.jpg\"\nimageAlt: \"LinkedIn (courtesy Pixabay)\"",
+   "new": "image: \"./generated-professional-network.webp\"\nimageAlt: \"Professionals connected by a glowing network over a city at dawn\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/separating-identities/index.md",
+   "old": "![LinkedIn is a personal social media site. Use your  personal email address for personal sites](./pixabay-linked-in-2668692-1280.png)",
+   "new": "LinkedIn is a personal social media site. Use your personal email address for personal sites.\n\n![A desk split between work and personal sides](./generated-work-personal-split.webp)"
+  },
+  {
+   "path": "src/content/posts/payment-card-theft/index.md",
+   "old": "image: \"./pixabay-payment-cards-american-express-89024-640.jpg\"\nimageAlt: \"payment cards\"",
+   "new": "image: \"./generated-payment-card-skimmer.webp\"\nimageAlt: \"A blank payment card being inspected at a suspicious card reader\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/avoid-front-runners/index.md",
+   "old": "![No reason to work with red hot dealers](./pixabay-watch-dealers-3094036-1920-1.jpg)",
+   "new": "![Generated illustration](./generated-avoid-front-runners-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/breakglass-privileged-access/index.md",
+   "old": "image: \"./pixabay-break-glass-broken-1391025-1920.jpg\"",
+   "new": "image: \"./generated-breakglass-privileged-access-top.webp\""
+  },
+  {
+   "path": "src/content/posts/breakglass-privileged-access/index.md",
+   "old": "imageAlt: \"Break glass access\"",
+   "new": "imageAlt: \"A sealed emergency glass case on a server-room wall holding a glowing golden key, a small hammer chained beside it, red emergency light glow\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/business-continuity-and-resiliency-planning/index.md",
+   "old": "Free for commercial use \nNo attribution required\n\\\\\nhttps://pixabay.com/en/car-accident-totalled-car-crash-1660670/\n](./car-accident-pixabay.jpg)",
+   "new": "![Generated illustration](./generated-business-continuity-and-resiliency-planning-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/business-continuity-and-resiliency-planning/index.md",
+   "old": "A car accident can wreck your business (photo courtesy Pixabay)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "old": "image: \"./pixabay-plan-build-run-plan-devops-3148393-1920.png\"",
+   "new": "image: \"./generated-business-technology-planning-top.webp\""
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "old": "image: \"./generated-business-technology-planning-top.webp\"\nimageAlt: \"\"",
+   "new": "image: \"./generated-business-technology-planning-top.webp\"\nimageAlt: \"A strategy table with a rising roadmap path, gears and a city skyline merging into circuit lines at dawn\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "old": "![](./pixabay-disaster-fireman-100722-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "old": "![](./pixabay-padlock-406986-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "old": "![](./pixabay-camera-1149767-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "old": "![](./pixabay-cartoon-phone-guy-1424911-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "image: \"./pixabay-cloud-computer-cloud-2537777-640.jpg\"",
+   "new": "image: \"./generated-cloud-technology-top.webp\""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "imageAlt: \"Pixabay Cloud Computer\"",
+   "new": "imageAlt: \"Layered clouds above a small city, each cloud layer holding simple glowing server, platform and app shapes\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "![xAAS models are best understood as concentric circles](./pixabay-concentric-stone-circles-stone-circles-1853340-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "![Cloud connects everyone](./pixabay-cloud-computing-digitization-2118531-640.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "![Broken Internet connection always requires a plan!  Cloud Computing requires Business Continuity Planning](./pixabay-broken-chain-chain-297842-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "![Bring your bright ideas! Light bulb on a chalk board with six idea bubbles around](./pixabay-ideas-mindmap-2123973-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "old": "![Pixabay whats next white board ](./pixabay-whats-next-board-1647323-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "image: \"./pixabay-safe-keyboard-key-283232-1920.jpg\"",
+   "new": "image: \"./generated-computer-security-hardening-top.webp\""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "imageAlt: \"SAFE - keyboard key\"",
+   "new": "imageAlt: \"A laptop inside concentric shield rings being tightened like a vault door, padlocks closing around it\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![Computer and book wrapped in chains](./pixabay-computer-with-chains-censorship-610101-1920.jpg)",
+   "new": "![Generated illustration](./generated-computer-security-hardening-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![Hey look!  I have a new email!  But... is that email a virus?](./pixabay-email-yay-3285395-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![Gorilla with a big grin on his face, thinking he has outsmarted the bad buy](./pixabay-laughs-on-them-selfie-413162-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![Picture of an old computer in a graveyard looking cave](./pixabay-old-computer-lost-places-1719531-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![An old manual typewriter ... yes, it might be time to buy a new word processor! ](./pixabay-might-be-time-to-upgrade-typewriter-3118180-1920.jpg)",
+   "new": "![Generated illustration](./generated-computer-security-hardening-intext-2.webp)"
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![Happy dog at the beach -- but maybe you should think deeper than this!](./pixabay-happy-dog-on-water-animal-1280571-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![Yellow sticky with a note saying \"see my password on the back side\" -- yes, this is not sufficient.](./pixabay-see-my-password-password-1433096-1920.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "old": "![No?  Yes?  Maybe?  With regard to computer security, there is no easy answer](./pixabay-no-easy-answer-yes-941500-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/computer-security-incident-response/index.md",
+   "old": "image: \"./pixabay-incident-response-war-469503-1920.jpg\"",
+   "new": "image: \"./generated-computer-security-incident-response-top.webp\""
+  },
+  {
+   "path": "src/content/posts/computer-security-incident-response/index.md",
+   "old": "imageAlt: \"Pixabay - Incident Response\"",
+   "new": "imageAlt: \"An emergency operations room at night, a big wall map with a pulsing red alert point and a team silhouettes responding\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/computer-security-incident-response/index.md",
+   "old": "![Pixabay nasty computer worm](./2019-03-pixabay-worm-computer-152796-1280.png)",
+   "new": "![Generated illustration](./generated-computer-security-incident-response-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/configure-wordpress-subdirectory/index.md",
+   "old": "image: \"./pixabay-hierarchy-board-755792-1280.jpg\"",
+   "new": "image: \"./generated-configure-wordpress-subdirectory-top.webp\""
+  },
+  {
+   "path": "src/content/posts/configure-wordpress-subdirectory/index.md",
+   "old": "imageAlt: \"Hierarchical file systems, directories and subdirectories\"",
+   "new": "imageAlt: \"A tree of nested folders branching from one main website house, paths leading to smaller houses\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/content-filtering/index.md",
+   "old": "image: \"./pixabay-forbidden-shield-107860-1920.jpg\"",
+   "new": "image: \"./generated-content-filtering-top.webp\""
+  },
+  {
+   "path": "src/content/posts/content-filtering/index.md",
+   "old": "image: \"./generated-content-filtering-top.webp\"\nimageAlt: \"\"",
+   "new": "image: \"./generated-content-filtering-top.webp\"\nimageAlt: \"A protective shield gate across a road of glowing web traffic, some packets stopped, others passing through\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/content-filtering/index.md",
+   "old": "![Bad cyber guy](./pixabay-bad-cyber-man-160316-640.png)",
+   "new": "![Generated illustration](./generated-content-filtering-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/end-of-landline/index.md",
+   "old": "image: \"./pixabay-old-phone-phone-3594206-1920.jpg\"",
+   "new": "image: \"./generated-end-of-landline-top.webp\""
+  },
+  {
+   "path": "src/content/posts/end-of-landline/index.md",
+   "old": "imageAlt: \"Pixabay - an old rotary phone in a spooky yesterworld\"",
+   "new": "imageAlt: \"An old rotary telephone on a wooden table with its cord fading into dissolving pixels and a sunset window\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/exploiting-the-sdlc/index.md",
+   "old": "image: \"./pixabay-cyber-security-1776319-640.png\"",
+   "new": "image: \"./generated-exploiting-the-sdlc-top.webp\""
+  },
+  {
+   "path": "src/content/posts/exploiting-the-sdlc/index.md",
+   "old": "imageAlt: \"Cyber Security hackers\"",
+   "new": "imageAlt: \"A circular software development cycle ring with one cracked segment where a shadowy intruder slips through\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/exploiting-the-sdlc/index.md",
+   "old": "![Cyber attacks are illegal](./pixabay-cybercrime-internet-1862312-640.jpg)",
+   "new": "![Generated illustration](./generated-exploiting-the-sdlc-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/fda-medical-device-deployment/index.md",
+   "old": "image: \"./pixabay-medical-device-equipment-g0005a1fa9-1280.jpg\"",
+   "new": "image: \"./generated-fda-medical-device-deployment-top.webp\""
+  },
+  {
+   "path": "src/content/posts/fda-medical-device-deployment/index.md",
+   "old": "imageAlt: \"Pixabay - Equipment, Hospital, Ecg image. Free for use.\"",
+   "new": "imageAlt: \"A hospital room with a heart monitor and infusion pump inside a translucent protective shield dome\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/fda-medical-device-deployment/index.md",
+   "old": "![](./pixabay-oscilloscope-ge0e547d26-1280.png)",
+   "new": "![Generated illustration](./generated-fda-medical-device-deployment-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/fda-medical-device-deployment/index.md",
+   "old": "![](./pixaby-guidelines-board-g0019db59f-1280.jpg)",
+   "new": "![Generated illustration](./generated-fda-medical-device-deployment-intext-2.webp)"
+  },
+  {
+   "path": "src/content/posts/fda-medical-device-deployment/index.md",
+   "old": "![](./pixabay-library-g544a8a68e-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/free-domain-names/index.md",
+   "old": "image: \"./pixabay-public-1656199-1280.png\"",
+   "new": "image: \"./generated-free-domain-names-top.webp\""
+  },
+  {
+   "path": "src/content/posts/free-domain-names/index.md",
+   "old": "imageAlt: \"Free public domain\"",
+   "new": "imageAlt: \"A small house with a free signpost and a cracked foundation next to a solid owned house with a deed scroll, no readable words\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/future-of-malware-december-2022/index.md",
+   "old": "image: \"./pixabay-denial-of-service-6035975-1280.png\"",
+   "new": "image: \"./generated-future-of-malware-december-2022-top.webp\""
+  },
+  {
+   "path": "src/content/posts/future-of-malware-december-2022/index.md",
+   "old": "imageAlt: \"Pixabay-denial-of-service\"",
+   "new": "imageAlt: \"A shape-shifting digital virus creature made of code fragments evolving into new forms over a dark city\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/future-of-malware-december-2022/index.md",
+   "old": "![Malware AI](./pixabay-anatomy-1751201-1280.png)",
+   "new": "![Generated illustration](./generated-future-of-malware-december-2022-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/future-of-malware-december-2022/index.md",
+   "old": "![](./detective-1424831-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/future-of-malware-december-2022/index.md",
+   "old": "![](./artificial-intelligence-2983958-1920-pixabay-no-attribution-required-300x225.webp)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/hello-can-you-hear-me/index.md",
+   "old": "image: \"./pixabay-can-you-hear-me-listening-3079065-1280-1.jpg\"",
+   "new": "image: \"./generated-hello-can-you-hear-me-top.webp\""
+  },
+  {
+   "path": "src/content/posts/hello-can-you-hear-me/index.md",
+   "old": "imageAlt: \"Can you hear me?\"",
+   "new": "imageAlt: \"A vintage telephone receiver with sound waves forming a question mark, a suspicious shadow behind a curtain\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/hello-can-you-hear-me/index.md",
+   "old": "![Yes...No...Maybe](./pixabay-yes-no-maybe-dice-7843453-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "![](./pixabay-cog-wheels-2125181-1920-300x169.webp)",
+   "new": "![Generated illustration](./generated-hostmantis-web-hosting-review-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "![](./pixabay-arrow-1295953-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "![](./pixabay-https-3344700-1920-300x120.webp)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "![](./pixabay-heart-7641539-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "![](./pixabay-phone-support-6934722-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "old": "![](./pixabay-checker-1648337-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "image: \"./hacker-3641937-1920.jpg\"",
+   "new": "image: \"./generated-identity-theft-top.webp\""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "imageAlt: \"Theft through the screen\"",
+   "new": "imageAlt: \"A hooded shadow reaching through a computer screen toward a glowing wallet and identity card\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Pixabay - justice](./pixabay-justice-2060093-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Pixabay - exfilled by aliens](./pixabay-exfilled-by-aliens-sign-2881876-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Pixabay - help](./pixabay-help-153094-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Your password is just the beginning of protecting your identity](./pixabay-password-2781614-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Keep your passwords separated, don't reuse passwords.  This will help to protect your identity](./puzzle-1892081-1920.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Where is your online identity?](./pixabay-labyrinth-2730731-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "old": "![Pixabay - Famous last words](./pixabay-mic-drop-drop-2945055-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "image: \"./pixabay-identity-theft-hacker-1929670-1920.png\"",
+   "new": "image: \"./generated-identity-theft-2-top.webp\""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "imageAlt: \"Pixabay - identity theft\"",
+   "new": "imageAlt: \"A silhouetted figure whose face is made of dissolving identity documents and credit cards being pulled away by strings\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "![Pixabay - justice](./2019-01-pixabay-justice-2060093-1920.jpg)",
+   "new": "![Generated illustration](./generated-identity-theft-2-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "![Pixabay - you are compromised](./2019-01-pixabay-exfilled-by-aliens-sign-2881876-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "![Pixabay - help](./2019-01-pixabay-help-153094-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "![Pixabay - we can do it!](./2019-01-pixabay-we-can-do-it-poster-316690-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "![Pixabay - mic drop](./2019-01-pixabay-mic-drop-drop-2945055-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "old": "![Pixabay - say-no](./2019-01-pixabay-say-no-3218695-1920.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/internet-faxing/index.md",
+   "old": "image: \"./pixabay-scanner-printer-1910685-1280.png\"",
+   "new": "image: \"./generated-internet-faxing-top.webp\""
+  },
+  {
+   "path": "src/content/posts/internet-faxing/index.md",
+   "old": "imageAlt: \"Fax machine\"",
+   "new": "imageAlt: \"A paper document transforming into glowing digital pages flying through a cloud between two offices\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/internet-faxing/index.md",
+   "old": "![](./pixabay-free-pass-coupon-1828620-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/link-checkers/index.md",
+   "old": "image: \"./pixabay-link-arrows-glitter-arrows-4477408-1920.png\"",
+   "new": "image: \"./generated-link-checkers-top.webp\""
+  },
+  {
+   "path": "src/content/posts/link-checkers/index.md",
+   "old": "imageAlt: \"arrows pointing\"",
+   "new": "imageAlt: \"A chain of glowing links across a website landscape, one broken link being repaired with a wrench\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/link-tracking-who-clicked-my-link/index.md",
+   "old": "image: \"./numbers-3691894-1280.png\"",
+   "new": "image: \"./generated-link-tracking-who-clicked-my-link-top.webp\""
+  },
+  {
+   "path": "src/content/posts/link-tracking-who-clicked-my-link/index.md",
+   "old": "imageAlt: \"Pixabay-World counts\"",
+   "new": "imageAlt: \"A glowing cursor arrow leaving a dotted trail across a map of nodes with magnifying glass following it\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/linkedin-getting-started/index.md",
+   "old": "![Detective](./2020-07-detective-1424831.png)",
+   "new": "![Generated illustration](./generated-linkedin-getting-started-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/linkedin-getting-started/index.md",
+   "old": "![Create yourself!](./2020-07-pixabay-create-1864718-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/linkedin-getting-started/index.md",
+   "old": "![Get connected!](./2020-07-pixabay-connection-hand-1917895-1920.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/linkedin-getting-started/index.md",
+   "old": "![Paper](./2020-07-pixabay-paper-3204064-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/mail-relay/index.md",
+   "old": "image: \"./pixabay-postman-3066598-1920.jpg\"",
+   "new": "image: \"./generated-mail-relay-top.webp\""
+  },
+  {
+   "path": "src/content/posts/mail-relay/index.md",
+   "old": "imageAlt: \"Pixabay - postman\"",
+   "new": "imageAlt: \"Envelopes traveling along a relay path of glowing mail servers from a website to a mailbox\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/mailjet-outbound-mail-relay/index.md",
+   "old": "image: \"./pixabay-mailbox-595854-1920.jpg\"",
+   "new": "image: \"./generated-mailjet-outbound-mail-relay-top.webp\""
+  },
+  {
+   "path": "src/content/posts/mailjet-outbound-mail-relay/index.md",
+   "old": "imageAlt: \"Pixabay - mailbox - outbound mail\"",
+   "new": "imageAlt: \"A stream of glowing envelopes launching from a website tower toward distant inboxes like paper planes\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/managing-multiple-wordpress-sites/index.md",
+   "old": "image: \"./traffic-light-876050-1920.jpg\"",
+   "new": "image: \"./generated-managing-multiple-wordpress-sites-top.webp\""
+  },
+  {
+   "path": "src/content/posts/managing-multiple-wordpress-sites/index.md",
+   "old": "image: \"./generated-managing-multiple-wordpress-sites-top.webp\"\nimageAlt: \"\"",
+   "new": "image: \"./generated-managing-multiple-wordpress-sites-top.webp\"\nimageAlt: \"A control tower overlooking many small website houses with connecting light beams, traffic-light signals green\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/payment-card-theft/index.md",
+   "old": "![Pixabay - Data breaches are never as beautiful as this humpback whale breaching](./2019-04-piabay-whale-breaching-humpback-whale-1984341-1920.jpg)",
+   "new": "![Generated illustration](./generated-payment-card-theft-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/payment-card-theft/index.md",
+   "old": "![Skimming - payment card theft](./2019-04-pixabay-skimming-cards-3252979-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/payment-card-theft/index.md",
+   "old": "![Pixabay - real time alerts](./2019-04-pixabay-alerts-attention-303861-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/phish-for-fun-and-profit/index.md",
+   "old": "image: \"./pixabay-sea-fish-fish-378286-1920.jpg\"",
+   "new": "image: \"./generated-phish-for-fun-and-profit-top.webp\""
+  },
+  {
+   "path": "src/content/posts/phish-for-fun-and-profit/index.md",
+   "old": "imageAlt: \"Phishing is fun!\"",
+   "new": "imageAlt: \"A fishing hook dangling a glowing envelope lure over a sea of computer screens, fish silhouettes below\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/privacy-at-the-workplace/index.md",
+   "old": "![Predator has his eyes on you](./pixabay-watcher-owl-50267-1920.jpg)",
+   "new": "![Generated illustration](./generated-privacy-at-the-workplace-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/python-colab/index.md",
+   "old": "image: \"./pixabay-play-with-building-blocks-child-1864718-1280.jpg\"",
+   "new": "image: \"./generated-python-colab-top.webp\""
+  },
+  {
+   "path": "src/content/posts/python-colab/index.md",
+   "old": "imageAlt: \"Pixabay - Building blocks\"",
+   "new": "imageAlt: \"Colorful building blocks assembling into a friendly abstract snake shape of code blocks in a cloud, no logos\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "old": "image: \"./pixabay-dam-1030289-1920.jpg\"",
+   "new": "image: \"./generated-restricting-outbound-firewall-rules-top.webp\""
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "old": "imageAlt: \"Dams are used to protect downstream towns from uncontrolled water flow. Firewalls do the same for protected systems.\"",
+   "new": "imageAlt: \"A dam holding back a river of glowing data packets, a controlled gate letting only a thin stream through\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "old": "![Greenfield](./pixabay-greenfield-background-5030087-1920.jpg)",
+   "new": "![Generated illustration](./generated-restricting-outbound-firewall-rules-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "old": "![Complexity](./pixabay-complex-telephone-1822040-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "old": "![Bird of prey](./pixabay-bird-of-prey-owl-50267-1920.jpg)",
+   "new": "![Generated illustration](./generated-restricting-outbound-firewall-rules-intext-2.webp)"
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "old": "![Threat hunters are in a constant battle with the threats. The more data available for the hunt, the more likely the hunt will succeed.](./pixabay-chess-2730034-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "image: \"./pixabay-risks-piranhas-123287-1920.jpg\"",
+   "new": "image: \"./generated-risk-management-top.webp\""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "imageAlt: \"Risks can feel a lot like piranha ! (photo courtesy Pixabay)\"",
+   "new": "imageAlt: \"A small boat crossing water with piranha silhouettes below, a lighthouse and chart guiding a safe path\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "![When it comes to risks, remember to mind the gap!  (Photo courtesy Pixabay)](./pixabay-mind-the-gap-railway-1758208-1920.jpg)",
+   "new": "![Generated illustration](./generated-risk-management-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "![Avoiding risks is sometimes an option (photo courtesy Pixabay)](./pixabay-avoid-aversion-1819898-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "![Control risks if you can! (Photo courtesy Pixabay)](./pixabay-control-chains-19176-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "![Accept the risk (courtesy Pixabay)](./pixabay-accept-stamp-1966698-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "![Transferring risks requires an agreement (photo courtesy Pixabay)](./pixabay-transfer-handshake-3382503-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "old": "![Risks can be opportunities! (Photo courtesy Pixabay)](./pixabay-risks-are-opportunities-doors-1767563-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/separating-identities/index.md",
+   "old": "image: \"./pixabay-separate-identity-face-1370955-1920.jpg\"",
+   "new": "image: \"./generated-separating-identities-top.webp\""
+  },
+  {
+   "path": "src/content/posts/separating-identities/index.md",
+   "old": "imageAlt: \"Separate your Work identity from your Personal identity\"",
+   "new": "imageAlt: \"Two profile silhouettes back to back, one in office blue tones and one in warm home tones, divided by light\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/the-first-rule-of-security-be-aware/index.md",
+   "old": "image: \"./pixabay-haunting-fantasy-2847724-1920.jpg\"",
+   "new": "image: \"./generated-the-first-rule-of-security-be-aware-top.webp\""
+  },
+  {
+   "path": "src/content/posts/the-first-rule-of-security-be-aware/index.md",
+   "old": "imageAlt: \"Haunting\"",
+   "new": "imageAlt: \"A lone traveler with a lantern looking around a misty street, eyes in the shadows, awareness theme\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/the-first-rule-of-security-be-aware/index.md",
+   "old": "![Bad guys! First rule of security, be aware of your surroundings](./pixabay-bad-guys-man-1459662-1280.png)",
+   "new": "![Generated illustration](./generated-the-first-rule-of-security-be-aware-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/the-first-rule-of-security-be-aware/index.md",
+   "old": "![Take care of yourself](./pixabay-umbrella-self-care-2904778-1920.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/using-artificial-intelligence-to-create-predictive-systems/index.md",
+   "old": "image: \"./pixabay-binary-2175285-1280-andoid-humanoid.jpg\"",
+   "new": "image: \"./generated-using-artificial-intelligence-to-create-predictive-systems-top.webp\""
+  },
+  {
+   "path": "src/content/posts/using-artificial-intelligence-to-create-predictive-systems/index.md",
+   "old": "imageAlt: \"Pixabay - binary-2175285_1280 - Andoid humanoid\"",
+   "new": "imageAlt: \"An abstract humanoid head made of binary-like light points gazing at rising forecast curves over a city\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/video-creator-and-editor/index.md",
+   "old": "image: \"./hollywood-film-cinema-board-clap-clapboard-1445371-pxhere.com.jpg\"",
+   "new": "image: \"./generated-video-creator-and-editor-top.webp\""
+  },
+  {
+   "path": "src/content/posts/video-creator-and-editor/index.md",
+   "old": "imageAlt: \"Hollywood Film Cinema\"",
+   "new": "imageAlt: \"A film clapperboard and editing timeline of glowing film strips on a creator desk with camera, no brand names\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/vishing-scams/index.md",
+   "old": "image: \"./mobile-phone-1875813-1920.jpg\"",
+   "new": "image: \"./generated-vishing-scams-top.webp\""
+  },
+  {
+   "path": "src/content/posts/vishing-scams/index.md",
+   "old": "imageAlt: \"Your phone is access to your kingdom. Be careful to protect it!\"",
+   "new": "imageAlt: \"A smartphone with a voice waveform turning into a fishing hook, a shadowy caller silhouette behind it\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/vishing-scams/index.md",
+   "old": "![A little cuddly teddy bear might be a vicious vishing ransomware instead](./trojan-horse-152800-1280.png)",
+   "new": "![Generated illustration](./generated-vishing-scams-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/watering-hole-attack/index.md",
+   "old": "image: \"./pixabay-zebras-55248-1280.jpg\"",
+   "new": "image: \"./generated-watering-hole-attack-top.webp\""
+  },
+  {
+   "path": "src/content/posts/watering-hole-attack/index.md",
+   "old": "imageAlt: \"Watering hole ripe for attack\"",
+   "new": "imageAlt: \"Zebras drinking at a watering hole at dusk while a crocodile silhouette waits hidden below the surface\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/watering-hole-attack/index.md",
+   "old": "![Opportunistic watering hole](./pixabay-opportunistic-watering-hole-targeting-anyone-who-happens-by-ostrich-63352-1280.jpg)",
+   "new": "![Generated illustration](./generated-watering-hole-attack-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/watering-hole-attack/index.md",
+   "old": "![](./pixabay-very-specific-watering-hole-targeting-only-birds-great-tit-4427577-1280.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/wordpress-login-security/index.md",
+   "old": "image: \"./pixabay-brute-force-soldiers-311384-1280.png\"",
+   "new": "image: \"./generated-wordpress-login-security-top.webp\""
+  },
+  {
+   "path": "src/content/posts/wordpress-login-security/index.md",
+   "old": "imageAlt: \"Pixabay - Brute Force - soldiers\"",
+   "new": "imageAlt: \"A castle gate login door with a heavy padlock and shield, battering ram stopped outside\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/wordpress-plugins-introduction/index.md",
+   "old": "image: \"./pixabay-jigsaw-interconnections-jigsaw-puzzle-1297102-1280.png\"",
+   "new": "image: \"./generated-wordpress-plugins-introduction-top.webp\""
+  },
+  {
+   "path": "src/content/posts/wordpress-plugins-introduction/index.md",
+   "old": "imageAlt: \"Pixabay - Jigsaw interconnections\"",
+   "new": "imageAlt: \"Interlocking puzzle pieces each holding a simple tool icon, assembling into a website shape\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/wordpress-plugins-introduction/index.md",
+   "old": "![Pixabay - must be FRESH!](./pixabay-fresh-water-drop-3698073-1920.jpg)",
+   "new": "![Generated illustration](./generated-wordpress-plugins-introduction-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/wordpress-plugins-introduction/index.md",
+   "old": "![Pixabay - must be FREE!](./pixabay-free-cinama-pass-coupon-1828620-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/wordpress-post-revisions/index.md",
+   "old": "image: \"./pixabay-pencil-1277094-1280-revise-erase-repeat.jpg\"",
+   "new": "image: \"./generated-wordpress-post-revisions-top.webp\""
+  },
+  {
+   "path": "src/content/posts/wordpress-post-revisions/index.md",
+   "old": "imageAlt: \"pencil erasers - revise erase repeat\"",
+   "new": "imageAlt: \"A pencil erasing and rewriting lines on a document, earlier draft pages stacked behind with a rewind arrow\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "image: \"./cyber-security-wordie.png\"",
+   "new": "image: \"./generated-zero-day-0day-ohday-oh-my-top.webp\""
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "image: \"./generated-zero-day-0day-ohday-oh-my-top.webp\"\nimageAlt: \"\"",
+   "new": "image: \"./generated-zero-day-0day-ohday-oh-my-top.webp\"\nimageAlt: \"A calendar page with a glowing crack splitting it open, a bug silhouette escaping into a network\"\nimageCredit: \"Generated December 31, 2026 with Muse's image model\""
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "![Pixabay - Before we begin](./pixabay-start-road-1668916-1920.jpg)",
+   "new": "![Generated illustration](./generated-zero-day-0day-ohday-oh-my-intext-1.webp)"
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "![Pixabay - Vulnerability is exploited by flower!](./pixabay-vulnerability-is-exploited-by-flower-flower-887443-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "![Pixabay - time is running out](./pixabay-time-is-running-out-hourglass-620397-1920.jpg)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "![Pixabay - it is always a good time but some times are better than others](./pixabay-best-time-cheers-865834-1920.jpg)",
+   "new": "![Generated illustration](./generated-zero-day-0day-ohday-oh-my-intext-2.webp)"
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "![Pixabay - Time has run out!](./pixabay-time-has-run-out-the-eleventh-hour-2581700-1280.png)\n",
+   "new": ""
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "old": "![Pixabay - Results! No excuses](./pixabay-results-no-excuses-result-3236280-1920.jpg)\n",
+   "new": ""
+  }
+ ],
+ "deletions": [
+  "src/content/posts/hello-can-you-hear-me/image.png",
+  "src/content/posts/hostmantis-review/hostmantis-review.png",
+  "src/content/posts/hostmantis-web-hosting-review/hostmantis-review.png",
+  "src/content/posts/inmotion-hosting-review/inmotion-hosting-banner.png",
+  "src/content/posts/linkedin-getting-started/pixabay-linkedin-3319543-1920.jpg",
+  "src/content/posts/separating-identities/pixabay-linked-in-2668692-1280.png",
+  "src/content/posts/payment-card-theft/pixabay-payment-cards-american-express-89024-640.jpg",
+  "src/content/posts/avoid-front-runners/pixabay-watch-dealers-3094036-1920-1.jpg",
+  "src/content/posts/breakglass-privileged-access/pixabay-break-glass-broken-1391025-1920.jpg",
+  "src/content/posts/business-continuity-and-resiliency-planning/car-accident-pixabay.jpg",
+  "src/content/posts/business-technology-planning/pixabay-plan-build-run-plan-devops-3148393-1920.png",
+  "src/content/posts/business-technology-planning/pixabay-disaster-fireman-100722-1920.jpg",
+  "src/content/posts/business-technology-planning/pixabay-padlock-406986-1920.jpg",
+  "src/content/posts/business-technology-planning/pixabay-camera-1149767-1920.jpg",
+  "src/content/posts/business-technology-planning/pixabay-cartoon-phone-guy-1424911-1280.png",
+  "src/content/posts/cloud-technology/pixabay-cloud-computer-cloud-2537777-640.jpg",
+  "src/content/posts/cloud-technology/pixabay-concentric-stone-circles-stone-circles-1853340-1280.jpg",
+  "src/content/posts/cloud-technology/pixabay-cloud-computing-digitization-2118531-640.jpg",
+  "src/content/posts/cloud-technology/pixabay-broken-chain-chain-297842-1280.png",
+  "src/content/posts/cloud-technology/pixabay-ideas-mindmap-2123973-1280.jpg",
+  "src/content/posts/cloud-technology/pixabay-whats-next-board-1647323-1280.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-safe-keyboard-key-283232-1920.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-computer-with-chains-censorship-610101-1920.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-email-yay-3285395-1920.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-laughs-on-them-selfie-413162-1280.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-old-computer-lost-places-1719531-1920.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-might-be-time-to-upgrade-typewriter-3118180-1920.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-happy-dog-on-water-animal-1280571-1920.jpg",
+  "src/content/posts/computer-security-hardening/pixabay-see-my-password-password-1433096-1920.png",
+  "src/content/posts/computer-security-hardening/pixabay-no-easy-answer-yes-941500-1920.jpg",
+  "src/content/posts/computer-security-incident-response/pixabay-incident-response-war-469503-1920.jpg",
+  "src/content/posts/computer-security-incident-response/2019-03-pixabay-worm-computer-152796-1280.png",
+  "src/content/posts/configure-wordpress-subdirectory/pixabay-hierarchy-board-755792-1280.jpg",
+  "src/content/posts/content-filtering/pixabay-forbidden-shield-107860-1920.jpg",
+  "src/content/posts/content-filtering/pixabay-bad-cyber-man-160316-640.png",
+  "src/content/posts/end-of-landline/pixabay-old-phone-phone-3594206-1920.jpg",
+  "src/content/posts/exploiting-the-sdlc/pixabay-cyber-security-1776319-640.png",
+  "src/content/posts/exploiting-the-sdlc/pixabay-cybercrime-internet-1862312-640.jpg",
+  "src/content/posts/fda-medical-device-deployment/pixabay-medical-device-equipment-g0005a1fa9-1280.jpg",
+  "src/content/posts/fda-medical-device-deployment/pixabay-oscilloscope-ge0e547d26-1280.png",
+  "src/content/posts/fda-medical-device-deployment/pixaby-guidelines-board-g0019db59f-1280.jpg",
+  "src/content/posts/fda-medical-device-deployment/pixabay-library-g544a8a68e-1280.jpg",
+  "src/content/posts/free-domain-names/pixabay-public-1656199-1280.png",
+  "src/content/posts/future-of-malware-december-2022/pixabay-denial-of-service-6035975-1280.png",
+  "src/content/posts/future-of-malware-december-2022/pixabay-anatomy-1751201-1280.png",
+  "src/content/posts/future-of-malware-december-2022/detective-1424831-1280.png",
+  "src/content/posts/future-of-malware-december-2022/artificial-intelligence-2983958-1920-pixabay-no-attribution-required-300x225.webp",
+  "src/content/posts/hello-can-you-hear-me/pixabay-can-you-hear-me-listening-3079065-1280-1.jpg",
+  "src/content/posts/hello-can-you-hear-me/pixabay-yes-no-maybe-dice-7843453-1280.jpg",
+  "src/content/posts/hostmantis-web-hosting-review/pixabay-cog-wheels-2125181-1920-300x169.webp",
+  "src/content/posts/hostmantis-web-hosting-review/pixabay-arrow-1295953-1280.png",
+  "src/content/posts/hostmantis-web-hosting-review/pixabay-https-3344700-1920-300x120.webp",
+  "src/content/posts/hostmantis-web-hosting-review/pixabay-heart-7641539-1280.png",
+  "src/content/posts/hostmantis-web-hosting-review/pixabay-phone-support-6934722-1280.png",
+  "src/content/posts/hostmantis-web-hosting-review/pixabay-checker-1648337-1280.png",
+  "src/content/posts/identity-theft/hacker-3641937-1920.jpg",
+  "src/content/posts/identity-theft/pixabay-justice-2060093-1920.jpg",
+  "src/content/posts/identity-theft/pixabay-exfilled-by-aliens-sign-2881876-1280.png",
+  "src/content/posts/identity-theft/pixabay-help-153094-1280.png",
+  "src/content/posts/identity-theft/pixabay-password-2781614-1920.jpg",
+  "src/content/posts/identity-theft/puzzle-1892081-1920.png",
+  "src/content/posts/identity-theft/pixabay-labyrinth-2730731-1280.png",
+  "src/content/posts/identity-theft/pixabay-mic-drop-drop-2945055-1920.jpg",
+  "src/content/posts/identity-theft-2/pixabay-identity-theft-hacker-1929670-1920.png",
+  "src/content/posts/identity-theft-2/2019-01-pixabay-justice-2060093-1920.jpg",
+  "src/content/posts/identity-theft-2/2019-01-pixabay-exfilled-by-aliens-sign-2881876-1280.png",
+  "src/content/posts/identity-theft-2/2019-01-pixabay-help-153094-1280.png",
+  "src/content/posts/identity-theft-2/2019-01-pixabay-we-can-do-it-poster-316690-1280.jpg",
+  "src/content/posts/identity-theft-2/2019-01-pixabay-mic-drop-drop-2945055-1920.jpg",
+  "src/content/posts/identity-theft-2/2019-01-pixabay-say-no-3218695-1920.png",
+  "src/content/posts/internet-faxing/pixabay-scanner-printer-1910685-1280.png",
+  "src/content/posts/internet-faxing/pixabay-free-pass-coupon-1828620-1280.png",
+  "src/content/posts/link-checkers/pixabay-link-arrows-glitter-arrows-4477408-1920.png",
+  "src/content/posts/link-tracking-who-clicked-my-link/numbers-3691894-1280.png",
+  "src/content/posts/linkedin-getting-started/2020-07-detective-1424831.png",
+  "src/content/posts/linkedin-getting-started/2020-07-pixabay-create-1864718-1920.jpg",
+  "src/content/posts/linkedin-getting-started/2020-07-pixabay-connection-hand-1917895-1920.png",
+  "src/content/posts/linkedin-getting-started/2020-07-pixabay-paper-3204064-1920.jpg",
+  "src/content/posts/mail-relay/pixabay-postman-3066598-1920.jpg",
+  "src/content/posts/mailjet-outbound-mail-relay/pixabay-mailbox-595854-1920.jpg",
+  "src/content/posts/managing-multiple-wordpress-sites/traffic-light-876050-1920.jpg",
+  "src/content/posts/payment-card-theft/2019-04-piabay-whale-breaching-humpback-whale-1984341-1920.jpg",
+  "src/content/posts/payment-card-theft/2019-04-pixabay-skimming-cards-3252979-1280.png",
+  "src/content/posts/payment-card-theft/2019-04-pixabay-alerts-attention-303861-1280.png",
+  "src/content/posts/phish-for-fun-and-profit/pixabay-sea-fish-fish-378286-1920.jpg",
+  "src/content/posts/privacy-at-the-workplace/pixabay-watcher-owl-50267-1920.jpg",
+  "src/content/posts/python-colab/pixabay-play-with-building-blocks-child-1864718-1280.jpg",
+  "src/content/posts/restricting-outbound-firewall-rules/pixabay-dam-1030289-1920.jpg",
+  "src/content/posts/restricting-outbound-firewall-rules/pixabay-greenfield-background-5030087-1920.jpg",
+  "src/content/posts/restricting-outbound-firewall-rules/pixabay-complex-telephone-1822040-1920.jpg",
+  "src/content/posts/restricting-outbound-firewall-rules/pixabay-bird-of-prey-owl-50267-1920.jpg",
+  "src/content/posts/restricting-outbound-firewall-rules/pixabay-chess-2730034-1920.jpg",
+  "src/content/posts/risk-management/pixabay-risks-piranhas-123287-1920.jpg",
+  "src/content/posts/risk-management/pixabay-mind-the-gap-railway-1758208-1920.jpg",
+  "src/content/posts/risk-management/pixabay-avoid-aversion-1819898-1920.jpg",
+  "src/content/posts/risk-management/pixabay-control-chains-19176-1920.jpg",
+  "src/content/posts/risk-management/pixabay-accept-stamp-1966698-1280.png",
+  "src/content/posts/risk-management/pixabay-transfer-handshake-3382503-1920.jpg",
+  "src/content/posts/risk-management/pixabay-risks-are-opportunities-doors-1767563-1920.jpg",
+  "src/content/posts/separating-identities/pixabay-separate-identity-face-1370955-1920.jpg",
+  "src/content/posts/the-first-rule-of-security-be-aware/pixabay-haunting-fantasy-2847724-1920.jpg",
+  "src/content/posts/the-first-rule-of-security-be-aware/pixabay-bad-guys-man-1459662-1280.png",
+  "src/content/posts/the-first-rule-of-security-be-aware/pixabay-umbrella-self-care-2904778-1920.png",
+  "src/content/posts/using-artificial-intelligence-to-create-predictive-systems/pixabay-binary-2175285-1280-andoid-humanoid.jpg",
+  "src/content/posts/video-creator-and-editor/hollywood-film-cinema-board-clap-clapboard-1445371-pxhere.com.jpg",
+  "src/content/posts/vishing-scams/mobile-phone-1875813-1920.jpg",
+  "src/content/posts/vishing-scams/trojan-horse-152800-1280.png",
+  "src/content/posts/watering-hole-attack/pixabay-zebras-55248-1280.jpg",
+  "src/content/posts/watering-hole-attack/pixabay-opportunistic-watering-hole-targeting-anyone-who-happens-by-ostrich-63352-1280.jpg",
+  "src/content/posts/watering-hole-attack/pixabay-very-specific-watering-hole-targeting-only-birds-great-tit-4427577-1280.jpg",
+  "src/content/posts/wordpress-login-security/pixabay-brute-force-soldiers-311384-1280.png",
+  "src/content/posts/wordpress-plugins-introduction/pixabay-jigsaw-interconnections-jigsaw-puzzle-1297102-1280.png",
+  "src/content/posts/wordpress-plugins-introduction/pixabay-fresh-water-drop-3698073-1920.jpg",
+  "src/content/posts/wordpress-plugins-introduction/pixabay-free-cinama-pass-coupon-1828620-1280.png",
+  "src/content/posts/wordpress-post-revisions/pixabay-pencil-1277094-1280-revise-erase-repeat.jpg",
+  "src/content/posts/zero-day-0day-ohday-oh-my/cyber-security-wordie.png",
+  "src/content/posts/zero-day-0day-ohday-oh-my/pixabay-start-road-1668916-1920.jpg",
+  "src/content/posts/zero-day-0day-ohday-oh-my/pixabay-vulnerability-is-exploited-by-flower-flower-887443-1920.jpg",
+  "src/content/posts/zero-day-0day-ohday-oh-my/pixabay-time-is-running-out-hourglass-620397-1920.jpg",
+  "src/content/posts/zero-day-0day-ohday-oh-my/pixabay-best-time-cheers-865834-1920.jpg",
+  "src/content/posts/zero-day-0day-ohday-oh-my/pixabay-time-has-run-out-the-eleventh-hour-2581700-1280.png",
+  "src/content/posts/zero-day-0day-ohday-oh-my/pixabay-results-no-excuses-result-3236280-1920.jpg"
+ ],
+ "appends": [
+  {
+   "path": "src/content/posts/hostmantis-review/index.md",
+   "text": "\n*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review. It replaced a banner built from the vendor's mascot artwork, removed in a copyright audit that day so the article carries no artwork we cannot document.*\n"
+  },
+  {
+   "path": "src/content/posts/inmotion-hosting-review/index.md",
+   "text": "\n*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review. It replaced a composite built from the vendor's logo, removed in a copyright audit that day.*\n"
+  },
+  {
+   "path": "src/content/posts/avoid-front-runners/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/breakglass-privileged-access/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/business-continuity-and-resiliency-planning/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/business-technology-planning/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/cloud-technology/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/computer-security-hardening/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/computer-security-incident-response/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/configure-wordpress-subdirectory/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/content-filtering/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/end-of-landline/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/exploiting-the-sdlc/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/fda-medical-device-deployment/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/free-domain-names/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/future-of-malware-december-2022/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/hello-can-you-hear-me/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced a Pixabay top photograph and a 3D stock-style graphic of headset figures whose source could not be documented, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/hostmantis-web-hosting-review/index.md",
+   "text": "\n*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review, replacing a banner built from the vendor's mascot artwork. The in-article illustration was generated the same day with Muse's image model. Both replaced artwork removed in a copyright audit that day so the article carries no artwork we cannot document and this site's public repository does not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/identity-theft/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/identity-theft-2/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/internet-faxing/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/link-checkers/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/link-tracking-who-clicked-my-link/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/linkedin-getting-started/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including one built around LinkedIn branding, removed in a copyright audit that day because a stock license does not clear the trademark in the frame and this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/mail-relay/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/mailjet-outbound-mail-relay/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/managing-multiple-wordpress-sites/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/payment-card-theft/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including one of American Express, Visa, and Mastercard cards, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/phish-for-fun-and-profit/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/privacy-at-the-workplace/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/python-colab/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/restricting-outbound-firewall-rules/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/risk-management/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/separating-identities/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, including a graphic of the LinkedIn logo, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/the-first-rule-of-security-be-aware/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/using-artificial-intelligence-to-create-predictive-systems/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/video-creator-and-editor/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/vishing-scams/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/watering-hole-attack/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/wordpress-login-security/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/wordpress-plugins-introduction/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/wordpress-post-revisions/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  },
+  {
+   "path": "src/content/posts/zero-day-0day-ohday-oh-my/index.md",
+   "text": "\n*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*\n"
+  }
+ ],
+ "site_json_favicon": "/favicon.svg"
+}
