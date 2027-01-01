@@ -1,5 +1,5 @@
 ---
-title: "Exploring advantages and disadvantages of Cloud: IAAS PAAS SAAS"
+title: "Cloud technology: IaaS, PaaS, and SaaS compared"
 date: "2019-01-05"
 updated: "2023-05-10"
 description: "Cloud early, cloud often:  Four words to say that now is the time to embrace cloud services. Read more to understand and explore the advantages and disadvantages of “cloud” solutions."

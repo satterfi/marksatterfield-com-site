@@ -1,5 +1,5 @@
 ---
-title: "Domain Dilemma: The Pitfalls of Free Domains and the Benefits of Owning Your Own"
+title: "Free domain names: why owning your own domain matters"
 date: "2019-03-18"
 updated: "2023-07-11"
 description: "Ready to show off a new domain?  Want to use a “personalized” domain for a new customer, but don’t wish to buy the domain until the customer actually engages you with a contract?  Sometimes having a free domain is of ben"

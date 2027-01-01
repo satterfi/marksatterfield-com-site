@@ -1,5 +1,5 @@
 ---
-title: "Coronavirus special report: Separating your Work and Personal identities"
+title: "Separating your work and personal identities"
 date: "2020-04-30"
 updated: "2023-07-11"
 description: "We are our identity. Whether working from home or working in an office, separating your “Work Identity” and “Personal Identity” remains very important, both for your protection and for the security of your company. Read "

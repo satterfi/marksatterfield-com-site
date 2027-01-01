@@ -1,5 +1,5 @@
 ---
-title: "My site is blocked! Unlock URL access with content filtering companies"
+title: "My site is blocked: working with content filtering companies"
 date: "2019-01-05"
 updated: "2024-04-25"
 description: "Content filtering categorize domains based on reputation.  Many companies block domains based on those filters.  This article will show you how to register your domains so that they are not inadvertently blocked."

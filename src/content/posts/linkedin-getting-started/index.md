@@ -1,5 +1,5 @@
 ---
-title: "LinkedIn Mastery: Elevate Your Career with Proven Strategies for Success"
+title: "Getting started with LinkedIn"
 date: "2020-07-01"
 updated: "2023-07-11"
 description: "Getting started in LinkedIn is  intimidating.  That’s okay!  This article is going to help you persuasively approach LinkedIn."
