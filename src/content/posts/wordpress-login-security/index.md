@@ -1,5 +1,5 @@
 ---
-title: "Bulletproof Your Website: Enhancing WordPress Security with File System Protection for Login"
+title: "WordPress login security with file system protection"
 date: "2019-03-22"
 updated: "2023-07-11"
 description: "WordPress login hardening is a great step towards security.  This article explains adding an additional password to the wp-login.php file. Every user will have to enter a secondary password before retrieving wp-login."

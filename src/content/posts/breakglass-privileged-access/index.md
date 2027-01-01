@@ -1,5 +1,5 @@
 ---
-title: "Breaking the glass: Mastering BreakGlass Techniques for Emergency Access"
+title: "BreakGlass: emergency privileged access"
 date: "2021-05-28"
 updated: "2023-07-12"
 description: "Breakglass access is a required component of business recovery.  It should only be used in emergency situations."

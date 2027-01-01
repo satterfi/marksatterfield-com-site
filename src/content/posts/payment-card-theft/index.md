@@ -1,5 +1,5 @@
 ---
-title: "Defending Your Wallet: Unveiling the Thrilling World of Payment Card Theft and How to Stay Safe"
+title: "Payment card theft: how it happens and how to stay safe"
 date: "2019-04-08"
 updated: "2023-07-11"
 description: "Seems every day there are new reports of payment and credit card theft.  Explore how payment card theft happens, and how to protect yourself."

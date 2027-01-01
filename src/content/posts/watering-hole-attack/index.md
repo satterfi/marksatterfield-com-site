@@ -1,5 +1,5 @@
 ---
-title: "Watering Hole attack: Cybercriminals subvert your most vulnerable favorite websites"
+title: "Watering hole attacks: when your favorite websites are subverted"
 date: "2023-09-15"
 description: "A watering hole attack is a type of cyberattack in which the attacker targets a website or online service that is known to be frequented by the victim’s target audience. The attacker then compromises the website or servi"
 categories: ["Computer security"]

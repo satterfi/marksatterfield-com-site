@@ -1,5 +1,5 @@
 ---
-title: "The Ups and Downs: Exploring the Journey of InMotion Hosting – A Revealing Two-Year Review"
+title: "InMotion Hosting: a two-year review"
 date: "2019-05-25"
 updated: "2023-07-11"
 description: "This article presents a candid review of inmotion hosting, focused on both “reseller” and “end user” accounts: Ease of use, setup, speed, and configuration."

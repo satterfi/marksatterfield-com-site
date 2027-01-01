@@ -1,5 +1,5 @@
 ---
-title: "Unveiling the Top Free Internet Faxing Providers"
+title: "Free internet faxing providers compared"
 date: "2023-03-28"
 updated: "2023-07-11"
 description: "Free internet fax options allow you to send and receive faxes over the internet without the need for a fax machine or a dedicated phone line. These services are often referred to as “online fax services” or “virtual fax "

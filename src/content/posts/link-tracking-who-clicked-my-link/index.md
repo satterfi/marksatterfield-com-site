@@ -1,5 +1,5 @@
 ---
-title: "Link Tracking: Unveiling the best Tracker websites with enhanced analytics"
+title: "Link tracking: who clicked my link?"
 date: "2020-12-16"
 updated: "2023-09-14"
 description: "Looking to track who clicked your links, and when?  This article will help with link tracking!"

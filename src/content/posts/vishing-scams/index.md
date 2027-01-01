@@ -1,5 +1,5 @@
 ---
-title: "Vishing Scams: How to Safeguard Yourself from Deceptive Voice Attacks"
+title: "Vishing scams: deceptive voice calls and how to spot them"
 date: "2019-07-15"
 updated: "2023-07-11"
 description: "The vish: Vishing and social engineering are nefarious confidence scams that pretend to be helping you.  This article will help you avoid being a victim."
