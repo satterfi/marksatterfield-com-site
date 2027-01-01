@@ -5,7 +5,7 @@ description: "Twelve principles for building secure systems: deliver the 80% sol
 categories: ["Computer security","Technology & business"]
 tags: ["computer security","business planning"]
 image: "./generated-80-percent-world-top.webp"
-imageAlt: "A spiral staircase drawn in chalk on a workshop chalkboard, part smudged and redrawn"
+imageAlt: "A working server rack, chalk outline on the floor for the next rack, architecture sketch in chalk"
 imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: true
 featured: false
