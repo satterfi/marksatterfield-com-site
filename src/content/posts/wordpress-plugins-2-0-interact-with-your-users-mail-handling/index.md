@@ -10,6 +10,8 @@ featured: false
 
 Mail handling. Really.  Of all the ways to make your web site "sexy", I'll bet a dollar that mail handling doesn't make the top ten on your radar.  But I'm here to try to change your mind about that.
 
+![A red mailbox with a white stripe](./red-mailbox.jpg)
+
 ## Inbound v Outbound
 
 There are two components of mail handling.  There is Inbound mail (where people mail "To" you, that is, you are the recipient of mail), and there is Outbound mail (where you or your web site is mailing people, that is, you are the sender of mail).  Each is handled in a different manner.

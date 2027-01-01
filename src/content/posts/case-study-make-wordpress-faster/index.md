@@ -18,10 +18,18 @@ Google Pagespeed Insights initial
 
 Multiple redirects
 
+![PageSpeed Insights: avoid multiple page redirects, 0.34 seconds](./pagespeed-redirects-2019.png)
+
 Fix with the www subdirectory article
 
 ## Before...
 
+![PageSpeed Insights mobile score 53 before](./pagespeed-mobile-53-before.png)
+
+![PageSpeed Insights desktop score 74](./pagespeed-desktop-74.png)
+
 ## After
+
+![PageSpeed Insights mobile score 65 after](./pagespeed-mobile-65-after.png)
 
 *History: originally a private WordPress draft dated 2019-05-27; migrated to this site on December 31, 2026 when the WordPress site was retired. Kept as a historical record.*
