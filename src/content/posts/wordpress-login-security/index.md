@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "WordPress login hardening is a great step towards security.  This article explains adding an additional password to the wp-login.php file. Every user will have to enter a secondary password before retrieving wp-login."
 categories: ["Computer security","WordPress"]
 tags: ["host hardening","password","wordpress security","wp-login.php"]
-image: "./pixabay-brute-force-soldiers-311384-1280.png"
-imageAlt: "Pixabay - Brute Force - soldiers"
+image: "./generated-wordpress-login-security-top.webp"
+imageAlt: "A castle gate login door with a heavy padlock and shield, battering ram stopped outside"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -111,3 +112,5 @@ Common problems include:
 
 *   Password Protect wp-login.php, [https://codex.wordpress.org/Brute\_Force\_Attacks#Password\_Protect\_wp-login.php](https://developer.wordpress.org/advanced-administration/security/brute-force/)
 *   How to Password Protect Your WordPress Admin (wp-admin) Directory, [https://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/](https://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

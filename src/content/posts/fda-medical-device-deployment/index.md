@@ -5,8 +5,9 @@ updated: "2024-02-02"
 description: "Medical devices present a unique cyber challenge for hospitals.  Read these guidelines before deploying them to the hospital enterprise network"
 categories: ["Computer security","Technology & business"]
 tags: ["business planning","computer security"]
-image: "./pixabay-medical-device-equipment-g0005a1fa9-1280.jpg"
-imageAlt: "Pixabay - Equipment, Hospital, Ecg image. Free for use."
+image: "./generated-fda-medical-device-deployment-top.webp"
+imageAlt: "A hospital room with a heart monitor and infusion pump inside a translucent protective shield dome"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -45,7 +46,7 @@ Table Of Contents
 
 ## 1 Background
 
-![](./pixabay-oscilloscope-ge0e547d26-1280.png)
+![Generated illustration](./generated-fda-medical-device-deployment-intext-1.webp)
 
 Medical devices are FDA approved solutions that pose unique security challenges when deployed in enterprise networks. There are a number of reasons why medical devices are a cybersecurity and cyber risk challenge.
 
@@ -73,7 +74,7 @@ The increasing number of cyberattacks on healthcare organizations is a major con
 
 The potential risks of cyberattacks on medical devices are significant. They can lead to the theft of sensitive patient data, the disruption of patient care, and even the loss of life. It is therefore essential to take steps to protect their medical devices from cyberattacks.
 
-![](./pixaby-guidelines-board-g0019db59f-1280.jpg)
+![Generated illustration](./generated-fda-medical-device-deployment-intext-2.webp)
 
 ## 3 Guidance & recommendations
 
@@ -150,7 +151,6 @@ When considering methods to protect the medical device system from attack by a t
 
 Medical devices & systems are a critical part of patient care, and securing these systems is essential to protecting patients and providing healthcare services.
 
-![](./pixabay-library-g544a8a68e-1280.jpg)
 
 ## Reference material
 
@@ -162,3 +162,5 @@ Medical devices & systems are a critical part of patient care, and securing thes
 *   6 National Institutes of Health (NIH), “Information Technology and Medical Technology Personnel´s Perception Regarding Segmentation of Medical Devices: A Focus Group Study”, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7151197/
 *   7 Food and Drug Administration (FDA), “Guidance for Industry: Cybersecurity for Networked Medical Devices Containing Off-the-Shelf (OTS) Software”, January 14, 2005, https://www.fda.gov/regulatory-information/search- fda-guidance-documents/cybersecurity-networked-medical-devices-containing-shelf-ots-software
 *   8 Hoffer, Gregory, “Complexity is Still the Enemy of Security”, https://www.cyberdefensemagazine.com/complexity-is-still-the-enemy-of-security/
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

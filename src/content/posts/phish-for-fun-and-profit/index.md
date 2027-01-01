@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "Phishing is a real problem, and that problem is only increasing in frequency. Phish attacks come in many different forms. Everyone is affected by phishing. Whether it be that a credit card number is stolen from your fami"
 categories: ["Computer security"]
 tags: ["fish","phish","phishing"]
-image: "./pixabay-sea-fish-fish-378286-1920.jpg"
-imageAlt: "Phishing is fun!"
+image: "./generated-phish-for-fun-and-profit-top.webp"
+imageAlt: "A fishing hook dangling a glowing envelope lure over a sea of computer screens, fish silhouettes below"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -47,3 +48,5 @@ Table Of Content
     [https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks](https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks)
 3.  “Phishing: Don’t be phooled”,  
     [https://www.dhs.gov/sites/default/files/publications/2018\_AEP\_Vulnerabilities\_of\_Healthcare\_IT\_Systems.pdf](https://www.dhs.gov/publication/aep-topic-team-overviews)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

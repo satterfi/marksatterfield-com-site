@@ -44,7 +44,7 @@
     "links": [],
     "legal": "All material is presented free, for educational purposes."
   },
-  "_markLinksToOtherWebsitesWithArrow": "true adds ↗ to links to other websites. Default true.",
+  "_markLinksToOtherWebsitesWithArrow": "true adds \u2197 to links to other websites. Default true.",
   "markLinksToOtherWebsitesWithArrow": true,
   "_home": "Home page blocks in order: featured, topics, carousel, tagCloud, latest.",
   "home": {
@@ -78,7 +78,7 @@
   },
   "_showArticleCountsBesideTopics": "true shows counts like privacy (7). Default true.",
   "showArticleCountsBesideTopics": true,
-  "_showReadingTime": "true shows “4 min read”. Default true.",
+  "_showReadingTime": "true shows \u201c4 min read\u201d. Default true.",
   "showReadingTime": true,
   "_showRelatedArticles": "true shows related articles under each article. Default true.",
   "showRelatedArticles": true,
@@ -116,5 +116,6 @@
       "about",
       "contact"
     ]
-  }
+  },
+  "favicon": "/favicon.svg"
 }

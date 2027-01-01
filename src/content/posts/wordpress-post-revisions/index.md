@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Have you worked hard on a post, only to forget to save the post?  I have.  If you are looking to “autosave” your WordPress posts, this post is for you!"
 categories: ["WordPress"]
 tags: ["post revisions","posts","wordpress"]
-image: "./pixabay-pencil-1277094-1280-revise-erase-repeat.jpg"
-imageAlt: "pencil erasers - revise erase repeat"
+image: "./generated-wordpress-post-revisions-top.webp"
+imageAlt: "A pencil erasing and rewriting lines on a document, earlier draft pages stacked behind with a rewind arrow"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -86,3 +87,5 @@ Edit _wp-config.php_ located in the main WordPress directory with the following 
  define( 'AUTOSAVE\_INTERVAL', 120 ); // Seconds  
 
 Now that you are actively saving your editing content, make sure to check out how to [select WordPress Plugins](/post/wordpress-plugins-introduction/) and how to [protect WordPress wp-login](/post/wordpress-login-security/).
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

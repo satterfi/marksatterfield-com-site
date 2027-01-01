@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "Reconfiguring firewalls in operational environments potentially breaks things.  This article helps to develop a plan for implementing change."
 categories: ["Computer security","Technology & business"]
 tags: ["firewall","o&m","firewall rules","zero day","firewall security","operations and maintenance"]
-image: "./pixabay-dam-1030289-1920.jpg"
-imageAlt: "Dams are used to protect downstream towns from uncontrolled water flow. Firewalls do the same for protected systems."
+image: "./generated-restricting-outbound-firewall-rules-top.webp"
+imageAlt: "A dam holding back a river of glowing data packets, a controlled gate letting only a thin stream through"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -68,7 +69,7 @@ It is easy to argue that “This binary Yes/No, Open/Blocked network segmentatio
 
 ## Deploying firewalls in new enterprises
 
-![Greenfield](./pixabay-greenfield-background-5030087-1920.jpg)
+![Generated illustration](./generated-restricting-outbound-firewall-rules-intext-1.webp)
 
 Greenfield
 
@@ -82,7 +83,6 @@ One thing to remember is to create policies & processes for onboarding new devic
 
 Operational environments require a bit more planning and diligence. The problem is that blocking all ports is going to break everything — suddenly, nothing will work.
 
-![Complexity](./pixabay-complex-telephone-1822040-1920.jpg)
 
 Complexity is the enemy to security
 
@@ -105,7 +105,7 @@ The monitor phase metrics results in two useful artifacts.
 
 Know that this step is not going to stop an existing bad actor that has already infiltrated your network. In fact, you aren’t even going to be made aware of a bad actor during this step.
 
-![Bird of prey](./pixabay-bird-of-prey-owl-50267-1920.jpg)
+![Generated illustration](./generated-restricting-outbound-firewall-rules-intext-2.webp)
 
 Bird of prey
 
@@ -145,7 +145,6 @@ Another example exists for web traffic over 80 and 443. While it may be reasonab
 
 ### 4\. Continue monitoring netflows (threat monitoring)
 
-![Threat hunters are in a constant battle with the threats. The more data available for the hunt, the more likely the hunt will succeed.](./pixabay-chess-2730034-1920.jpg)
 
 Threat hunters are in a constant battle with threat actors. The more data available for the hunt, the more likely the hunt will succeed.
 
@@ -158,3 +157,5 @@ Firewalls are “moderators to the real world”, they defend against inbound ma
 Managing operational environments is a task in balancing many parts of a complex puzzle, from satisfying user demands, to enforcing security, to addressing Cxx level board room concerns. Managing underused firewalls in these operational environments can be an undoubtedly perilous concern, and managing firewalls is equally necessary to properly protect the environment.
 
 As always, [Prior planning prevents poor performance](https://military.wikia.org/wiki/7_Ps_\(military_adage\)), and this adage holds true for deploying Firewall changes in operational environments. Make a plan, and stick to it. But what happens if the plan has too many edge cases? If the need arises to deviate from the Firewall Protection Plan, _change the plan itself_ and restart instead of deviating from the plan.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

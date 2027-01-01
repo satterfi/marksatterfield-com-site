@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "Hackers have a few things in their favor when it comes to getting into your network and stealing data.  One of those things is the elusive zero day.   When it comes to hacking, a zero day is an “exploitation against a pu"
 categories: ["Computer security"]
 tags: ["0day","computer security","hacking","oday","ohday","sdlc","vulnerability","zero day"]
-image: "./cyber-security-wordie.png"
-imageAlt: ""
+image: "./generated-zero-day-0day-ohday-oh-my-top.webp"
+imageAlt: "A calendar page with a glowing crack splitting it open, a bug silhouette escaping into a network"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -45,7 +46,7 @@ Table Of Contents
 
 ## Before we begin
 
-![Pixabay - Before we begin](./pixabay-start-road-1668916-1920.jpg)
+![Generated illustration](./generated-zero-day-0day-ohday-oh-my-intext-1.webp)
 
 Pixabay – start by understanding the exploitation timeline
 
@@ -75,7 +76,6 @@ In security, a _vulnerability_ is a weakness that allows a threat to compromise
 
 ### Exploits
 
-![Pixabay - Vulnerability is exploited by flower!](./pixabay-vulnerability-is-exploited-by-flower-flower-887443-1920.jpg)
 
 Pixabay – “crack in the armor” vulnerability is exploited by flower!
 
@@ -103,7 +103,6 @@ That said, a vulnerability that has been presented to the protectors but in whic
 
 ## Timeline of vulnerabilities
 
-![Pixabay - time is running out](./pixabay-time-is-running-out-hourglass-620397-1920.jpg)
 
 Pixabay – There is a finite and defined timeline for vulnerabilities
 
@@ -125,7 +124,7 @@ Exploiting systems truly relies on exploiting the Systems Development Lifecycle 
 
 ### The best time to hack
 
-![Pixabay - it is always a good time but some times are better than others](./pixabay-best-time-cheers-865834-1920.jpg)
+![Generated illustration](./generated-zero-day-0day-ohday-oh-my-intext-2.webp)
 
 Pixabay – it is always a good time to hack but some times are better than others – protect yourself always!
 
@@ -152,7 +151,6 @@ Case in point, when Microsoft announced the end of updates for Windows XP, they 
 
 ## Zero day… What it means to you
 
-![Pixabay - Time has run out!](./pixabay-time-has-run-out-the-eleventh-hour-2581700-1280.png)
 
 Pixabay – You are a target for exploitation by zero day
 
@@ -179,7 +177,6 @@ If you are on the Computer Network Defense (CND) team, your job is to protect th
 
 ## Conclusions
 
-![Pixabay - Results! No excuses](./pixabay-results-no-excuses-result-3236280-1920.jpg)
 
 Pixabay – Protect your environment against zero days!
 
@@ -197,3 +194,5 @@ And as always, regardless of what side of the fence you are on, let’s be caref
 6.  Microsoft Patch Tuesday, [https://en.wikipedia.org/wiki/Patch\_Tuesday](https://en.wikipedia.org/wiki/Patch_Tuesday)
 7.  Defines Zero Day Vulnerability, “A zero day vulnerability refers to a hole in software that is unknown to the vendor”,  [http://www.pctools.com/security-news/zero-day-vulnerability/](http://www.pctools.com/security-news/zero-day-vulnerability/)
 8.  Zero Day Vulnerability, “A zero-day vulnerability is previously unknown vulnerability in a software”,  [https://www.thewindowsclub.com/what-is-vulnerability-in-computer-security](https://www.thewindowsclub.com/what-is-vulnerability-in-computer-security)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

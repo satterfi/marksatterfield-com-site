@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "The term Artificial Intelligence (or AI) was coined in the mid 1950s.  AI technology was heavily funded by the Department of Defense for many years. Unfortunately, the practitioners at the time were overly optimistic and"
 categories: ["Technology & business"]
 tags: ["ai","artificial intelligence","neural network","predictive"]
-image: "./pixabay-binary-2175285-1280-andoid-humanoid.jpg"
-imageAlt: "Pixabay - binary-2175285_1280 - Andoid humanoid"
+image: "./generated-using-artificial-intelligence-to-create-predictive-systems-top.webp"
+imageAlt: "An abstract humanoid head made of binary-like light points gazing at rising forecast curves over a city"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -44,3 +45,5 @@ The Environmental Protection Agency has established water temperature discharge 
 Neural computing techniques are used in this study because most of the variables  exhibit interactions that are difficult to discern and categorize through other approaches. The pattern recognition facility of neural computing is especially important to this investigation. Intermediate neural network architectures are designed for proving specific feature interactions, and these models contribute to the final system architecture mostly by demonstrating preprocessing requirements.
 
 The resulting artificial neural network architecture and associated preprocessing accommodates time delay features and produces results to within 1.0 degree Fahrenheit.  The final architecture is a Cascade Correlation hidden layer model, composed of 28 input nodes and 1 output node.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

@@ -5,7 +5,8 @@ updated: "2025-05-18"
 description: "Diving into the world of web hosting can feel like navigating a complex network, a bit like the physical landscapes of wilderness paths and waterfalls I often hike. I’m searching for that stable, secure hosting company t"
 categories: ["Technology & business","WordPress"]
 tags: ["hosting","hostmantis","wordpress"]
-image: "./hostmantis-review.png"
+image: "./generated-hostmantis-review-banner.jpg"
+imageCredit: "Banner created December 31, 2026; plain typography, no vendor artwork"
 imageAlt: "HostMantis Review"
 draft: false
 featured: false
@@ -111,3 +112,5 @@ HostMantis does not come cheap, but the uptime and reliability value is baked in
 ## 5\. Overall Experience: A Highly Recommended Hosting Company
 
 Considering the excellent performance I’ve experienced from this company, based on my experience over the last few years, I would fully recommend HostMantis as a web hosting company.
+
+*Image history: the banner at the top of this article was created on December 31, 2026 as plain typography naming the service under review. It replaced a banner built from the vendor's mascot artwork, removed in a copyright audit that day so the article carries no artwork we cannot document.*

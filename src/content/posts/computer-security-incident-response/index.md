@@ -5,8 +5,9 @@ updated: "2019-11-14"
 description: "The NIST Computer Security Incident Handling Guide provides a framework for creating a company focused computer security incident response plan."
 categories: ["Computer security","Technology & business"]
 tags: ["arpanet","computer security incident response","darpanet","nist"]
-image: "./pixabay-incident-response-war-469503-1920.jpg"
-imageAlt: "Pixabay - Incident Response"
+image: "./generated-computer-security-incident-response-top.webp"
+imageAlt: "An emergency operations room at night, a big wall map with a pulsing red alert point and a team silhouettes responding"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -60,7 +61,7 @@ In the early and mid 1980s, NSF (the National Science Foundation) established a 
 
 In 1988, a young Cornell student named Robert Morris created an application intended to search the interconnected network for all computer assets, and report back what it could find out about each of the end nodes. The intent was to gauge the size of the “internet” by replicating the application to each of a particular computer’s peers using a sequence of weak passwords and services available universally known at the time. The application then called back to a central server to identify “node alive” status.
 
-![Pixabay nasty computer worm](./2019-03-pixabay-worm-computer-152796-1280.png)
+![Generated illustration](./generated-computer-security-incident-response-intext-1.webp)
 
 Pixabay nasty computer worm!
 
@@ -231,3 +232,5 @@ _11\. Create a final report. This report should detail the incident handling pro
 6.  ARPA/DARPA, [https://en.wikipedia.org/wiki/DARPA](https://en.wikipedia.org/wiki/DARPA)
 7.  Computer Worm, [http://en.wikipedia.org/wiki/Computer\_worm](https://en.wikipedia.org/wiki/Computer_worm)
 8.  SEI, [http://en.wikipedia.org/wiki/Software\_Engineering\_Institute](https://en.wikipedia.org/wiki/Software_Engineering_Institute)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

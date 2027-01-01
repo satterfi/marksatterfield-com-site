@@ -5,8 +5,9 @@ updated: "2023-07-12"
 description: "Breakglass access is a required component of business recovery.  It should only be used in emergency situations."
 categories: ["Computer security","Technology & business"]
 tags: ["access","access control break glass","access control emergency break glass","break glass access","break glass access control","break glass access control system","break glass access management utility","break glass privileged access","break glass unit access control","business continuity access","emergency access","privileged access in emergency","recovery"]
-image: "./pixabay-break-glass-broken-1391025-1920.jpg"
-imageAlt: "Break glass access"
+image: "./generated-breakglass-privileged-access-top.webp"
+imageAlt: "A sealed emergency glass case on a server-room wall holding a glowing golden key, a small hammer chained beside it, red emergency light glow"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -124,3 +125,5 @@ I hope this article has been helpful!  If you have any recommendations please d
 5.  [https://pages.nist.gov/800-63-3/](https://pages.nist.gov/800-63-3/)
 6.  [https://www.nccoe.nist.gov/sites/default/files/legacy-files/fs-pam-nist-sp1800-18-draft.pdf](https://www.nccoe.nist.gov/sites/default/files/legacy-files/fs-pam-nist-sp1800-18-draft.pdf)
 7.  [https://agileit.com/news/break-glass-procedure/](https://agileit.com/news/break-glass-procedure/)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

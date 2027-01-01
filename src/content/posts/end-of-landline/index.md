@@ -5,8 +5,9 @@ updated: "2023-05-10"
 description: "So you’ve looked at your local phone bill and it was… oh my, I’m paying that much for a simple landline phone number? This doesn’t seem right! How can I be paying $40 a month for a landline phone (base price around $15/m"
 categories: ["Technology & business"]
 tags: ["call manager","cell phone","google voice","landline","pbx","phone","phone call","telephony","voip"]
-image: "./pixabay-old-phone-phone-3594206-1920.jpg"
-imageAlt: "Pixabay - an old rotary phone in a spooky yesterworld"
+image: "./generated-end-of-landline-top.webp"
+imageAlt: "An old rotary telephone on a wooden table with its cord fading into dissolving pixels and a sunset window"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -67,3 +68,5 @@ If you are living single, moving to a Cell Phone only world is certainly a choic
   
 
 <Originally posted 2011 on phoneexchange>
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

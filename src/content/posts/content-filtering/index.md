@@ -5,8 +5,9 @@ updated: "2024-04-25"
 description: "Content filtering categorize domains based on reputation.  Many companies block domains based on those filters.  This article will show you how to register your domains so that they are not inadvertently blocked."
 categories: ["Computer security","Technology & business"]
 tags: ["bluecoat","computer security","content filtering","content interception","forcepoint","interception","known good","traffic","unknown","webpulse","websense"]
-image: "./pixabay-forbidden-shield-107860-1920.jpg"
-imageAlt: ""
+image: "./generated-content-filtering-top.webp"
+imageAlt: "A protective shield gate across a road of glowing web traffic, some packets stopped, others passing through"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -54,7 +55,7 @@ Table Of Contents
 
 ## 1\. Goals of the bad guy
 
-![Bad cyber guy](./pixabay-bad-cyber-man-160316-640.png)
+![Generated illustration](./generated-content-filtering-intext-1.webp)
 
 Bad cyber guy!
 
@@ -135,3 +136,5 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 ## 3\. References
 
 *   [https://zeltser.com/lookup-malicious-websites](https://zeltser.com/lookup-malicious-websites)
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

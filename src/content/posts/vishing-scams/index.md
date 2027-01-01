@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "The vish: Vishing and social engineering are nefarious confidence scams that pretend to be helping you.  This article will help you avoid being a victim."
 categories: ["Computer security"]
 tags: ["social engineering","vish","vishing"]
-image: "./mobile-phone-1875813-1920.jpg"
-imageAlt: "Your phone is access to your kingdom. Be careful to protect it!"
+image: "./generated-vishing-scams-top.webp"
+imageAlt: "A smartphone with a voice waveform turning into a fishing hook, a shadowy caller silhouette behind it"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -89,7 +90,7 @@ _Remember, security starts with you._
 
 ## C. The Trojan horse
 
-![A little cuddly teddy bear might be a vicious vishing ransomware instead](./trojan-horse-152800-1280.png)
+![Generated illustration](./generated-vishing-scams-intext-1.webp)
 
 Sometimes all that glitters is not gold. A little cuddly teddy bear might be vicious ransomware instead
 
@@ -98,3 +99,5 @@ Social Engineering is a confidence fraud and takes many forms. A classic social 
 The Trojans wheeled their new bounty into the gates and celebrated their victory with food, drink, and glad hearts! Only, this horse was not a gift. Greek warriors filled the horse, warriors who waited patiently until the Trojans fell asleep. The warriors then violently took over the city.
 
 Today, _Trojan software_ is a particular class of malware that tricks users by appearing to perform legitimate operations while actually doing something nefarious. In the world of vishing, the _Trojan caller_ is the caller masquerading their identity as the bank, IRS, or hospital; when in fact, the caller is really part of a scam. Note to self: Do not fall prey to the deceptive Trojan horse!
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

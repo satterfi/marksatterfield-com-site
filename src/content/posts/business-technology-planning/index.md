@@ -5,8 +5,9 @@ updated: "2023-07-11"
 description: "This article explores basic ideas that you should keep in mind as you are starting or continuing your business.   It is intended to provoke deeper thoughts for you and your executive team.  From business continuity, to f"
 categories: ["Technology & business"]
 tags: ["business","business continuity","business continuity planning","business planning","business technology","technology"]
-image: "./pixabay-plan-build-run-plan-devops-3148393-1920.png"
-imageAlt: ""
+image: "./generated-business-technology-planning-top.webp"
+imageAlt: "A strategy table with a rising roadmap path, gears and a city skyline merging into circuit lines at dawn"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -24,7 +25,6 @@ Table Of Contents
 
 ## Business continuity
 
-![](./pixabay-disaster-fireman-100722-1920.jpg)
 
 Plan before the disaster strikes
 
@@ -34,7 +34,6 @@ See this article for more information on [Business Continuity and resiliency pla
 
 ## Physical security
 
-![](./pixabay-padlock-406986-1920.jpg)
 
 Lock it up!
 
@@ -42,7 +41,6 @@ Physical security is more than just a lock on the door or a guard at the gate. �
 
 ## Cameras and photo evidence
 
-![](./pixabay-camera-1149767-1920.jpg)
 
 Cameras cameras cameras  
 
@@ -67,7 +65,6 @@ The return on investment for “free guest WiFi access” is difficult to establ
 
 ## Wireless access deployment
 
-![](./pixabay-cartoon-phone-guy-1424911-1280.png)
 
 Free WiFi!
 
@@ -80,3 +77,5 @@ Will deploying WiFi cost money and impact your revenue?  You bet.  Your compan
 ## Concluding remarks
 
 There are quite a few ideas to consider with your business.  The ideas presented in this paper go beyond the tasks of pursuing licensing and legal constraints, and gets deeper into the ideas of how your business deals with adverse conditions.  If you have other ideas to consider, please drop me a line.
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*

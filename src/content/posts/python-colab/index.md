@@ -5,8 +5,9 @@ updated: "2024-05-21"
 description: "Are you an experienced Python programmer? Then this article is absolutely for you. On the other hand, if you are a new Python programmer, or new to programming? Then this article is DEFINITELY for you! Click here to Goog"
 categories: ["Technology & business"]
 tags: ["cloud","colab","convenience","google colab","python"]
-image: "./pixabay-play-with-building-blocks-child-1864718-1280.jpg"
-imageAlt: "Pixabay - Building blocks"
+image: "./generated-python-colab-top.webp"
+imageAlt: "Colorful building blocks assembling into a friendly abstract snake shape of code blocks in a cloud, no logos"
+imageCredit: "Generated December 31, 2026 with Muse's image model"
 draft: false
 featured: false
 ---
@@ -72,3 +73,5 @@ Colab is a valuable tool for anyone who wants to code with Python. It’s free, 
 *   Examples of cool things you can do with Colab
 *   A comparison of Colab to other Jupyter notebook environments
 *   Links to additional resources about Colab
+
+*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
