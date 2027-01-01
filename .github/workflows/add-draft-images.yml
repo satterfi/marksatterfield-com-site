@@ -1,0 +1,27 @@
+name: Add 80% world draft images (one-off)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev
+      - name: Download and verify images
+        run: |
+          curl -fL -o /tmp/images.zip "https://muse.ai/files/1088591197673894/1545527537496694/mi7q8gwo08o59dooymx8f7q2/80-percent-images.zip"
+          echo "c06e7e38ff228c5c0e4b477632583c18e67886149e7db35571464cff209d5607  /tmp/images.zip" | sha256sum -c -
+          unzip -q /tmp/images.zip -d src/content/posts/we-live-in-an-80-percent-world/
+      - name: Commit to dev
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/posts/we-live-in-an-80-percent-world/
+          git commit -m "Add generated images to 80% world draft"
+          git push origin dev
