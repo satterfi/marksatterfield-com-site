@@ -1,5 +1,5 @@
 ---
-title: "Data Breaches Unmasked: The Devastating Reality of Identity Theft"
+title: "Identity theft after a data breach: what to do"
 date: "2019-01-22"
 updated: "2023-07-11"
 description: "Identity theft is terrifying. This short article will explore what you can do if your information is compromised, and give you advice even if it hasn’t (yet)."

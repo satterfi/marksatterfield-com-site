@@ -1,5 +1,5 @@
 ---
-title: "WordPress: Transform Your Experience with Subdirectories"
+title: "Configuring WordPress in a subdirectory"
 date: "2018-12-31"
 updated: "2025-05-19"
 description: "Using subdirectories just makes things cleaner.  This article will help you add https, www, and run WordPress from a subdirectory."

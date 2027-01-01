@@ -1,5 +1,5 @@
 ---
-title: "Strategic breakthrough: Unleashing the power of Business & Technology Planning for unstoppable success"
+title: "Business technology planning: what to think about before you start"
 date: "2019-01-05"
 updated: "2023-07-11"
 description: "This article explores basic ideas that you should keep in mind as you are starting or continuing your business.   It is intended to provoke deeper thoughts for you and your executive team.  From business continuity, to f"
