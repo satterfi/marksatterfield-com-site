@@ -137,4 +137,4 @@ Netskope is particularly troublesome, there is no access to URL recategorization
 
 *   [https://zeltser.com/lookup-malicious-websites](https://zeltser.com/lookup-malicious-websites)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
