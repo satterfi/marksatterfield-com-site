@@ -48,7 +48,7 @@ Table Of Contents
 
 ![Generated illustration](./generated-zero-day-0day-ohday-oh-my-intext-1.webp)
 
-Pixabay – start by understanding the exploitation timeline
+start by understanding the exploitation timeline
 
 Before exploring anything else here, let’s set the record.  Regardless of a formal definition of zero day, the _responsibility of the defense team_ is to protect the confidentiality, integrity, and availability of data and systems. The _responsibility of the attack team_ is to do just the opposite — to effect the disclosure (opposite of Confidentiality), alteration (opposite of integrity), and destruction (opposite of Availability) of data and systems.
 
@@ -77,7 +77,7 @@ In security, a _vulnerability_ is a weakness that allows a threat to compromise
 ### Exploits
 
 
-Pixabay – “crack in the armor” vulnerability is exploited by flower!
+“crack in the armor” vulnerability is exploited by flower!
 
 That said, an exploit is an _attack on a resource that takes advantage of a vulnerability_.  Think of it this way.  A vulnerability is an attack surface.  But it takes a special kind of vulnerability to be exploitable.  There is no exploit unless a vulnerability exists, but not all vulnerabilities are exploitable.
 
@@ -104,7 +104,7 @@ That said, a vulnerability that has been presented to the protectors but in whic
 ## Timeline of vulnerabilities
 
 
-Pixabay – There is a finite and defined timeline for vulnerabilities
+There is a finite and defined timeline for vulnerabilities
 
 Protecting systems often relies on patches.  So what is a reasonable timeframe between presenting a vulnerability to the vendor and a patch?  Some reports identify that it takes vendors more than ten months to develop a patch.  Google has put the brakes on this long forecasting though.  Google’s _Project Zero_ gives the vendor 90 days before publicly disclosing the vulnerability to the world.
 
@@ -126,7 +126,7 @@ Exploiting systems truly relies on exploiting the Systems Development Lifecycle 
 
 ![Generated illustration](./generated-zero-day-0day-ohday-oh-my-intext-2.webp)
 
-Pixabay – it is always a good time to hack but some times are better than others – protect yourself always!
+it is always a good time to hack but some times are better than others – protect yourself always!
 
 Ripe times for vulnerability discovery exist at the following points, and the vulnerability discovery teams will hand off those vulnerabilities to exploit developers:
 
@@ -152,7 +152,7 @@ Case in point, when Microsoft announced the end of updates for Windows XP, they 
 ## Zero day… What it means to you
 
 
-Pixabay – You are a target for exploitation by zero day
+You are a target for exploitation by zero day
 
 So here’s the short of it all, and let’s revisit our previous definition.  A pure zero day is _that moment in time between (a) when an attacker knows about the vulnerability and (b) the defense team does not know about the vulnerability_.  In other words only attackers know about the exploit.  The exploit team is using it, and the defense team doesn’t know about it.
 
@@ -178,7 +178,7 @@ If you are on the Computer Network Defense (CND) team, your job is to protect th
 ## Conclusions
 
 
-Pixabay – Protect your environment against zero days!
+Protect your environment against zero days!
 
 Remember, all of this is a race against time.  Eventually (and yes, it may be years), every vulnerability will become publicly available and known, and once known the vulnerability will likely be eradicated through a patch or the exploit path will be nullified through some compensating control such as isolation.
 
@@ -195,4 +195,4 @@ And as always, regardless of what side of the fence you are on, let’s be caref
 7.  Defines Zero Day Vulnerability, “A zero day vulnerability refers to a hole in software that is unknown to the vendor”,  [http://www.pctools.com/security-news/zero-day-vulnerability/](http://www.pctools.com/security-news/zero-day-vulnerability/)
 8.  Zero Day Vulnerability, “A zero-day vulnerability is previously unknown vulnerability in a software”,  [https://www.thewindowsclub.com/what-is-vulnerability-in-computer-security](https://www.thewindowsclub.com/what-is-vulnerability-in-computer-security)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

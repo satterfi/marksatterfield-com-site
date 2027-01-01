@@ -113,4 +113,4 @@ Common problems include:
 *   Password Protect wp-login.php, [https://codex.wordpress.org/Brute\_Force\_Attacks#Password\_Protect\_wp-login.php](https://developer.wordpress.org/advanced-administration/security/brute-force/)
 *   How to Password Protect Your WordPress Admin (wp-admin) Directory, [https://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/](https://www.wpbeginner.com/wp-tutorials/how-to-password-protect-your-wordpress-admin-wp-admin-directory/)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

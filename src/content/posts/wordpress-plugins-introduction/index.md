@@ -41,7 +41,7 @@ Have been **around for awhile**.  Why?  Because the first version of any softw
 
 ![Generated illustration](./generated-wordpress-plugins-introduction-intext-1.webp)
 
-Pixabay – must be FRESH!
+must be FRESH!
 
 Have **recent updates**.  Why?  Because actively updated software will have more of an opportunity to have bugs flushed out.
 
@@ -52,7 +52,7 @@ Have at least **reasonable ratings from a reasonably large number of respondents
 ### Completely free
 
 
-Pixabay – must be FREE!
+must be FREE!
 
 **Completely free**, if possible, or at least part of the offering is free forever, not just a “test” or “trial”.  Why?  Because I am part of the open source community.  I am producing these web pages as part of a free offering.  Also, my recommendation is that there are so many free plugins available, try the free ones to see if they are “good enough”.  If after testing the free ones you don’t find one that meets your requirements, write down the things you want the plugin to do, and either keep searching or buy something based clearly on these written requirements.
 
@@ -76,4 +76,4 @@ As it turns out, there are many Plugins that are necessary to reasonably run a w
 *   “Simple Google reCAPTCHA By Michal Novák”,  [https://wordpress.org/plugins/simple-google-recaptcha/](https://wordpress.org/plugins/simple-google-recaptcha/)
 *   “Shield Security for WordPress By iControlWP”,  [https://wordpress.org/plugins/wp-simple-firewall/](https://wordpress.org/plugins/wp-simple-firewall/)
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

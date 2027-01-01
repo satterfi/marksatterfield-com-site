@@ -88,4 +88,4 @@ Edit _wp-config.php_ located in the main WordPress directory with the following 
 
 Now that you are actively saving your editing content, make sure to check out how to [select WordPress Plugins](/post/wordpress-plugins-introduction/) and how to [protect WordPress wp-login](/post/wordpress-login-security/).
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
