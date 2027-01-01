@@ -15,8 +15,8 @@ jobs:
           ref: dev
       - name: Download and verify images
         run: |
-          curl -fL -o /tmp/images.zip "https://muse.ai/files/1088591197673894/1545527537496694/mi7q8gwo08o59dooymx8f7q2/80-percent-images.zip"
-          echo "c06e7e38ff228c5c0e4b477632583c18e67886149e7db35571464cff209d5607  /tmp/images.zip" | sha256sum -c -
+          curl -fL -o /tmp/images.zip "https://muse.ai/files/1088591197673894/4151199408344020/6nvs44pyc2gdd7adx6fiw5x4/80-percent-images.zip"
+          echo "0d94e25b9be0187eb7d6abbc2d40e86ea62803ecc7a1989cb1ca6374ae96fcdd  /tmp/images.zip" | sha256sum -c -
           unzip -q /tmp/images.zip -d src/content/posts/we-live-in-an-80-percent-world/
       - name: Commit to dev
         run: |
