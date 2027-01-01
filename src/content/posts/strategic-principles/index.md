@@ -73,4 +73,4 @@ Automating a bad process gets bad results faster.
 
 Quality, Cost, Service? Cost, Schedule, Technical Performance? Pick the two that are most important to you, and then reduce the impact on the third.
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters).*
+*Illustrations generated December 31, 2026 with Muse's image model.*

@@ -224,4 +224,4 @@ However, the free version is… great! And the other thing it has is a gigantic 
 *   2019/July – Rewrite, recommend KdenLive
 *   2023/July – Rewrite, recommend Davinci Resolve
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

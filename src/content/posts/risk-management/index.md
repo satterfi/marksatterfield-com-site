@@ -51,7 +51,7 @@ The second is to control the impact of the risk, that is, reduce the negative im
 
 ![Generated illustration](./generated-risk-management-intext-1.webp)
 
-When it comes to risks, remember to mind the gap! (Photo courtesy Pixabay)
+When it comes to risks, remember to mind the gap!
 
 Risks in themselves are not “bad”. In fact, risks can create opportunities – some businesses actually cater to helping people manage their risks, like portable air conditioning services are there to help people in crisis, where their primary air conditioning system has failed.
 
@@ -62,7 +62,7 @@ The United States Department of Defense Defense Acquisition University enumerate
 ### A: Avoid, eliminate, or withdraw from the source of the risk
 
 
-Avoiding risks is sometimes an option (photo courtesy Pixabay)
+Avoiding risks is sometimes an option
 
 First, you can avoid the risk altogether, that is, eliminate them completely. Now that sounds great, right? Avoidance is extreme mitigation! But risk avoidance is likely not practical in most situations. Let’s look at a few situations.
 
@@ -73,7 +73,7 @@ Take another example, say you own a hair salon. You realize there is a risk that
 ### C: Control, reduce, optimize, or mitigate
 
 
-Control risks if you can! (Photo courtesy Pixabay)
+Control risks if you can!
 
 Second, you can reduce or “control” the risk. Risks are composed of two dimensions. In the case of controlling the risk, you’ll be working to optimize either the likeliness or the impact of the risk.
 
@@ -82,7 +82,7 @@ A part of mitigation is monitoring. Say for example you are a roofing contractor
 ### A: Accept, or retain
 
 
-Accept the risk (courtesy Pixabay)
+Accept the risk
 
 If all other options are too costly, too disruptive, or otherwise unacceptable, you can retain, or “accept” the risk. This is kind of like “self insurance”. Accepting a risk is completely viable where the cost of other mitigation options is too costly. Take for example insurance policies that normally do not cover acts of war. If your business is destroyed by an act of war, you are by default self insured, and you have accepted the risk.
 
@@ -91,7 +91,7 @@ Say you are part of a Business Warehouse Cooperative. You realize there is a ris
 ### T: Transfer to another party
 
 
-Transferring risks requires an agreement (photo courtesy Pixabay)
+Transferring risks requires an agreement
 
 Third, you can share, or “transfer” the risk. Transfer of risk is actually quite common. Most of us have car insurance. Car insurance is transferring the financial risk of an accident to a third party.
 
@@ -101,7 +101,7 @@ insurance to transfer some of the risks associated with hiring this shop, just i
 ### E: Another option: Exploit!
 
 
-Risks can be opportunities! (Photo courtesy Pixabay)
+Risks can be opportunities!
 
 Exploiting a risk is an interesting idea. If you are a Home Health Agency, and you see a significant risk with HIPAA, you may create a new business focused on helping Home Health Agencies with HIPAA compliance.
 
@@ -119,4 +119,4 @@ In this short paper we’ve looked at concrete methods to manage risks. Risk man
     [https://csrc.nist.gov/pubs/sp/800/37/r2/final](https://csrc.nist.gov/pubs/sp/800/37/r2/final)
     *   “This publication describes the Risk Management Framework (RMF) and provides guidelines for applying the RMF to information systems and organizations. The RMF provides a disciplined, structured, and flexible process for managing security and privacy risk that includes information security categorization; control selection, implementation, and assessment; system and common control authorizations; and continuous monitoring. The RMF includes activities to prepare organizations to execute the framework at appropriate risk management levels. The RMF also promotes near real-time risk management and ongoing information system and common control authorization through the implementation of continuous monitoring processes; provides senior leaders and executives with the necessary information to make efficient, cost-effective, risk management decisions about the systems supporting their missions and business functions; and incorporates security and privacy into the system development life cycle. Executing the RMF tasks links essential risk management processes at the system level to risk management processes at the organization level. In addition, it establishes responsibility and accountability for the controls implemented within an organization’s information systems and inherited by those systems.”
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*

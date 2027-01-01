@@ -46,4 +46,4 @@ Neural computing techniques are used in this study because most of the variables
 
 The resulting artificial neural network architecture and associated preprocessing accommodates time delay features and produces results to within 1.0 degree Fahrenheit.  The final architecture is a Cascade Correlation hidden layer model, composed of 28 input nodes and 1 output node.
 
-*Image history: the illustrations in this article were generated on December 31, 2026 with Muse's image model (prompts specified no text, logos, brands, or recognizable people or characters). They replaced Pixabay stock photographs, removed in a copyright audit that day because this site's public repository should not redistribute stock files standalone.*
+*Illustrations generated December 31, 2026 with Muse's image model.*
